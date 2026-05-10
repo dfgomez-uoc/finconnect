@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ page_title }}</title>
+    <link rel="stylesheet" href="/vendor/vis-9.1.2/vis-network.css" />
+    <link rel="stylesheet" href="/vendor/tom-select/tom-select.css" />
+    <link rel="stylesheet" href="/static/local_review.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">FinConnect · Revision local</p>
+        <h1>{{ page_title }}</h1>
+        <p class="lede">
+          Compara RAG vectorial con <code>GraphRAG</code> sobre la pipeline
+          local actual.
+        </p>
+      </header>
+
+      <section class="card controls-card">
+        <form method="get" action="/" class="query-form">
+          <div class="field wide">
+            <div class="mode-banner">
+              <p class="eyebrow">Modo de trabajo</p>
+              <h2>
+                Consulta + empresas semilla
+                <span
+                  class="info-tip"
+                  tabindex="0"
+                  data-tip="La consulta expresa el tema. Las empresas semilla fijan el contexto: GraphRAG parte de ellas para expandir el grafo y el RAG vectorial las incorpora al texto efectivo de búsqueda."
+                  >i</span
+                >
+              </h2>
+            </div>
+          </div>
+
+          <div class="field wide">
+            <label for="query-id">Consulta guardada</label>
+            <select
+              id="query-id"
+              name="query_id"
+              placeholder="Selecciona una consulta"
+            >
+              <option value="">Manual</option>
+              {% for query in saved_queries %}
+              <option
+                value="{{ query.query_id }}"
+                data-query-text="{{ query.query_text }}"
+                data-portfolio-qids="{{ query.portfolio_qids }}"
+                {% if state.query_id == query.query_id %}selected{% endif %}
+              >
+                {{ query.name }}
+              </option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <div class="field wide">
+            <label for="query-text">Texto de consulta</label>
+            <textarea id="query-text" name="query_text" rows="3">
+{{ state.query_text_display or state.query_text }}</textarea
+            >
+          </div>
+
+          <div class="field wide">
+            <label for="portfolio-picker">
+              Empresas semilla
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Estas entidades se usan en ambos sistemas. GraphRAG las resuelve como seeds del grafo y el baseline vectorial las añade al texto de consulta."
+                >i</span
+              >
+            </label>
+            <select
+              id="portfolio-picker"
+              name="portfolio_item"
+              multiple
+              placeholder="Añade empresas a la cartera"
+            >
+              {% for item in portfolio_catalog %}
+              <option
+                value="{{ item.node_id }}"
+                data-aliases="{{ item.aliases_text }}"
+                {%
+                if
+                item.node_id
+                in
+                state.portfolio_items
+                %}selected{%
+                endif
+                %}
+              >
+                {{ item.label }}
+              </option>
+              {% endfor %}
+            </select>
+            <p class="field-hint">
+              Selecciona y quita empresas como etiquetas. Aquí defines las
+              seeds sobre las que trabajan los tres sistemas.
+            </p>
+          </div>
+
+          <div class="field compact">
+            <label for="vector-top-k">
+              Top-k vector
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Cuántos resultados devuelve y muestra el baseline vectorial. No cambia el embedding ni el índice, sólo el corte final del ranking."
+                >i</span
+              >
+            </label>
+            <input
+              id="vector-top-k"
+              name="vector_top_k"
+              type="number"
+              min="1"
+              max="20"
+              value="{{ state.vector_top_k }}"
+            />
+          </div>
+
+          <div class="field compact">
+            <label for="graph-top-k">
+              Top-k graph
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Cuántos resultados devuelve y muestra GraphRAG después de expandir seeds, recuperar artículos enlazados y rankearlos por evidencia del grafo."
+                >i</span
+              >
+            </label>
+            <input
+              id="graph-top-k"
+              name="graph_top_k"
+              type="number"
+              min="1"
+              max="20"
+              value="{{ state.graph_top_k }}"
+            />
+          </div>
+
+          <div class="field compact">
+            <label for="max-hops">
+              Max hops
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Profundidad máxima de expansión del grafo desde las seeds. 1 busca vecinos directos, 2 permite vecinos de vecinos y 3 abre un contexto más amplio pero también más ruidoso."
+                >i</span
+              >
+            </label>
+            <input
+              id="max-hops"
+              name="max_hops"
+              type="number"
+              min="1"
+              max="4"
+              value="{{ state.max_hops }}"
+            />
+          </div>
+
+          <label class="toggle">
+            <input
+              type="checkbox"
+              name="indirect_only"
+              {%
+              if
+              state.indirect_only
+              %}checked{%
+              endif
+              %}
+            />
+            <span>
+              Solo indirecto
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Si se activa, GraphRAG deja fuera las seeds directas al construir la expansión útil para ranking. Sirve para ver relaciones de segundo nivel y dependencia indirecta, no sólo menciones directas de la empresa."
+                >i</span
+              >
+            </span>
+          </label>
+
+          {% if state.llm_summary_available %}
+          <label class="toggle">
+            <input
+              type="checkbox"
+              name="llm_summary"
+              value="on"
+              {% if state.enable_llm_summary %}checked{% endif %}
+            />
+            <span>
+              Resumen LLM
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Activa un resumen generado por Claude Haiku 4.5 con la síntesis del conjunto y un 'por qué importa' por artículo. Cacheado por (consulta, conjunto de artículos), no afecta las métricas del harness."
+                >i</span
+              >
+            </span>
+          </label>
+          {% endif %}
+
+          <label class="toggle">
+            <input
+              type="checkbox"
+              name="ai_synthesis"
+              value="on"
+              {% if state.enable_ai_synthesis %}checked{% endif %}
+            />
+            <span>
+              Síntesis generativa (RAG)
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Capa generativa demo: pasa el top-5 del retriever a Claude Haiku 4.5 para producir una síntesis citando article_ids. Muestra que la pipeline cierra como RAG end-to-end. Requiere ANTHROPIC_API_KEY."
+                >i</span
+              >
+            </span>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="primary-action" id="run-button">
+              <span class="btn-label">Ejecutar comparación</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+        </form>
+
+        {% if state.submitted and (state.portfolio_resolution.resolved_entities
+        or state.portfolio_resolution.unresolved_inputs) %}
+        <div class="portfolio-preview">
+          <div class="panel-header">
+            <p class="eyebrow">Contrato Del Sistema</p>
+            <h2>
+              Consulta efectiva
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Cómo la UI ha interpretado tu petición antes de ejecutar: qué entidades ha resuelto, qué texto base se mantiene y qué texto efectivo recibe el baseline vectorial."
+                >i</span
+              >
+            </h2>
+          </div>
+
+          {% if state.portfolio_resolution.resolved_entities %}
+          <ul class="plain-list portfolio-list">
+            {% for row in state.portfolio_resolution.resolved_entities %}
+            <li class="portfolio-item">
+              <div>
+                <strong>{{ row.label }}</strong>
+                <span class="muted"
+                  >{{ row.match_type }} · {{ row.matched_on }}</span
+                >
+              </div>
+              <code>{{ row.node_id }}</code>
+            </li>
+            {% endfor %}
+          </ul>
+          {% else %}
+          <p class="empty-state">
+            No se ha podido resolver ninguna entidad de cartera.
+          </p>
+          {% endif %} {% if state.portfolio_resolution.unresolved_inputs %}
+          <div class="portfolio-warning">
+            <strong>Sin resolver:</strong>
+            <span
+              >{{ state.portfolio_resolution.unresolved_inputs | join(", ")
+              }}</span
+            >
+          </div>
+          {% endif %} {% if state.query_text %}
+          <div class="query-preview-grid">
+            <div class="query-preview">
+              <span class="artifact-label">Consulta base</span>
+              <p>{{ state.query_text_display or state.query_text }}</p>
+            </div>
+            <div class="query-preview">
+              <span class="artifact-label"
+                >Consulta efectiva del baseline vectorial</span
+              >
+              <p>{{ state.vector_query_text }}</p>
+            </div>
+          </div>
+          {% endif %}
+        </div>
+        {% endif %}
+      </section>
+
+      {% if error_message %}
+      <section class="card error-card">
+        <h2>Error de ejecución</h2>
+        <p>{{ error_message }}</p>
+      </section>
+      {% endif %} {% if llm_summary_error %}
+      <section class="card error-card">
+        <h2>LLM summary error</h2>
+        <p>{{ llm_summary_error }}</p>
+      </section>
+      {% endif %} {% if llm_summary %}
+      <section class="card llm-summary-card">
+        <div class="panel-header">
+          <p class="eyebrow">Resumen LLM {% if llm_summary.cached %}<span class="pill pill-vector">cache</span>{% endif %}</p>
+          <h2>Síntesis del conjunto</h2>
+        </div>
+        <p class="llm-synthesis">{{ llm_summary.synthesis }}</p>
+      </section>
+      {% endif %} {% if ai_synthesis %}
+      <section class="card ai-synthesis-card">
+        <div class="panel-header ai-synthesis-header">
+          <span class="ai-badge" title="Texto generado por un LLM. No es contenido humano ni recuperado del corpus tal cual.">
+            🤖 Generado por IA · {{ ai_synthesis.model or "Claude Haiku" }}
+            {% if ai_synthesis.cached %}<span class="pill pill-vector">cache</span>{% endif %}
+          </span>
+          <h2>Síntesis generativa del retriever</h2>
+          <p class="field-hint">
+            Capa generativa demo: el modelo recibe el top-10 de
+            <code>{{ ai_synthesis.retriever_name or "graphrag_qa" }}</code>
+            y produce una síntesis citando <code>article_id</code>.
+            Las rutas del grafo se muestran en tablas aparte (no se
+            inyectan en el prompt).
+          </p>
+        </div>
+        {% if ai_synthesis.available %}
+        <div class="ai-synthesis-body">{{ ai_synthesis.synthesis_text }}</div>
+        {% if results and results.expansion_paths_table %}
+        <details class="ai-synthesis-paths" open>
+          <summary>Rutas multihop de la expansión ({{ results.expansion_paths_table | length }})</summary>
+          <p class="field-hint">
+            Aristas atravesadas por GraphRAG desde cada seed
+            (depth&nbsp;≥&nbsp;1). Es la expansión estructural del grafo,
+            independiente de qué artículos se acabaron citando.
+          </p>
+          <table class="paths-table">
+            <thead>
+              <tr><th>seed</th><th>relation</th><th>entity</th><th>depth</th></tr>
+            </thead>
+            <tbody>
+              {% for row in results.expansion_paths_table %}
+              <tr>
+                <td>{{ row.seed }}</td>
+                <td>
+                  {{ row.relation }}{% if row.relation_id %}
+                  <span class="muted">({{ row.relation_id }})</span>{% endif %}
+                </td>
+                <td>{{ row.entity }}</td>
+                <td>{{ row.depth }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </details>
+        {% endif %}
+        {% if ai_synthesis.paths_table %}
+        <details class="ai-synthesis-paths">
+          <summary>Atribución por artículo ({{ ai_synthesis.paths_table | length }})</summary>
+          <p class="field-hint">
+            Mención directa seed → artículo. Cada fila vincula un seed con
+            un artículo que lo nombra; las relaciones del grafo aparecen
+            arriba.
+          </p>
+          <table class="paths-table">
+            <thead>
+              <tr><th>seed</th><th>relation</th><th>entity</th><th>article</th><th>depth</th></tr>
+            </thead>
+            <tbody>
+              {% for row in ai_synthesis.paths_table %}
+              <tr>
+                <td>{{ row.seed }}</td>
+                <td>{{ row.relation }}</td>
+                <td>{{ row.entity }}</td>
+                <td><code>{{ row.article_id[:16] }}…</code></td>
+                <td>{{ row.depth }}</td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </details>
+        {% endif %}
+        {% else %}
+        <p class="ai-synthesis-error">
+          No se pudo generar síntesis: {{ ai_synthesis.reason or "razón desconocida" }}.
+          Si falta la API key, exporta <code>ANTHROPIC_API_KEY</code> antes de relanzar la UI.
+        </p>
+        {% endif %}
+      </section>
+      {% endif %} {% if results %}
+      <section class="stats-grid">
+        <article class="stat-card">
+          <span class="stat-heading">
+            <span class="stat-label">Vector</span>
+            <span
+              class="info-tip"
+              tabindex="0"
+              data-tip="Número de resultados visibles del baseline vectorial para esta ejecución."
+              >i</span
+            >
+          </span>
+          <strong>{{ results.summary.vector_results }}</strong>
+          <span class="stat-note">resultados visibles</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-heading">
+            <span class="stat-label">GraphRAG</span>
+            <span
+              class="info-tip"
+              tabindex="0"
+              data-tip="Número de resultados visibles de GraphRAG tras expansión y ranking sobre el grafo."
+              >i</span
+            >
+          </span>
+          <strong>{{ results.summary.graph_results }}</strong>
+          <span class="stat-note">resultados visibles</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-heading">
+            <span class="stat-label">Seeds</span>
+            <span
+              class="info-tip"
+              tabindex="0"
+              data-tip="Entidades de cartera que la UI ha conseguido resolver a nodos reales del grafo."
+              >i</span
+            >
+          </span>
+          <strong>{{ results.summary.resolved_seeds }}</strong>
+          <span class="stat-note">entidades resueltas</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-heading">
+            <span class="stat-label">Expansion</span>
+            <span
+              class="info-tip"
+              tabindex="0"
+              data-tip="Nodos que GraphRAG ha visitado alrededor de las seeds según max hops y la política activa. Más nodos no implica mejor resultado, también puede introducir ruido."
+              >i</span
+            >
+          </span>
+          <strong>{{ results.summary.expanded_nodes }}</strong>
+          <span class="stat-note">nodos expandidos</span>
+        </article>
+        <article class="stat-card">
+          <span class="stat-heading">
+            <span class="stat-label">Overlap</span>
+            <span
+              class="info-tip"
+              tabindex="0"
+              data-tip="Artículos que aparecen en ambos rankings (vector y GraphRAG). Sirve para ver cuánto comparten los dos sistemas en esta consulta."
+              >i</span
+            >
+          </span>
+          <strong>{{ results.summary.overlap }}</strong>
+          <span class="stat-note">artículos compartidos</span>
+        </article>
+      </section>
+
+      <section class="comparison-grid">
+        <article class="card result-panel">
+          <div class="panel-header">
+            <p class="eyebrow">Vector</p>
+            <h2>
+              RAG vectorial
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Score = similitud en el espacio de embeddings para la consulta efectiva. Compara orden dentro del panel, no magnitudes contra GraphRAG."
+                >i</span
+              >
+            </h2>
+            <p class="field-hint mono-hint">
+              <span class="hint-label">consulta efectiva</span>
+              <code>{{ results.vector_query_text }}</code>
+            </p>
+          </div>
+          {% if results.vector_rows %}
+          <div class="result-list">
+            {% for row in results.vector_rows %}
+            <article
+              class="result-item {% if row.overlap %}is-overlap{% endif %}"
+            >
+              <div class="result-meta">
+                <span class="rank">#{{ row.rank }}</span>
+                <span class="score">{{ row.score }}</span>
+                <span class="pill pill-{{ row.provenance }}">{{ row.provenance }}</span>
+              </div>
+              <h3>
+                {% if row.url %}
+                <a href="{{ row.url }}" target="_blank" rel="noreferrer"
+                  >{{ row.title }}</a
+                >
+                {% else %} {{ row.title }} {% endif %}
+              </h3>
+              <p class="result-summary" data-clampable>{{ row.summary }}</p>
+              <div class="result-foot">
+                <span>{{ row.article_id }}</span>
+                <span>{{ row.source or "sin fuente" }}</span>
+                <span>{{ row.published_at or "" }}</span>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+          {% else %}
+          <p class="empty-state">
+            No hay resultados vectoriales para esta ejecución.
+          </p>
+          {% endif %}
+        </article>
+
+        <article class="card result-panel">
+          <div class="panel-header">
+            <p class="eyebrow">Graph</p>
+            <h2>
+              {{ results.graph_label or "GraphRAG" }}
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="{% if results.graph_kind == 'graphrag_qa' %}GraphRAG query-aware: la semántica de la consulta filtra aristas en cada hop (top-N por nodo) y entra en el score junto con la similitud query-artículo.{% else %}Score GraphRAG: agrega evidencia del grafo, profundidad y relaciones activadas. Puede superar 1.0; compara orden dentro del panel, no magnitudes contra el baseline.{% endif %}"
+                >i</span
+              >
+            </h2>
+          </div>
+          {% if results.graph_rows %}
+          <div class="result-list">
+            {% for row in results.graph_rows %}
+            <article
+              class="result-item {% if row.overlap %}is-overlap{% endif %}"
+            >
+              <div class="result-meta">
+                <span class="rank">#{{ row.rank }}</span>
+                <span class="score">{{ row.score }}</span>
+                <span class="pill pill-{{ row.provenance }}">{{ row.provenance }}</span>
+              </div>
+              <h3>
+                {% if row.url %}
+                <a href="{{ row.url }}" target="_blank" rel="noreferrer"
+                  >{{ row.title }}</a
+                >
+                {% else %} {{ row.title }} {% endif %}
+              </h3>
+              <p class="result-summary" data-clampable>{{ row.summary }}</p>
+              <div class="graph-metrics">
+                <span>depth {{ row.extra.min_depth }}</span>
+                <span>matched {{ row.extra.matched_nodes }}</span>
+                <span>{{ row.extra.relation_evidence }}</span>
+              </div>
+              {% if row.extra.seed_evidence %}
+              <div class="graph-evidence">
+                <span class="evidence-label">seeds</span>
+                <span>{{ row.extra.seed_evidence }}</span>
+              </div>
+              {% endif %}
+              {% if row.extra.explainability_paths %}
+              <ul class="explainability-paths">
+                {% for path in row.extra.explainability_paths %}
+                <li>
+                  <span class="path-text">{{ path.path }}</span>
+                  <span class="path-score">w={{ "%.3f"|format(path.score) }}</span>
+                </li>
+                {% endfor %}
+              </ul>
+              {% endif %}
+              {% if llm_summary and llm_summary.per_article[row.article_id] %}
+              <p class="llm-why-matters">
+                <span class="why-label">Por que importa</span>
+                {{ llm_summary.per_article[row.article_id] }}
+              </p>
+              {% endif %}
+              <div class="result-foot">
+                <span>{{ row.article_id }}</span>
+                <span>{{ row.source or "sin fuente" }}</span>
+                <span>{{ row.published_at or "" }}</span>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+          {% else %}
+          <p class="empty-state">
+            No hay resultados de GraphRAG para esta ejecución.
+          </p>
+          {% endif %}
+        </article>
+
+        <article class="card result-panel hybrid-panel">
+          <div class="panel-header">
+            <p class="eyebrow">Hybrid</p>
+            <h2>
+              Reciprocal Rank Fusion
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Fusión de los rankings de vector y GraphRAG mostrados. Score = Σ 1/(rrf_k + rank) por canal. Es la misma definición que el harness aplica al sistema hybrid_rrf_dense, evaluada aquí sobre el canal de grafo seleccionado."
+                >i</span
+              >
+            </h2>
+            {% if results.hybrid_diagnostics %}
+            <p class="field-hint hybrid-stats-line">
+              Fusión de los dos paneles ·
+              <code>rrf_k = {{ results.hybrid_diagnostics.rrf_k }}</code> ·
+              {{ results.hybrid_diagnostics.fused_candidates }} candidatos ·
+              {{ results.hybrid_diagnostics.shared_candidates }} compartidos
+            </p>
+            {% endif %}
+          </div>
+          {% if results.hybrid_rows %}
+          <div class="result-list">
+            {% for row in results.hybrid_rows %}
+            <article
+              class="result-item {% if row.provenance == 'both' %}is-overlap{% endif %}"
+            >
+              <div class="result-meta">
+                <span class="rank">#{{ row.rank }}</span>
+                <span class="score">{{ row.score }}</span>
+                {% if row.vector_rank is not none %}
+                <span class="channel-chip channel-vector"
+                  title="Posición en el ranking del RAG vectorial">V<span class="channel-rank">#{{ row.vector_rank }}</span></span>
+                {% endif %}
+                {% if row.graphrag_rank is not none %}
+                <span class="channel-chip channel-graph"
+                  title="Posición en el ranking de GraphRAG">G<span class="channel-rank">#{{ row.graphrag_rank }}</span></span>
+                {% endif %}
+              </div>
+              <h3>
+                {% if row.url %}
+                <a href="{{ row.url }}" target="_blank" rel="noreferrer"
+                  >{{ row.title }}</a
+                >
+                {% else %} {{ row.title }} {% endif %}
+              </h3>
+              <p class="result-summary" data-clampable>{{ row.summary }}</p>
+              {% if row.extra.relation_evidence or row.extra.min_depth is not none %}
+              <div class="graph-metrics">
+                {% if row.extra.min_depth is not none %}
+                <span>depth {{ row.extra.min_depth }}</span>
+                {% endif %}
+                {% if row.extra.relation_evidence %}
+                <span>{{ row.extra.relation_evidence }}</span>
+                {% endif %}
+              </div>
+              {% endif %}
+              {% if row.extra.seed_evidence %}
+              <div class="graph-evidence">
+                <span class="evidence-label">seeds</span>
+                <span>{{ row.extra.seed_evidence }}</span>
+              </div>
+              {% endif %}
+              <div class="result-foot">
+                <span>{{ row.article_id }}</span>
+                <span>{{ row.source or "sin fuente" }}</span>
+                <span>{{ row.published_at or "" }}</span>
+              </div>
+            </article>
+            {% endfor %}
+          </div>
+          {% else %}
+          <p class="empty-state">
+            No hay candidatos para fusionar en esta ejecución.
+          </p>
+          {% endif %}
+        </article>
+      </section>
+
+      <section class="graph-grid">
+        <article class="card graph-panel">
+          <div class="panel-header">
+            <p class="eyebrow">Explicación</p>
+            <h2>
+              Expansión del Grafo
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Seeds resueltas y nodos visitados por GraphRAG. Azul oscuro = seed directa, cian = expansión cercana, tonos arena = expansión más profunda. La fusión Hybrid RRF reutiliza esta misma expansión: no genera un grafo propio, sólo reordena artículos."
+                >i</span
+              >
+            </h2>
+            <p class="field-hint">
+              Compartida con el panel <strong>Hybrid RRF</strong>: la fusión no
+              genera grafo propio, sólo reordena los artículos que ya
+              recuperaron los dos canales.
+            </p>
+          </div>
+          <div class="graph-legend">
+            <span class="legend-chip legend-seed">seed</span>
+            <span class="legend-chip legend-hop-1">hop 1</span>
+            <span class="legend-chip legend-hop-n">hop 2+</span>
+          </div>
+          <div
+            id="graph-network"
+            class="graph-network"
+            aria-label="Expansion del grafo"
+          ></div>
+          <script id="graph-data" type="application/json">
+            {{ results.graph_payload_json | safe }}
+          </script>
+        </article>
+
+        <article class="card inspector-panel">
+          <div class="panel-header">
+            <p class="eyebrow">Lectura rápida</p>
+            <h2>
+              Inspector
+              <span
+                class="info-tip"
+                tabindex="0"
+                data-tip="Qué usó GraphRAG para justificar su top resultado y qué expansión tuvo disponible en esta ejecución."
+                >i</span
+              >
+            </h2>
+          </div>
+
+          {% if results.top_graph_result %}
+          <div class="inspector-block">
+            <h3>Top resultado GraphRAG</h3>
+            <p><strong>{{ results.top_graph_result.title }}</strong></p>
+            <p>
+              Artículo:
+              <code title="{{ results.top_graph_result.article_id }}"
+                >{{ results.top_graph_result.article_id_short or results.top_graph_result.article_id }}</code
+              >
+            </p>
+            <p>Seeds: {{ results.top_graph_result.seed_evidence }}</p>
+            <p>Relación: {{ results.top_graph_result.relation_evidence }}</p>
+            <p>Profundidad mínima: {{ results.top_graph_result.min_depth }}</p>
+          </div>
+          {% endif %}
+
+          <div class="inspector-block">
+            <h3>Seeds resueltas</h3>
+            <ul class="plain-list">
+              {% for row in results.seed_rows %}
+              <li><code>{{ row.node_id }}</code> · {{ row.label }}</li>
+              {% endfor %}
+            </ul>
+          </div>
+
+          <div class="inspector-block">
+            <h3>Nodos expandidos</h3>
+            <ul class="plain-list compact-list">
+              {% for row in results.expanded_rows %}
+              <li>
+                <code>{{ row.node_id }}</code> · {{ row.node_label }}
+                <span class="muted"
+                  >(depth {{ row.depth }}, {{ row.via_property_label or "self"
+                  }})</span
+                >
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+        </article>
+      </section>
+      {% endif %}
+
+      <section class="card artifact-card">
+        <div class="panel-header">
+          <p class="eyebrow">Artefactos</p>
+          <h2>
+            Fuente local de esta vista
+            <span
+              class="info-tip"
+              tabindex="0"
+              data-tip="Combinación exacta de artefactos cargados por la UI en esta sesión. Sirve para verificar que revisas el sistema canónico actual y no un snapshot histórico."
+              >i</span
+            >
+          </h2>
+        </div>
+        <div class="artifact-grid">
+          {% for key, value in artifact_summary.items() %}
+          <div class="artifact-item">
+            <span class="artifact-label">{{ key }}</span>
+            <code>{{ value }}</code>
+          </div>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+
+    <div id="loading-overlay" class="loading-overlay" aria-hidden="true">
+      <div class="loading-card">
+        <div class="loading-orbit">
+          <span></span><span></span><span></span>
+        </div>
+        <p class="loading-title">Ejecutando comparación</p>
+        <p class="loading-hint">Resolviendo seeds, expandiendo grafo y fusionando rankings…</p>
+      </div>
+    </div>
+
+    <script src="/vendor/tom-select/tom-select.complete.min.js"></script>
+    <script src="/vendor/vis-9.1.2/vis-network.min.js"></script>
+    <script src="/static/local_review.js"></script>
+  </body>
+</html>

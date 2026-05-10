@@ -1,0 +1,11 @@
+{
+  "index_path": "data/noticias/lexical/bm25_index.pkl",
+  "document_count": 3815,
+  "text_column": "text_for_embedding",
+  "k1": 1.5,
+  "b": 0.75,
+  "tokenizer": "graphrag_search.TOKEN_PATTERN",
+  "index_sha256": "932a2e86e593bf4404bd909d5db90401d377edfcb5e3e2276c140992cbdd2a51",
+  "corpus_path": "data/noticias/procesadas/noticias_normalizadas.csv",
+  "corpus_sha256": "10ff490fcb88d7e610d16d6791dc4cd58295deeb8385000ce8be5ee60ea04e64"
+}

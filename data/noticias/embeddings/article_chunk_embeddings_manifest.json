@@ -1,0 +1,8 @@
+{
+  "dataset_name": "article_chunk_embeddings",
+  "provider": "fastembed",
+  "rows": 1097,
+  "dimension": 384,
+  "source_dataset": "data/noticias/procesadas/noticias_normalizadas.csv",
+  "language_filter": "en"
+}

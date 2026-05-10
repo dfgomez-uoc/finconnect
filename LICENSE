@@ -1,0 +1,40 @@
+FinConnect — Academic-Use License
+
+Copyright (c) 2026 Daniel Felipe Gómez Aristizábal.
+
+This package is the deliverable of a Master's thesis (Trabajo Final
+de Máster) submitted in the 2025–2026 academic year. It is provided
+free of charge for academic and research use, including reading,
+running, modifying, and citing the work for non-commercial purposes
+in scholarly contexts.
+
+Permission to use the source code, configurations, data, and
+documentation distributed in this package is granted under the
+following conditions:
+
+  1. The package, in whole or in part, may not be redistributed for
+     commercial gain.
+
+  2. Derivative academic work that builds on this package must cite
+     the underlying thesis and retain this notice.
+
+  3. The data shipped under `data/` is derived from third-party news
+     sources (The Guardian Content API and Tier-A RSS feeds) and is
+     redistributed here for the sole purpose of reproducing the
+     evaluation results documented in `EVALUATION.md`. The original
+     publishers retain all rights to the underlying content. Any
+     reuse of the article text for purposes other than reproducing
+     the evaluation must comply with the licenses of the upstream
+     sources.
+
+  4. The Wikidata-derived knowledge graph (`data/grafo/`) is
+     distributed under the terms of the Wikidata content license
+     (CC0). No additional restriction is imposed by this package.
+
+THE PACKAGE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE,
+ARISING FROM, OUT OF, OR IN CONNECTION WITH THE PACKAGE OR THE USE
+OR OTHER DEALINGS IN THE PACKAGE.

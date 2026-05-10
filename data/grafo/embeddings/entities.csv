@@ -1,0 +1,3109 @@
+node_id,label,node_type,text
+Q280457,A9.com,entity,A9.com
+Q128896,AMD,entity,AMD
+Q4859965,Absa Bank Uganda Limited,entity,Absa Bank Uganda Limited
+Q212599,Accor,entity,Accor
+Q83716,Aer Lingus,entity,Aer Lingus
+Q185339,Air Canada,entity,Air Canada
+Q51747,Air China,entity,Air China
+Q131005,Air France,entity,Air France
+Q69906,Air India,entity,Air India
+Q2311,Airbus SE,entity,Airbus SE
+Q37804477,Airlines for Europe,entity,Airlines for Europe
+Q565371,Alexander Schleicher GmbH & Co,entity,Alexander Schleicher GmbH & Co
+Q26921,Alfa Romeo,entity,Alfa Romeo
+Q20800404,Alphabet Inc.,entity,Alphabet Inc.
+Q26944,Alpine,entity,Alpine
+Q26952,Alvis Car and Engineering Company Ltd,entity,Alvis Car and Engineering Company Ltd
+Q2904929,Amana Corporation,entity,Amana Corporation
+Q3884,Amazon,entity,Amazon
+Q456157,Amazon Web Services,entity,Amazon Web Services
+Q32396,American Airlines,entity,American Airlines
+Q846570,Americans,entity,Americans
+Q116758847,Anthropic,entity,Anthropic
+Q312,Apple Inc.,entity,Apple Inc.
+Q621610,Applied Materials,entity,Applied Materials
+Q27893,ArcelorMittal,entity,ArcelorMittal
+Q48950722,Arctic LNG 2,entity,Arctic LNG 2
+Q27074,Aston Martin Lagonda,entity,Aston Martin Lagonda
+Q731938,AstraZeneca,entity,AstraZeneca
+Q408,Australia,entity,Australia
+Q739416,BAE Systems,entity,BAE Systems
+Q795933,BG Group,entity,BG Group
+Q625713,BHP Group,entity,BHP Group
+Q499707,BNP Paribas,entity,BNP Paribas
+Q152057,BP,entity,BP
+Q806640,Bank Melli Iran,entity,Bank Melli Iran
+Q487907,Bank of America,entity,Bank of America
+Q183231,Bank of England,entity,Bank of England
+Q627381,Bank of Scotland,entity,Bank of Scotland
+Q245343,Barclays,entity,Barclays
+Q1961036,Beats Electronics,entity,Beats Electronics
+Q956,Beijing,entity,Beijing
+Q27224,Bentley,entity,Bentley
+Q1330390,Big Oil,entity,Big Oil
+Q66,Boeing,entity,Boeing
+Q890353,Bofors,entity,Bofors
+Q223142,Box Office Mojo,entity,Box Office Mojo
+Q904589,Breda,entity,Breda
+Q8766,British Airways,entity,British Airways
+Q495830,British Energy,entity,British Energy
+Q920223,British Steel,entity,British Steel
+Q24910475,British Steel Ltd,entity,British Steel Ltd
+Q555925,Broadcom,entity,Broadcom
+Q153571,Brussels Airlines,entity,Brussels Airlines
+Q99,California,entity,California
+Q16,Canada,entity,Canada
+Q32141,Cathay Pacific,entity,Cathay Pacific
+Q524629,Chase Bank,entity,Chase Bank
+Q115564437,ChatGPT,entity,ChatGPT
+Q29570,Chevrolet,entity,Chevrolet
+Q319642,Chevron Corporation,entity,Chevron Corporation
+Q29610,Chrysler,entity,Chrysler
+Q332268,Ciao,entity,Ciao
+Q42830,Cisliano,entity,Cisliano
+Q6746,Citroën,entity,Citroën
+Q157617,Commerzbank AG,entity,Commerzbank AG
+Q285328,Commonwealth Bank,entity,Commonwealth Bank
+Q214763,ConocoPhillips,entity,ConocoPhillips
+Q1127536,Consolidated Edison,entity,Consolidated Edison
+Q121875386,CoreWeave,entity,CoreWeave
+Q590952,Credit Agricole Group,entity,Credit Agricole Group
+Q372657,Credit Suisse,entity,Credit Suisse
+Q389872,Crelan,entity,Crelan
+Q5192235,Cubic Corporation,entity,Cubic Corporation
+Q5206232,DTE Energy,entity,DTE Energy
+Q27539,Daimler Company,entity,Daimler Company
+Q460487,Dassault Aviation,entity,Dassault Aviation
+Q188920,Delta Air Lines,entity,Delta Air Lines
+Q66048,Deutsche Bank,entity,Deutsche Bank
+Q5275948,Digital Photography Review,entity,Digital Photography Review
+Q27564,Dodge,entity,Dodge
+Q677464,Dominion Energy,entity,Dominion Energy
+Q3045865,EDF Energy,entity,EDF Energy
+Q128577,ENEOS Holdings,entity,ENEOS Holdings
+Q79,Egypt,entity,Egypt
+Q43896148,Eli Lilly,entity,Eli Lilly
+Q317521,Elon Musk,entity,Elon Musk
+Q180432,Emirates,entity,Emirates
+Q4162216,Energetický a průmyslový holding,entity,Energetický a průmyslový holding
+Q938225,Energoatom,entity,Energoatom
+Q21,England,entity,England
+Q327646,Enron,entity,Enron
+Q1360409,Essar Group,entity,Essar Group
+Q46,Europe,entity,Europe
+Q168836,Eurowings,entity,Eurowings
+Q1383669,Exelon,entity,Exelon
+Q156238,ExxonMobil,entity,ExxonMobil
+Q53536,Federal Reserve System,entity,Federal Reserve System
+Q27586,Ferrari,entity,Ferrari
+Q1421914,Fives Group,entity,Fives Group
+Q356212,Fossil,entity,Fossil
+Q142,France,entity,France
+Q658789,Garmin Group,entity,Garmin Group
+Q502940,General Dynamics,entity,General Dynamics
+Q81965,General Motors,entity,General Motors
+Q183,Germany,entity,Germany
+Q169339,Glencore,entity,Glencore
+Q193326,Goldman Sachs,entity,Goldman Sachs
+Q95,Google,entity,Google
+Q1827543,Google Chrome Experiments,entity,Google Chrome Experiments
+Q17054505,Google Cloud Platform,entity,Google Cloud Platform
+Q963120,Google Developers,entity,Google Developers
+Q5583836,Google Flights,entity,Google Flights
+Q5583843,Google Help Forums,entity,Google Help Forums
+Q2327932,Google Moon,entity,Google Moon
+Q974700,Google Sky,entity,Google Sky
+Q16927666,Google Traffic,entity,Google Traffic
+Q5583801,Google Workspace Marketplace,entity,Google Workspace Marketplace
+Q5449851,Graphiq,entity,Graphiq
+Q129571669,Greening,entity,Greening
+Q463261,Grumman,entity,Grumman
+Q190464,HSBC,entity,HSBC
+Q5635861,HSBC Bank,entity,HSBC Bank
+Q1431491,His,entity,His
+Q53238,Hitachi,entity,Hitachi
+Q29281,Holden,entity,Holden
+Q9584,Honda,entity,Honda
+Q888643,Hormuz,entity,Hormuz
+Q196253,Hughes Aircraft Company,entity,Hughes Aircraft Company
+Q28,Hungary,entity,Hungary
+Q220189,HypoVereinsbank,entity,HypoVereinsbank
+Q4041077,INSTEAD,entity,INSTEAD
+Q187972,Iberia,entity,Iberia
+Q668,India,entity,India
+Q673231,Ineos,entity,Ineos
+Q248,Intel,entity,Intel
+Q806187,International Bank,entity,International Bank
+Q1666934,International Standard Industrial Classification,entity,International Standard Industrial Classification
+Q794,Iran,entity,Iran
+Q796,Iraq,entity,Iraq
+Q27,Ireland,entity,Ireland
+Q801,Israel,entity,Israel
+Q192314,JPMorgan Chase,entity,JPMorgan Chase
+Q17,Japan,entity,Japan
+Q161086,JetBlue Airways,entity,JetBlue Airways
+Q1518015,Jiangxi Copper Company Limited,entity,Jiangxi Copper Company Limited
+Q88313722,Jingye Group,entity,Jingye Group
+Q915496,John Wood Group plc,entity,John Wood Group plc
+Q170416,Koninklijke Philips NV,entity,Koninklijke Philips NV
+Q1899,Kyiv,entity,Kyiv
+Q30291091,L3Harris Technologies,entity,L3Harris Technologies
+Q35879,Lagonda,entity,Lagonda
+Q35886,Lamborghini,entity,Lamborghini
+Q35896,Lancia,entity,Lancia
+Q822,Lebanon,entity,Lebanon
+Q212900,Lehman Brothers,entity,Lehman Brothers
+Q24957727,Liberty House Group,entity,Liberty House Group
+Q213660,LinkedIn,entity,LinkedIn
+Q1146863,Live Search,entity,Live Search
+Q7233,Lockheed Corporation,entity,Lockheed Corporation
+Q7240,Lockheed Martin,entity,Lockheed Martin
+Q6667667,Logistics Specialist,entity,Logistics Specialist
+Q92561,London,entity,London
+Q9325,Lufthansa,entity,Lufthansa
+Q162189,Lufthansa CityLine,entity,Lufthansa CityLine
+Q329347,Lukoil,entity,Lukoil
+Q339025,MIM-104 Patriot,entity,MIM-104 Patriot
+Q738867,Maipo River,entity,Maipo River
+Q116595,Mango,entity,Mango
+Q1347782,Marvell Technology,entity,Marvell Technology
+Q35996,Mazda,entity,Mazda
+Q201815,McDonnell Douglas,entity,McDonnell Douglas
+Q27530,Mercedes-Benz Group,entity,Mercedes-Benz Group
+Q380,Meta,entity,Meta
+Q53085,Mexicana de Aviación,entity,Mexicana de Aviación
+Q1197548,Micron Technology,entity,Micron Technology
+Q2283,Microsoft,entity,Microsoft
+Q28136779,Microsoft Academic,entity,Microsoft Academic
+Q848985,Microsoft Developer Network,entity,Microsoft Developer Network
+Q20712437,Microsoft Garage,entity,Microsoft Garage
+Q7204,Middle East,entity,Middle East
+Q859510,Middle East Airlines - Air Liban,entity,Middle East Airlines - Air Liban
+Q183275,Mitsubishi,entity,Mitsubishi
+Q17081612,Moderna,entity,Moderna
+Q889363,Monster Inc.,entity,Monster Inc.
+Q334204,Morgan Stanley,entity,Morgan Stanley
+Q6970876,National Bank,entity,National Bank
+Q593733,National Iranian Oil Company,entity,National Iranian Oil Company
+Q378849,Navantia,entity,Navantia
+Q907311,Netflix,entity,Netflix
+Q502991,Neustadt,entity,Neustadt
+Q836945,Newcrest Mining,entity,Newcrest Mining
+Q20165,Nissan,entity,Nissan
+Q511031,Norsk Hydro,entity,Norsk Hydro
+Q329953,Northrop Grumman Corporation,entity,Northrop Grumman Corporation
+Q818846,Novo Nordisk,entity,Novo Nordisk
+Q182477,Nvidia,entity,Nvidia
+Q21708200,OpenAI,entity,OpenAI
+Q847931,Origin Energy,entity,Origin Energy
+Q650039,Our,entity,Our
+Q219136,Outlook.com,entity,Outlook.com
+Q718194,PDVSA,entity,PDVSA
+Q40971,Packard,entity,Packard
+Q843,Pakistan,entity,Pakistan
+Q19404767,Palantir,entity,Palantir
+Q56276186,Peloton,entity,Peloton
+Q148,People's Republic of China,entity,People's Republic of China
+Q7171150,Peruvian Corporation,entity,Peruvian Corporation
+Q210047,Petrobras,entity,Petrobras
+Q206921,Pfizer,entity,Pfizer
+Q156034,Pioneer Corporation,entity,Pioneer Corporation
+Q40993,Porsche,entity,Porsche
+Q135640371,Poweriti,entity,Poweriti
+Q173150,Pratt & Whitney,entity,Pratt & Whitney
+Q25434691,Proton,entity,Proton
+Q125999766,Putin,entity,Putin
+Q12013,Q12013,entity,Q12013
+Q14799884,Q14799884,entity,Q14799884
+Q364,Q364,entity,Q364
+Q3903488,Q3903488,entity,Q3903488
+Q4740860,Q4740860,entity,Q4740860
+Q48817537,Q48817537,entity,Q48817537
+Q7854718,Q7854718,entity,Q7854718
+Q866,Q866,entity,Q866
+Q9334,Q9334,entity,Q9334
+Q544847,Qualcomm,entity,Qualcomm
+Q252004,Rabobank,entity,Rabobank
+Q21660550,Radar (ex-Communist),entity,Radar (ex-Communist)
+Q154610,Rafael Advanced Defense Systems,entity,Rafael Advanced Defense Systems
+Q165708,Ram Trucks,entity,Ram Trucks
+Q156644,Raytheon,entity,Raytheon
+Q908931,Reliance Industries Limited,entity,Reliance Industries Limited
+Q6686,Renault,entity,Renault
+Q65080540,Renewable Energy Group,entity,Renewable Energy Group
+Q161544,Rheinmetall AG,entity,Rheinmetall AG
+Q821293,Rio Tinto Group,entity,Rio Tinto Group
+Q243278,Rolls-Royce,entity,Rolls-Royce
+Q514140,Rosatom,entity,Rosatom
+Q735261,Royal Bank of Canada,entity,Royal Bank of Canada
+Q12539487,Rusal,entity,Rusal
+Q159,Russia,entity,Russia
+Q7737,Russian,entity,Russian
+Q170614,Ryanair,entity,Ryanair
+Q1886126,Safran,entity,Safran
+Q115602131,Salesforce,entity,Salesforce
+Q941127,Salesforce,entity,Salesforce
+Q20718,Samsung Electronics,entity,Samsung Electronics
+Q846914,Santos,entity,Santos
+Q905998,Sasol,entity,Sasol
+Q679322,Saudi Aramco,entity,Saudi Aramco
+Q205012,Sberbank,entity,Sberbank
+Q451476,Scotiabank,entity,Scotiabank
+Q53227,Sharp Corporation,entity,Sharp Corporation
+Q1082029,She,entity,She
+Q154950,Shell,entity,Shell
+Q277115,Showa Shell Sekiyu,entity,Showa Shell Sekiyu
+Q163820,Silicon Valley,entity,Silicon Valley
+Q32245,Singapore Airlines,entity,Singapore Airlines
+Q7808625,Slack Technologies,entity,Slack Technologies
+Q3492619,Sonos,entity,Sonos
+Q884,South Korea,entity,South Korea
+Q193701,SpaceX,entity,SpaceX
+Q3495447,Stack Exchange,entity,Stack Exchange
+Q548278,Standard Chartered,entity,Standard Chartered
+Q181114,Stellantis North America,entity,Stellantis North America
+Q79883,Strait of Hormuz,entity,Strait of Hormuz
+Q172741,Subaru,entity,Subaru
+Q193007,Sukhoi,entity,Sukhoi
+Q18199129,Sway,entity,Sway
+Q201787,Swiss National Library,entity,Swiss National Library
+Q7663628,System Center Advisor,entity,System Center Advisor
+Q4457878,T-Bank,entity,T-Bank
+Q1516108,TC Energy,entity,TC Energy
+Q713418,TSMC,entity,TSMC
+Q865,Taiwan,entity,Taiwan
+Q3616,Tehran,entity,Tehran
+Q478214,Tesla,entity,Tesla
+Q188710,Thai Airways,entity,Thai Airways
+Q600178,The Hongkong and Shanghai Banking Corporation Limited,entity,The Hongkong and Shanghai Banking Corporation Limited
+Q107503601,The Metals Company,entity,The Metals Company
+Q160126,The Royal Bank of Scotland,entity,The Royal Bank of Scotland
+Q2444610,Torrent Group,entity,Torrent Group
+Q154037,TotalEnergies,entity,TotalEnergies
+Q53268,Toyota,entity,Toyota
+Q1537675,Trimble 3D Warehouse,entity,Trimble 3D Warehouse
+Q688452,Triodos Bank,entity,Triodos Bank
+Q109030760,Trump Media & Technology Group,entity,Trump Media & Technology Group
+Q7848104,Trust Bank Limited,entity,Trust Bank Limited
+Q109001687,Truth Social,entity,Truth Social
+Q4548,Turkish Airlines,entity,Turkish Airlines
+Q212,Ukraine,entity,Ukraine
+Q8798,Ukrainian,entity,Ukrainian
+Q867526,Ultimate Ears,entity,Ultimate Ears
+Q45568,UniCredit,entity,UniCredit
+Q174769,United Airlines,entity,United Airlines
+Q30,United States,entity,United States
+Q1283291,Valero Energy,entity,Valero Energy
+Q868259,Vestas,entity,Vestas
+Q174386,Vietnam Airlines,entity,Vietnam Airlines
+Q32277,Virgin Atlantic,entity,Virgin Atlantic
+Q246,Volkswagen,entity,Volkswagen
+Q156578,Volkswagen Group,entity,Volkswagen Group
+Q644459,Vought,entity,Vought
+Q1223,Washington,entity,Washington
+Q15330,Waymo,entity,Waymo
+Q744149,Wells Fargo,entity,Wells Fargo
+Q36678,West Bank,entity,West Bank
+Q130556185,White House,entity,White House
+Q113193939,Why,entity,Why
+Q1406826,WindEurope,entity,WindEurope
+Q1636958,Xiaomi,entity,Xiaomi
+Q27150165,Zapier,entity,Zapier
+Q9779,alphabet,entity,alphabet
+Q485396,analytics,entity,analytics
+Q11660,artificial intelligence,entity,artificial intelligence
+Q184199,automation,entity,automation
+Q190117,automotive industry,entity,automotive industry
+Q22687,bank,entity,bank
+Q99529212,battery industry,entity,battery industry
+Q196117,bending,entity,bending
+Q3575260,bijou,entity,bijou
+Q131784011,biopharmaceutical company,entity,biopharmaceutical company
+Q12303494,biotechnology industry,entity,biotechnology industry
+Q4830453,business,entity,business
+Q515,city,entity,city
+Q56557504,city of Iran,entity,city of Iran
+Q1067601,computer industry,entity,computer industry
+Q581105,consumer electronics,entity,consumer electronics
+Q73768396,consumer electronics industry,entity,consumer electronics industry
+Q167037,corporation,entity,corporation
+Q806718,economics of banking,entity,economics of banking
+Q1326885,electrical industry,entity,electrical industry
+Q306623,elgooG,entity,elgooG
+Q1341478,energy company,entity,energy company
+Q6881511,enterprise,entity,enterprise
+Q57774188,financial sector,entity,financial sector
+Q4039596,google.by,entity,google.by
+Q11661,information technology,entity,information technology
+Q1389311,integrated device manufacturer,entity,integrated device manufacturer
+Q6312959,junglee.com,entity,junglee.com
+Q6547045,like.com,entity,like.com
+Q323461,musk,entity,musk
+Q22656,petroleum,entity,petroleum
+Q507443,pharmaceutical industry,entity,pharmaceutical industry
+Q1153767,platform as a service,entity,platform as a service
+Q891723,public company,entity,public company
+Q1951366,public utility,entity,public utility
+Q872,radio,entity,radio
+Q2986369,semiconductor industry,entity,semiconductor industry
+Q22645,smartphone,entity,smartphone
+Q2045936,so.cl,entity,so.cl
+Q1058914,software company,entity,software company
+Q638608,software development,entity,software development
+Q880371,software industry,entity,software industry
+Q15847894,solar industry,entity,solar industry
+Q4234985,space-based economy,entity,space-based economy
+Q3406654,steel industry,entity,steel industry
+Q98161482,steelmaking factory,entity,steelmaking factory
+Q18388277,technology company,entity,technology company
+Q21157865,technology industry,entity,technology industry
+Q418,telecommunications,entity,telecommunications
+Q15614921,those,entity,those
+Q1241260,Ørsted,entity,Ørsted
+Q6103263,İş Yatırım,entity,İş Yatırım
+Q29637,Škoda Auto,entity,Škoda Auto
+Q24063850,.NET My Services,entity,.NET My Services
+Q20571273,.bing,entity,.bing
+Q2617469,.free,entity,.free
+Q20573011,.gle,entity,.gle
+Q20573262,.google,entity,.google
+Q25550682,.pioneer,entity,.pioneer
+Q24033137,.yamaxun,entity,.yamaxun
+Q25550681,.zappos,entity,.zappos
+Q16049689,.みんな,entity,.みんな
+Q4546763,108 North State Street,entity,108 North State Street
+Q170438,111 Eighth Avenue,entity,111 Eighth Avenue
+Q2807962,1500 Louisiana Street,entity,1500 Louisiana Street
+Q5453029,1st Franklin Financial,entity,1st Franklin Financial
+Q4349677,1st Volokolamsky Passage,entity,1st Volokolamsky Passage
+Q116002,200 West Street,entity,200 West Street
+Q4030613,2GIS,entity,2GIS
+Q2275601,30 Hudson Street,entity,30 Hudson Street
+Q28404263,40 Marsh Wall,entity,40 Marsh Wall
+Q4639808,505 Montgomery Street,entity,505 Montgomery Street
+Q247887,60 Wall Street,entity,60 Wall Street
+Q572887,8 Canada Square,entity,8 Canada Square
+Q4649096,A2SEA,entity,A2SEA
+Q58641733,ABSA Group Limited,entity,ABSA Group Limited
+Q288170,ACDelco,entity,ACDelco
+Q104479902,ADC Therapeutics,entity,ADC Therapeutics
+Q290304,ADIG,entity,ADIG
+Q720484,AGC,entity,AGC
+Q15134140,AGR Automotive Group,entity,AGR Automotive Group
+Q132451509,AI agent,entity,AI agent
+Q483676,AJet,entity,AJet
+Q33083031,AMD EPYC,entity,AMD EPYC
+Q12047069,AMD microprocessor,entity,AMD microprocessor
+Q295280,AMR Corporation,entity,AMR Corporation
+Q626955,ARBED,entity,ARBED
+Q304769,ARCO,entity,ARCO
+Q2819394,AS 24,entity,AS 24
+Q297214,ASB Bank,entity,ASB Bank
+Q213849,ATI Technologies,entity,ATI Technologies
+Q459083,ATR,entity,ATR
+Q25319,Aarhus,entity,Aarhus
+Q4664033,Abbey Life,entity,Abbey Life
+Q16053240,Abdolnaser Hemmati,entity,Abdolnaser Hemmati
+Q318128,AbeBooks,entity,AbeBooks
+Q36405,Aberdeen,entity,Aberdeen
+Q4670132,Abu Dhabi Gas Industries Limited,entity,Abu Dhabi Gas Industries Limited
+Q115478652,Accor Ennismore - Lifestyle Collective hotel brands,entity,Accor Ennismore - Lifestyle Collective hotel brands
+Q22987559,Acerta Pharma,entity,Acerta Pharma
+Q4673224,Aces Studio,entity,Aces Studio
+Q344341,Activision Blizzard,entity,Activision Blizzard
+Q53097,Acura,entity,Acura
+Q1318441,AdMob,entity,AdMob
+Q2823880,Adagio,entity,Adagio
+Q83473736,Adani Green Energy,entity,Adani Green Energy
+Q106206007,Adani Total Gas Limited,entity,Adani Total Gas Limited
+Q5112,Adelaide,entity,Adelaide
+Q357616,Aditya Mittal,entity,Aditya Mittal
+Q84915954,Admirals Club,entity,Admirals Club
+Q648074,Aer Lingus Regional,entity,Aer Lingus Regional
+Q105043990,Aer Lingus UK,entity,Aer Lingus UK
+Q2825566,Aer Turas,entity,Aer Turas
+Q4687942,Aera Energy,entity,Aera Energy
+Q4577956,Aermacchi,entity,Aermacchi
+Q392445,Aerojet Rocketdyne Holdings,entity,Aerojet Rocketdyne Holdings
+Q889,Afghanistan,entity,Afghanistan
+Q392357,Ageia,entity,Ageia
+Q112081321,Agouron Pharmaceuticals,entity,Agouron Pharmaceuticals
+Q24039505,Agricultural Mortgage Corporation,entity,Agricultural Mortgage Corporation
+Q1070,Ahmedabad,entity,Ahmedabad
+Q403685,Aichi Machine Industry,entity,Aichi Machine Industry
+Q406828,Air Astana,entity,Air Astana
+Q4355981,Air BC,entity,Air BC
+Q368781,Air Cambodia,entity,Air Cambodia
+Q666821,Air Canada Express,entity,Air Canada Express
+Q2828184,Air Canada Rouge,entity,Air Canada Rouge
+Q3089528,Air Canada Tango,entity,Air Canada Tango
+Q664721,Air China Cargo,entity,Air China Cargo
+Q162174,Air Dolomiti,entity,Air Dolomiti
+Q34215932,Air France Asie,entity,Air France Asie
+Q34216397,Air France Asie Cargo,entity,Air France Asie Cargo
+Q34217103,Air France Cargo,entity,Air France Cargo
+Q27666272,Air France Consulting,entity,Air France Consulting
+Q3951786,Air France Hop,entity,Air France Hop
+Q2828200,Air France Madame,entity,Air France Madame
+Q2828201,Air France Magazine,entity,Air France Magazine
+Q407237,Air France-KLM,entity,Air France-KLM
+Q407311,Air Hong Kong,entity,Air Hong Kong
+Q3172573,Air India Building,entity,Air India Building
+Q407357,Air India Footbal Club,entity,Air India Footbal Club
+Q4698035,Air India Limited,entity,Air India Limited
+Q407368,Air Inter,entity,Air Inter
+Q1585679,Air Liberté,entity,Air Liberté
+Q407478,Air Macau,entity,Air Macau
+Q4381038,Air Nova,entity,Air Nova
+Q2828219,Air Ontario,entity,Air Ontario
+Q26936286,AirPods,entity,AirPods
+Q4697690,AirTanker Services Limited,entity,AirTanker Services Limited
+Q110972115,Airbus Atlantic,entity,Airbus Atlantic
+Q118465008,Airbus Defence and Space France,entity,Airbus Defence and Space France
+Q134303142,Airbus Defence and Space GmbH,entity,Airbus Defence and Space GmbH
+Q1267943,Airbus Defence and Space Netherlands,entity,Airbus Defence and Space Netherlands
+Q155573,Airbus Helicopters,entity,Airbus Helicopters
+Q4698478,Airbus Operations Limited,entity,Airbus Operations Limited
+Q4698480,Airbus Operations S.A.S.,entity,Airbus Operations S.A.S.
+Q67,Airbus SAS,entity,Airbus SAS
+Q11493434,Aisan Industry,entity,Aisan Industry
+Q409907,Aisin Seiki,entity,Aisin Seiki
+Q107150954,Aktiengesellschaft für Vermögensverwertung,entity,Aktiengesellschaft für Vermögensverwertung
+Q3501086,Al Garhoud,entity,Al Garhoud
+Q63400080,Albert Bourla,entity,Albert Bourla
+Q230051,Alexa Internet,entity,Alexa Internet
+Q2336640,Aliiolani Hale,entity,Aliiolani Hale
+Q50656919,Alliance Rostec Auto,entity,Alliance Rostec Auto
+Q4732334,Alliance Truck Parts,entity,Alliance Truck Parts
+Q63481268,Alooma,entity,Alooma
+Q98930155,Alpine F1 Team,entity,Alpine F1 Team
+Q2552512,Alteon Training,entity,Alteon Training
+Q447855,Aluminum Corporation of China,entity,Aluminum Corporation of China
+Q16827762,Amalgamated Power Engineering,entity,Amalgamated Power Engineering
+Q48732422,Amazon Air,entity,Amazon Air
+Q456078,Amazon Appstore,entity,Amazon Appstore
+Q22906322,Amazon Books,entity,Amazon Books
+Q73136962,Amazon Czech Republic Services,entity,Amazon Czech Republic Services
+Q18511815,Amazon Echo,entity,Amazon Echo
+Q73136791,Amazon Europe Core,entity,Amazon Europe Core
+Q16203668,Amazon Fire TV,entity,Amazon Fire TV
+Q4740834,Amazon Fresh,entity,Amazon Fresh
+Q27676067,Amazon Go,entity,Amazon Go
+Q42323573,Amazon HQ2,entity,Amazon HQ2
+Q4042525,Amazon Lab126,entity,Amazon Lab126
+Q58196054,Amazon Logistic Prague,entity,Amazon Logistic Prague
+Q67937344,Amazon Logistics,entity,Amazon Logistics
+Q4740868,Amazon MGM Studios,entity,Amazon MGM Studios
+Q21086634,Amazon Prime,entity,Amazon Prime
+Q15279566,Amazon Prime Air,entity,Amazon Prime Air
+Q4740856,Amazon Prime Video,entity,Amazon Prime Video
+Q4740865,Amazon Publishing,entity,Amazon Publishing
+Q6418754,Amazon Robotics,entity,Amazon Robotics
+Q2593067,Amazon S3,entity,Amazon S3
+Q48596158,Amazon Spheres,entity,Amazon Spheres
+Q21175463,Amazon Technologies,entity,Amazon Technologies
+Q21015905,Amazon Tower I,entity,Amazon Tower I
+Q101521965,Amazon University Esports,entity,Amazon University Esports
+Q124609769,Amazon.com,entity,Amazon.com
+Q4742082,Ameco Beijing,entity,Ameco Beijing
+Q460593,Amedeo Felisa,entity,Amedeo Felisa
+Q4742937,American Airlines Group,entity,American Airlines Group
+Q463677,American Center,entity,American Center
+Q4744011,American Honda Motor Company,entity,American Honda Motor Company
+Q202791,American LaFrance,entity,American LaFrance
+Q468574,"American Legation, Tangier",entity,"American Legation, Tangier"
+Q15921667,American Legion,entity,American Legion
+Q2843066,American Way,entity,American Way
+Q470273,Ames,entity,Ames
+Q19938961,Amin H. Al-Nasser,entity,Amin H. Al-Nasser
+Q465952,Amoco,entity,Amoco
+Q124038384,Ampere,entity,Ampere
+Q727,Amsterdam,entity,Amsterdam
+Q5779930,Amuay refinery,entity,Amuay refinery
+Q482044,Amylin Pharmaceuticals,entity,Amylin Pharmaceuticals
+Q12334259,Andel Energy,entity,Andel Energy
+Q432929,Andrew Grove,entity,Andrew Grove
+Q94,Android,entity,Android
+Q4759462,Android sculptures,entity,Android sculptures
+Q41812531,Andy Jassy,entity,Andy Jassy
+Q4763389,Anglesey Aluminium,entity,Anglesey Aluminium
+Q21592167,Anglo Saxon Petroleum,entity,Anglo Saxon Petroleum
+Q1699945,Anholt Offshore Wind Farm,entity,Anholt Offshore Wind Farm
+Q59676501,Anne Rigail,entity,Anne Rigail
+Q3399477,"Anne-Marie-Louise Thélusson, Countess of Sorcy",entity,"Anne-Marie-Louise Thélusson, Countess of Sorcy"
+Q2893391,Anobit,entity,Anobit
+Q28037596,Anschütz,entity,Anschütz
+Q4777034,Antonio Vázquez Romero,entity,Antonio Vázquez Romero
+Q115754955,AppExchange,entity,AppExchange
+Q111464892,Apple Czech,entity,Apple Czech
+Q29000247,Apple Germany,entity,Apple Germany
+Q29000259,Apple Israel,entity,Apple Israel
+Q137672799,Apple Korea,entity,Apple Korea
+Q18010990,Apple Pay,entity,Apple Pay
+Q105810600,Apple Sales International,entity,Apple Sales International
+Q421253,Apple Store,entity,Apple Store
+Q270285,Apple TV,entity,Apple TV
+Q18010946,Apple Watch,entity,Apple Watch
+Q28974288,Applied Materials (Israel),entity,Applied Materials (Israel)
+Q28974289,Applied Materials (Singapore),entity,Applied Materials (Singapore)
+Q116971629,Applied Materials India,entity,Applied Materials India
+Q4784012,Aramco Financial Services Company,entity,Aramco Financial Services Company
+Q4784015,Aramco Training Services,entity,Aramco Training Services
+Q29123967,ArcelorMittal (Belgium),entity,ArcelorMittal (Belgium)
+Q30338806,ArcelorMittal (France),entity,ArcelorMittal (France)
+Q30338807,ArcelorMittal (Germany),entity,ArcelorMittal (Germany)
+Q631839,ArcelorMittal Bremen,entity,ArcelorMittal Bremen
+Q631845,ArcelorMittal Eisenhüttenstadt,entity,ArcelorMittal Eisenhüttenstadt
+Q4687001,ArcelorMittal Galați,entity,ArcelorMittal Galați
+Q491289,ArcelorMittal Kryvyi Rih,entity,ArcelorMittal Kryvyi Rih
+Q951658,ArcelorMittal Poland,entity,ArcelorMittal Poland
+Q11822675,ArcelorMittal Poland,entity,ArcelorMittal Poland
+Q29123965,ArcelorMittal Spain,entity,ArcelorMittal Spain
+Q27543291,ArcelorMittal Tubular Products Karviná,entity,ArcelorMittal Tubular Products Karviná
+Q27543458,ArcelorMittal Tubular Products Ostrava,entity,ArcelorMittal Tubular Products Ostrava
+Q30268776,Archigen Biotech,entity,Archigen Biotech
+Q15214965,Ardian,entity,Ardian
+Q26203805,Arlanxeo,entity,Arlanxeo
+Q4793700,Armor Holdings,entity,Armor Holdings
+Q9630766,Arrow Energy,entity,Arrow Energy
+Q3624413,Artigiancassa,entity,Artigiancassa
+Q2866045,Arval BNP Paribas Group,entity,Arval BNP Paribas Group
+Q4856031,Arvest Tower,entity,Arvest Tower
+Q4807249,Askville,entity,Askville
+Q63049904,Aston Martin,entity,Aston Martin
+Q750016,Aston Martin Racing,entity,Aston Martin Racing
+Q17998404,Astra Honda Motor,entity,Astra Honda Motor
+Q30268710,AstraZeneca,entity,AstraZeneca
+Q1335294,AstraZeneca (United States),entity,AstraZeneca (United States)
+Q30338680,AstraZeneca AB,entity,AstraZeneca AB
+Q28971320,AstraZeneca Canada,entity,AstraZeneca Canada
+Q58195139,AstraZeneca Czech Republic s.r.o.,entity,AstraZeneca Czech Republic s.r.o.
+Q30268707,AstraZeneca Farmaceutica Spain S.A.,entity,AstraZeneca Farmaceutica Spain S.A.
+Q30338681,AstraZeneca India,entity,AstraZeneca India
+Q28971322,AstraZeneca Korea,entity,AstraZeneca Korea
+Q43896179,AstraZeneca Oy,entity,AstraZeneca Oy
+Q28971321,AstraZeneca PTY,entity,AstraZeneca PTY
+Q390562,Athlon,entity,Athlon
+Q23556,Atlanta,entity,Atlanta
+Q178765,Atlantic Southeast Airlines,entity,Atlantic Southeast Airlines
+Q958900,Atomenergoprom,entity,Atomenergoprom
+Q558639,Atomflot,entity,Atomflot
+Q757657,Atomstroyexport,entity,Atomstroyexport
+Q758559,Auburn Hills,entity,Auburn Hills
+Q23317,Audi AG,entity,Audi AG
+Q265618,Audi Sport,entity,Audi Sport
+Q366651,Audible,entity,Audible
+Q16559,Austin,entity,Austin
+Q781770,Austrian Airlines,entity,Austrian Airlines
+Q16835875,AuthenTec,entity,AuthenTec
+Q11293327,"AutoTechnicJapan CO.,LTD",entity,"AutoTechnicJapan CO.,LTD"
+Q787901,Automotive Energy Supply Corporation,entity,Automotive Energy Supply Corporation
+Q2277744,Avanade,entity,Avanade
+Q790771,Aviaco,entity,Aviaco
+Q6397,Avignon,entity,Avignon
+Q2309,AvtoVAZ,entity,AvtoVAZ
+Q725967,Azure,entity,Azure
+Q22906601,B2B e-commerce,entity,B2B e-commerce
+Q8779,BA CityFlyer,entity,BA CityFlyer
+Q795487,BA Connect,entity,BA Connect
+Q118904309,BA EuroFlyer,entity,BA EuroFlyer
+Q4834519,BAE Systems AB,entity,BAE Systems AB
+Q4834515,BAE Systems Australia,entity,BAE Systems Australia
+Q4834520,"BAE Systems Electronics, Intelligence & Support",entity,"BAE Systems Electronics, Intelligence & Support"
+Q4834524,BAE Systems Inc.,entity,BAE Systems Inc.
+Q4834527,BAE Systems Maritime – Naval Ships,entity,BAE Systems Maritime – Naval Ships
+Q3631692,BAE Systems Platforms & Services,entity,BAE Systems Platforms & Services
+Q814712,BAIC Group,entity,BAIC Group
+Q795469,BATS Global Markets,entity,BATS Global Markets
+Q29650125,BAULIGA,entity,BAULIGA
+Q795898,BGL BNP Paribas,entity,BGL BNP Paribas
+Q30338557,BHP Billiton (Canada),entity,BHP Billiton (Canada)
+Q30343853,BHP Billiton (Netherlands),entity,BHP Billiton (Netherlands)
+Q2883409,BMCI,entity,BMCI
+Q26678,BMW,entity,BMW
+Q109414146,BNP PARIBAS PERSONAL FINANCE,entity,BNP PARIBAS PERSONAL FINANCE
+Q796826,BNP Paribas Asset Management,entity,BNP Paribas Asset Management
+Q20744004,BNP Paribas Bank Polska,entity,BNP Paribas Bank Polska
+Q66424368,BNP Paribas Factor,entity,BNP Paribas Factor
+Q796827,BNP Paribas Fortis,entity,BNP Paribas Fortis
+Q2877318,BNP Paribas Real Estate,entity,BNP Paribas Real Estate
+Q20659273,BP Europa SE,entity,BP Europa SE
+Q28974620,BP Exploration (Alaska),entity,BP Exploration (Alaska)
+Q30338208,BP Gas Europe,entity,BP Gas Europe
+Q30338210,BP Norge,entity,BP Norge
+Q64087,Baar,entity,Baar
+Q2509805,Bagsværd,entity,Bagsværd
+Q643536,BahnTower,entity,BahnTower
+Q398,Bahrain,entity,Bahrain
+Q8239905,Bahía de Bizkaia Power Station,entity,Bahía de Bizkaia Power Station
+Q4848455,Baillie Gifford,entity,Baillie Gifford
+Q339546,Baku–Tbilisi–Ceyhan pipeline,entity,Baku–Tbilisi–Ceyhan pipeline
+Q2201225,Banca Nazionale del Lavoro,entity,Banca Nazionale del Lavoro
+Q19903171,Banca dell'Umbria 1462,entity,Banca dell'Umbria 1462
+Q23035319,Banca d’America e d’Italia,entity,Banca d’America e d’Italia
+Q697619,Bank Austria,entity,Bank Austria
+Q2554475,Bank Insinger de Beaufort,entity,Bank Insinger de Beaufort
+Q586913,Bank of America Financial Center,entity,Bank of America Financial Center
+Q3719120,Bank of America Merrill Lynch,entity,Bank of America Merrill Lynch
+Q499486,Bank of America Plaza,entity,Bank of America Plaza
+Q4856038,Bank of America Plaza,entity,Bank of America Plaza
+Q328505,Bank of America Tower,entity,Bank of America Tower
+Q806680,Bank of Communications,entity,Bank of Communications
+Q63637740,Bank of England building in London,entity,Bank of England building in London
+Q3633842,Bank of Sicily,entity,Bank of Sicily
+Q106856766,Bankers Industrial Development,entity,Bankers Industrial Development
+Q4856817,Bankwest,entity,Bankwest
+Q1776564,Banque du Liban,entity,Banque du Liban
+Q2883616,Baojun,entity,Baojun
+Q29488227,Barclays Bank,entity,Barclays Bank
+Q113291684,Barclays Bank PLC  France,entity,Barclays Bank PLC  France
+Q590271,Barclays Investment Bank,entity,Barclays Investment Bank
+Q2016017,Barrow Offshore Wind Farm,entity,Barrow Offshore Wind Farm
+Q20267733,Bataafsche Import Maatschappij,entity,Bataafsche Import Maatschappij
+Q2980329,Bataafse Petroleum Maatschappij,entity,Bataafse Petroleum Maatschappij
+Q119214,Bath County Pumped Storage Station,entity,Bath County Pumped Storage Station
+Q810783,Bath Iron Works,entity,Bath Iron Works
+Q123131437,Battery Manufacturing,entity,Battery Manufacturing
+Q2892884,Bears FC,entity,Bears FC
+Q81063275,Beat Games,entity,Beat Games
+Q29364691,Beats Pill+,entity,Beats Pill+
+Q22906681,BebaPay,entity,BebaPay
+Q55697403,Beijing Airlines,entity,Beijing Airlines
+Q42751778,"Beijing Infrastructure Investment Co., Ltd.",entity,"Beijing Infrastructure Investment Co., Ltd."
+Q3820,Beirut,entity,Beirut
+Q184,Belarus,entity,Belarus
+Q31,Belgium,entity,Belgium
+Q818338,Benton Harbor,entity,Benton Harbor
+Q4153367,Bereke Bank,entity,Bereke Bank
+Q4891523,Bergen Engines,entity,Bergen Engines
+Q217583,Berkshire Hathaway,entity,Berkshire Hathaway
+Q6750,Berliet,entity,Berliet
+Q821423,Berliner Bank,entity,Berliner Bank
+Q70,Bern,entity,Bern
+Q584451,Bethesda,entity,Bethesda
+Q1144537,Bethpage,entity,Bethpage
+Q56035140,Bettina Orlopp,entity,Bettina Orlopp
+Q1107991,BharatBenz,entity,BharatBenz
+Q978096,BigPark,entity,BigPark
+Q4904867,BigQuery,entity,BigQuery
+Q19663112,Bill Winters,entity,Bill Winters
+Q863516,Binary Runtime Environment for Wireless,entity,Binary Runtime Environment for Wireless
+Q219635,BlackRock,entity,BlackRock
+Q881182,Blair House,entity,Blair House
+Q171186,Blogger,entity,Blogger
+Q2907127,BlueLink,entity,BlueLink
+Q5440396,Board of Governors of the Federal Reserve System,entity,Board of Governors of the Federal Reserve System
+Q55819738,Bob Swan,entity,Bob Swan
+Q30315155,Body Labs,entity,Body Labs
+Q6394,Boeing 707,entity,Boeing 707
+Q6401,Boeing 717,entity,Boeing 717
+Q833212,Boeing 720,entity,Boeing 720
+Q6409,Boeing 727,entity,Boeing 727
+Q6387,Boeing 737,entity,Boeing 737
+Q179,Boeing 747,entity,Boeing 747
+Q6418,Boeing 757,entity,Boeing 757
+Q6423,Boeing 767,entity,Boeing 767
+Q6425,Boeing 777,entity,Boeing 777
+Q51843990,Boeing 787 #363,entity,Boeing 787 #363
+Q6428,Boeing 787 Dreamliner,entity,Boeing 787 Dreamliner
+Q4937115,Boeing Aircraft Holding Company,entity,Boeing Aircraft Holding Company
+Q4937112,Boeing Australia,entity,Boeing Australia
+Q211369,Boeing C-17 Globemaster III,entity,Boeing C-17 Globemaster III
+Q209613,Boeing CH-47 Chinook,entity,Boeing CH-47 Chinook
+Q890180,Boeing Canada,entity,Boeing Canada
+Q4937128,Boeing Capital,entity,Boeing Capital
+Q8793,Boeing Commercial Airplanes,entity,Boeing Commercial Airplanes
+Q795324,"Boeing Defense, Space & Security",entity,"Boeing Defense, Space & Security"
+Q16843918,Boeing International Corporation India Private Limited,entity,Boeing International Corporation India Private Limited
+Q961568,Boeing International Headquarters,entity,Boeing International Headquarters
+Q611401,Boeing P-8 Poseidon,entity,Boeing P-8 Poseidon
+Q4937150,Boeing Plant 1,entity,Boeing Plant 1
+Q374451,Boeing Rotorcraft Systems,entity,Boeing Rotorcraft Systems
+Q28974597,Boeing Spain,entity,Boeing Spain
+Q4937132,Boeing UK,entity,Boeing UK
+Q35775,Boise,entity,Boise
+Q3447187,Bolshaya Ordynka Street,entity,Bolshaya Ordynka Street
+Q4942500,Bonny Gas Transport,entity,Bonny Gas Transport
+Q7719162,Book Depository,entity,Book Depository
+Q893869,Borkum Riffgrund Offshore Wind Farms,entity,Borkum Riffgrund Offshore Wind Farms
+Q2298325,Boston Dynamics,entity,Boston Dynamics
+Q4947928,Boston Harbor Hotel,entity,Boston Harbor Hotel
+Q172455,Boulogne-Billancourt,entity,Boulogne-Billancourt
+Q2362964,Bpifrance,entity,Bpifrance
+Q4954942,Bradley Horowitz,entity,Bradley Horowitz
+Q8084438,Braeburn Capital,entity,Braeburn Capital
+Q155,Brazil,entity,Brazil
+Q12572999,Brian Krzanich,entity,Brian Krzanich
+Q912811,Brian Moynihan,entity,Brian Moynihan
+Q917671,Brisbane,entity,Brisbane
+Q530523,Bristol Siddeley,entity,Bristol Siddeley
+Q3644995,British Airtours,entity,British Airtours
+Q4969419,British Airways Limited,entity,British Airways Limited
+Q1054923,British Hong Kong,entity,British Hong Kong
+Q2046187,British Leyland,entity,British Leyland
+Q790060,Broadcom,entity,Broadcom
+Q50379826,Broadcom (Canada),entity,Broadcom (Canada)
+Q50379825,Broadcom (Ireland),entity,Broadcom (Ireland)
+Q28975963,Broadcom (Israel),entity,Broadcom (Israel)
+Q28975962,Broadcom (Singapore),entity,Broadcom (Singapore)
+Q50379828,Broadcom (United Kingdom),entity,Broadcom (United Kingdom)
+Q51693,Brownsville,entity,Brownsville
+Q4978918,Brunei LNG,entity,Brunei LNG
+Q239,Brussels,entity,Brussels
+Q28934,Brussels Airport,entity,Brussels Airport
+Q240,Brussels-Capital Region,entity,Brussels-Capital Region
+Q27450038,Budapesti Erőmű,entity,Budapesti Erőmű
+Q4985941,BufferBox,entity,BufferBox
+Q27401,Bugatti,entity,Bugatti
+Q4997299,Bump,entity,Bump
+Q39561,Burbank,entity,Burbank
+Q4999281,Burlington Resources,entity,Burlington Resources
+Q28405579,Business Growth Fund,entity,Business Growth Fund
+Q55165235,Buzz,entity,Buzz
+Q115649193,C. C. Wei,entity,C. C. Wei
+Q109609662,C. S. Venkatakrishnan,entity,C. S. Venkatakrishnan
+Q107139070,C.H.F. Müller,entity,C.H.F. Müller
+Q1128353,CASA,entity,CASA
+Q1023871,CMC Markets,entity,CMC Markets
+Q5100191,CTBC Bank,entity,CTBC Bank
+Q1022707,Caceis,entity,Caceis
+Q72371228,Cadillac Europe,entity,Cadillac Europe
+Q5016792,Caedmon Audio,entity,Caedmon Audio
+Q2933291,Caisse de dépôt et placement du Québec,entity,Caisse de dépôt et placement du Québec
+Q5019414,Caledonian Airways,entity,Caledonian Airways
+Q36312,Calgary,entity,Calgary
+Q14932155,Calico,entity,Calico
+Q5023967,Calsonic Kansei,entity,Calsonic Kansei
+Q2300682,Cambria,entity,Cambria
+Q49111,Cambridge,entity,Cambridge
+Q350,Cambridge,entity,Cambridge
+Q5025351,Cambridge Antibody Technology,entity,Cambridge Antibody Technology
+Q5025360,Cambridge Biomedical Campus,entity,Cambridge Biomedical Campus
+Q505275,Capital Group Companies,entity,Capital Group Companies
+Q85750542,Capital Research Global Investors,entity,Capital Research Global Investors
+Q104626435,Capital Ventures International,entity,Capital Ventures International
+Q1034670,Capitalia,entity,Capitalia
+Q1533,Caracas,entity,Caracas
+Q786711,Cardif,entity,Cardif
+Q30254491,Carmeq,entity,Carmeq
+Q1045681,Carsten Spohr,entity,Carsten Spohr
+Q3661950,Cassa di Risparmio della Marca Trivigiana,entity,Cassa di Risparmio della Marca Trivigiana
+Q24952874,Cassa di Risparmio di Carpi,entity,Cassa di Risparmio di Carpi
+Q28668549,Cassa di Risparmio di Trieste,entity,Cassa di Risparmio di Trieste
+Q21207386,"Cassa di Risparmio di Verona, Vicenza, Belluno e Ancona",entity,"Cassa di Risparmio di Verona, Vicenza, Belluno e Ancona"
+Q106859693,Cassin Networks ApS,entity,Cassin Networks ApS
+Q1049970,Castrol,entity,Castrol
+Q5050816,Castrol India,entity,Castrol India
+Q32436,Cathay Dragon,entity,Cathay Dragon
+Q10926935,Cathay Pacific Cargo,entity,Cathay Pacific Cargo
+Q97195333,Cathay Pacific Catering Services,entity,Cathay Pacific Catering Services
+Q259013,Centrica,entity,Centrica
+Q289362,Cerberus Capital Management,entity,Cerberus Capital Management
+Q1057718,Cetelem,entity,Cetelem
+Q10564479,Changan Ford Mazda,entity,Changan Ford Mazda
+Q5072376,Channel 9,entity,Channel 9
+Q32159211,Charles Woodburn,entity,Charles Woodburn
+Q18386868,Charlie Scharf,entity,Charlie Scharf
+Q16565,Charlotte,entity,Charlotte
+Q5087180,Chase Paymentech,entity,Chase Paymentech
+Q1019658,Chatuchak,entity,Chatuchak
+Q5089641,Cheil Worldwide,entity,Cheil Worldwide
+Q5090112,Chelsea Market,entity,Chelsea Market
+Q30338413,Chevron (Australia),entity,Chevron (Australia)
+Q30338412,Chevron (Canada),entity,Chevron (Canada)
+Q30274058,Chevron (Netherlands),entity,Chevron (Netherlands)
+Q5094438,Chevron Phillips Chemical,entity,Chevron Phillips Chemical
+Q1297,Chicago,entity,Chicago
+Q298,Chile,entity,Chile
+Q866852,China National Aviation Corporation,entity,China National Aviation Corporation
+Q10874735,China National Aviation Fuel,entity,China National Aviation Fuel
+Q29017849,China National Aviation Holding,entity,China National Aviation Holding
+Q124343324,Chinese state-owned enterprise,entity,Chinese state-owned enterprise
+Q51641672,Christian Sewing,entity,Christian Sewing
+Q1211075,Chrome Web Store,entity,Chrome Web Store
+Q79531,ChromeOS,entity,ChromeOS
+Q5114658,Chrysler Headquarters and Technology Center,entity,Chrysler Headquarters and Technology Center
+Q17986501,Circassia Pharmaceuticals,entity,Circassia Pharmaceuticals
+Q113328725,Citroën Argentina,entity,Citroën Argentina
+Q111993637,CityDrive,entity,CityDrive
+Q5122952,CityFlyer Express,entity,CityFlyer Express
+Q548711,Clarion,entity,Clarion
+Q1095605,Claris,entity,Claris
+Q118876059,Claude,entity,Claude
+Q5132401,ClickSoftware Technologies,entity,ClickSoftware Technologies
+Q1100995,Clickair,entity,Clickair
+Q111431417,Clipchamp Pty Ltd,entity,Clipchamp Pty Ltd
+Q5137000,Clyde Refinery,entity,Clyde Refinery
+Q28669136,Coalinga Solar Power Plant,entity,Coalinga Solar Power Plant
+Q240638,CodePlex,entity,CodePlex
+Q404455,"Colin Marshall, Baron Marshall of Knightsbridge",entity,"Colin Marshall, Baron Marshall of Knightsbridge"
+Q365,Cologne,entity,Cologne
+Q48817502,Columbia Data Center,entity,Columbia Data Center
+Q5151724,ComiXology,entity,ComiXology
+Q1115422,Commerz Real,entity,Commerz Real
+Q151765,Commerzbank Tower,entity,Commerzbank Tower
+Q1773085,Compañía Colombiana Automotriz,entity,Compañía Colombiana Automotriz
+Q30338325,ConocoPhillips (Canada),entity,ConocoPhillips (Canada)
+Q30338326,ConocoPhillips (Qatar),entity,ConocoPhillips (Qatar)
+Q5162109,ConocoPhillips Alaska,entity,ConocoPhillips Alaska
+Q17762703,ConocoPhillips Skandinavia,entity,ConocoPhillips Skandinavia
+Q116394331,Consolidated Edison Company of New York,entity,Consolidated Edison Company of New York
+Q1115414,Consors Finanz,entity,Consors Finanz
+Q836947,Convair,entity,Convair
+Q246157,Corbel,entity,Corbel
+Q5788993,Corpoven,entity,Corpoven
+Q537608,Cortal Consors,entity,Cortal Consors
+Q5173399,Corumbá,entity,Corumbá
+Q1104787,Coty,entity,Coty
+Q3696285,Coutts,entity,Coutts
+Q6225,Coventry,entity,Coventry
+Q2564082,Craig R. Barrett,entity,Craig R. Barrett
+Q844908,Crawley,entity,Crawley
+Q477016,Creative Technology,entity,Creative Technology
+Q12738367,Credex Bank,entity,Credex Bank
+Q596970,Credito Italiano,entity,Credito Italiano
+Q648810,Crewe,entity,Crewe
+Q110471964,Cristiano Amon,entity,Cristiano Amon
+Q5189488,Crown corporation,entity,Crown corporation
+Q96631842,Crucial,entity,Crucial
+Q42377899,Cruise,entity,Cruise
+Q3006172,Crédit Agricole Corporate and Investment Bank,entity,Crédit Agricole Corporate and Investment Bank
+Q2938832,Crédit Agricole Italia,entity,Crédit Agricole Italia
+Q779722,Crédit Lyonnais,entity,Crédit Lyonnais
+Q16545085,Crédit agricole assurances,entity,Crédit agricole assurances
+Q17354360,Crédit agricole de La Réunion,entity,Crédit agricole de La Réunion
+Q493378,Culver City,entity,Culver City
+Q189471,Cupertino,entity,Cupertino
+Q104711449,Custody Bank of Japan,entity,Custody Bank of Japan
+Q48997925,Customer data platform,entity,Customer data platform
+Q229,Cyprus,entity,Cyprus
+Q213,Czech Republic,entity,Czech Republic
+Q960192,D-VHS,entity,D-VHS
+Q5203364,D.C. Armory,entity,D.C. Armory
+Q105078662,DALL-E,entity,DALL-E
+Q5204335,DATAllegro,entity,DATAllegro
+Q63809138,DCR Investment,entity,DCR Investment
+Q30338134,DONG Energy (Norway),entity,DONG Energy (Norway)
+Q27460,Dacia,entity,Dacia
+Q5207720,Dacor,entity,Dacor
+Q27511,Daihatsu,entity,Daihatsu
+Q386598,Daimler Buses,entity,Daimler Buses
+Q1157621,Daimler Financial Services,entity,Daimler Financial Services
+Q5209438,Daimler India Commercial Vehicles Pvt. Ltd.,entity,Daimler India Commercial Vehicles Pvt. Ltd.
+Q30343913,Daimler Japan,entity,Daimler Japan
+Q1157624,Daimler Truck,entity,Daimler Truck
+Q16834431,Daimler Truck North America,entity,Daimler Truck North America
+Q5210916,Dalian Airlines,entity,Dalian Airlines
+Q16557,Dallas,entity,Dallas
+Q5215986,"Danger, Inc.",entity,"Danger, Inc."
+Q11774225,Daniel Křetínský,entity,Daniel Křetínský
+Q19948042,Daniel Maté,entity,Daniel Maté
+Q28835744,Dansk Shell,entity,Dansk Shell
+Q28018191,Darren Woods,entity,Darren Woods
+Q4889486,Dassault Falcon Jet,entity,Dassault Falcon Jet
+Q17625587,Dassault Falcon Service,entity,Dassault Falcon Service
+Q1434948,Dassault Group,entity,Dassault Group
+Q200038,Dassault Mirage 2000,entity,Dassault Mirage 2000
+Q56649486,Data:Lab Munich,entity,Data:Lab Munich
+Q27543,Datsun,entity,Datsun
+Q2704273,David Brown Corporation,entity,David Brown Corporation
+Q29641838,David M. Solomon,entity,David M. Solomon
+Q5237838,David Murray,entity,David Murray
+Q21015906,Day 1,entity,Day 1
+Q41147793,De Norske Salpeterverker,entity,De Norske Salpeterverker
+Q15888178,Deichmanns Aue 31–37,entity,Deichmanns Aue 31–37
+Q27903081,Delaware Management Business Trust,entity,Delaware Management Business Trust
+Q4157218,Delovaya Stolitsa,entity,Delovaya Stolitsa
+Q84914142,Delta Sky Club,entity,Delta Sky Club
+Q5255058,Demandware,entity,Demandware
+Q35,Denmark,entity,Denmark
+Q176508,Denso,entity,Denso
+Q2381970,Denza,entity,Denza
+Q12439,Detroit,entity,Detroit
+Q1201531,Detroit Diesel,entity,Detroit Diesel
+Q67287224,Deutsche Accumotive,entity,Deutsche Accumotive
+Q30338593,Deutsche Bank,entity,Deutsche Bank
+Q440082,Deutsche Bank Building,entity,Deutsche Bank Building
+Q1202179,Deutsche Bank IBCF,entity,Deutsche Bank IBCF
+Q9206601,Deutsche Bank Polska,entity,Deutsche Bank Polska
+Q110016607,Deutsche Bank Trust Company Americas,entity,Deutsche Bank Trust Company Americas
+Q107102864,Deutsche Beamten-Zentralbank,entity,Deutsche Beamten-Zentralbank
+Q708835,Deutsche Postbank,entity,Deutsche Postbank
+Q268915,Dhahran,entity,Dhahran
+Q5271745,Diapers.com,entity,Diapers.com
+Q183557,Dieppe,entity,Dieppe
+Q94994523,Dieter Vranckx,entity,Dieter Vranckx
+Q598944,Digital Compact Cassette,entity,Digital Compact Cassette
+Q27987884,Digiteq Automotive,entity,Digiteq Automotive
+Q577775,Dino,entity,Dino
+Q30253607,Displaytech Incorporated,entity,Displaytech Incorporated
+Q107525448,Dmitri Dolgov,entity,Dmitri Dolgov
+Q5287835,Dodge Building,entity,Dodge Building
+Q1234590,Dofasco,entity,Dofasco
+Q5291084,Dominion Transmission,entity,Dominion Transmission
+Q132396198,Donald Neil Sanders,entity,Donald Neil Sanders
+Q5295884,Dongfeng Honda,entity,Dongfeng Honda
+Q5295889,Dongfeng Motor Company Limited,entity,Dongfeng Motor Company Limited
+Q18816188,Dongfeng Renault,entity,Dongfeng Renault
+Q136696369,Dordtse Metaalindustrie Johan de Witt,entity,Dordtse Metaalindustrie Johan de Witt
+Q2665841,Double Helix Games,entity,Double Helix Games
+Q5300803,Doug Parker,entity,Doug Parker
+Q236448,Dragon,entity,Dragon
+Q98785815,Dreamworks Interactive,entity,Dreamworks Interactive
+Q1258529,Dresdner Bank,entity,Dresdner Bank
+Q1258901,Driebergen-Rijsenburg,entity,Driebergen-Rijsenburg
+Q612,Dubai,entity,Dubai
+Q178021,Dublin Airport,entity,Dublin Airport
+Q910674,Ducati Corse,entity,Ducati Corse
+Q3041087,Duke Energy Center,entity,Duke Energy Center
+Q4127504,Dukhov Automatics Research Institute,entity,Dukhov Automatics Research Institute
+Q54869935,Dussur,entity,Dussur
+Q370217,Dustin Moskovitz,entity,Dustin Moskovitz
+Q1718,Düsseldorf,entity,Düsseldorf
+Q2607502,E-Trade,entity,E-Trade
+Q884087,EADS EFW,entity,EADS EFW
+Q1640290,ENEOS,entity,ENEOS
+Q11226745,ENEOS Group,entity,ENEOS Group
+Q54935960,EOP & HOKA,entity,EOP & HOKA
+Q58196904,EOP Distribuce,entity,EOP Distribuce
+Q50300079,EP Cargo,entity,EP Cargo
+Q15807039,EP Energy,entity,EP Energy
+Q27450015,EP Energy Trading,entity,EP Energy Trading
+Q104245554,EP Group,entity,EP Group
+Q27449963,EP Infrastructure,entity,EP Infrastructure
+Q55589657,EP Logistics International,entity,EP Logistics International
+Q27485599,EP Power Europe,entity,EP Power Europe
+Q27485968,EP Produzione,entity,EP Produzione
+Q67811534,EP Real Estate,entity,EP Real Estate
+Q136821245,EP Slovakia,entity,EP Slovakia
+Q58205863,EP Sourcing,entity,EP Sourcing
+Q67805919,EPH Financing CZ,entity,EPH Financing CZ
+Q107490701,EPIF Investments,entity,EPIF Investments
+Q46964447,EPPE Germany,entity,EPPE Germany
+Q67811832,EVO - Komořany,entity,EVO - Komořany
+Q5324991,EagleBank,entity,EagleBank
+Q110253378,Eapteka,entity,Eapteka
+Q754618,East Hartford,entity,East Hartford
+Q1203521,Ebisu,entity,Ebisu
+Q5332198,Eccles Building,entity,Eccles Building
+Q736,Ecuador,entity,Ecuador
+Q32374551,Ed Bastian,entity,Ed Bastian
+Q24795213,Eddie Wilson,entity,Eddie Wilson
+Q662050,Edelweiss Air,entity,Edelweiss Air
+Q23436,Edinburgh,entity,Edinburgh
+Q312663,Eduardo Saverin,entity,Eduardo Saverin
+Q5955602,Egon Linderoth,entity,Egon Linderoth
+Q9832,Eindhoven,entity,Eindhoven
+Q124844057,Eivind Kallevik,entity,Eivind Kallevik
+Q5357420,Electric Launch Company,entity,Electric Launch Company
+Q5358289,Electronic Payment Services,entity,Electronic Payment Services
+Q67809913,Elektrárny Opatovice,entity,Elektrárny Opatovice
+Q5359374,Elephant Tea Rooms,entity,Elephant Tea Rooms
+Q1505649,Elf Aquitaine,entity,Elf Aquitaine
+Q632240,Eli Lilly and Company,entity,Eli Lilly and Company
+Q46845259,Elon Musk's Tesla Roadster,entity,Elon Musk's Tesla Roadster
+Q1192687,Elpida Memory,entity,Elpida Memory
+Q613,Emirate of Dubai,entity,Emirate of Dubai
+Q1145445,Endeavor Air,entity,Endeavor Air
+Q5375988,Endeavour Foundation,entity,Endeavour Foundation
+Q3054039,Endoxon,entity,Endoxon
+Q11226761,Eneos Xplora,entity,Eneos Xplora
+Q308913,Ensemble Studios,entity,Ensemble Studios
+Q100956344,Entasis Therapeutics,entity,Entasis Therapeutics
+Q2944646,Eraring Power Station,entity,Eraring Power Station
+Q92747,Eric Schmidt,entity,Eric Schmidt
+Q18654938,Espérance-Longdoz,entity,Espérance-Longdoz
+Q5399378,Essar Shipping,entity,Essar Shipping
+Q5399379,Essar Steel,entity,Essar Steel
+Q867662,Esso,entity,Esso
+Q628813,Eterna,entity,Eterna
+Q5411973,Eurometaal,entity,Eurometaal
+Q22691812,Eurowings Austria,entity,Eurowings Austria
+Q114345318,Eurowings Europe,entity,Eurowings Europe
+Q5417424,Everus,entity,Everus
+Q23212,Evoluon,entity,Evoluon
+Q59208408,Exosun,entity,Exosun
+Q64224605,ExtraMile,entity,ExtraMile
+Q5422528,Exxon Neftegas,entity,Exxon Neftegas
+Q29000343,ExxonMobil (Canada),entity,ExxonMobil (Canada)
+Q30273533,ExxonMobil (United Kingdom),entity,ExxonMobil (United Kingdom)
+Q5399929,ExxonMobil Australia,entity,ExxonMobil Australia
+Q120173824,ExxonMobil Central Europe Holding,entity,ExxonMobil Central Europe Holding
+Q21175545,ExxonMobil Chemical,entity,ExxonMobil Chemical
+Q109675359,ExxonMobil Fuels & Lubricants Company,entity,ExxonMobil Fuels & Lubricants Company
+Q109675296,"ExxonMobil Fuels, Lubricants & Specialties Marketing Company",entity,"ExxonMobil Fuels, Lubricants & Specialties Marketing Company"
+Q109675228,ExxonMobil Refining and Supply Company,entity,ExxonMobil Refining and Supply Company
+Q21175559,ExxonMobil Research and Engineering,entity,ExxonMobil Research and Engineering
+Q913734,FAW-Volkswagen,entity,FAW-Volkswagen
+Q1700291,FRHI Hotels & Resorts,entity,FRHI Hotels & Resorts
+Q355,Facebook,entity,Facebook
+Q29123981,Facebook (Israel),entity,Facebook (Israel)
+Q28943651,Facebook AI Research,entity,Facebook AI Research
+Q61058409,Facebook Custom Audience,entity,Facebook Custom Audience
+Q106859740,Facebook International Operations Limited,entity,Facebook International Operations Limited
+Q61058375,Facebook Ireland Limited,entity,Facebook Ireland Limited
+Q19865830,Facebook Israel,entity,Facebook Israel
+Q110541711,"Facebook Overseas, Inc",entity,"Facebook Overseas, Inc"
+Q1393345,Fairmont Hotels & Resorts,entity,Fairmont Hotels & Resorts
+Q3770701,Falcon,entity,Falcon
+Q408744,Falls Church,entity,Falls Church
+Q547071,Farnborough,entity,Farnborough
+Q572502,Fast Search & Transfer,entity,Fast Search & Transfer
+Q1400017,Federal Cartridge,entity,Federal Cartridge
+Q688584,Federal Department of Home Affairs,entity,Federal Department of Home Affairs
+Q661413,Federal Office of Culture,entity,Federal Office of Culture
+Q2289022,Federal Open Market Committee,entity,Federal Open Market Committee
+Q3267952,Federal Reserve Bank of Atlanta,entity,Federal Reserve Bank of Atlanta
+Q4384803,Federal Reserve Bank of Boston,entity,Federal Reserve Bank of Boston
+Q965251,Federal Reserve Bank of Chicago,entity,Federal Reserve Bank of Chicago
+Q4384538,Federal Reserve Bank of Cleveland,entity,Federal Reserve Bank of Cleveland
+Q3268621,Federal Reserve Bank of Dallas,entity,Federal Reserve Bank of Dallas
+Q2166296,Federal Reserve Bank of Kansas City,entity,Federal Reserve Bank of Kansas City
+Q2503528,Federal Reserve Bank of Minneapolis,entity,Federal Reserve Bank of Minneapolis
+Q115860,Federal Reserve Bank of New York,entity,Federal Reserve Bank of New York
+Q3267626,Federal Reserve Bank of Philadelphia,entity,Federal Reserve Bank of Philadelphia
+Q4383722,Federal Reserve Bank of Richmond,entity,Federal Reserve Bank of Richmond
+Q2657981,Federal Reserve Bank of San Francisco,entity,Federal Reserve Bank of San Francisco
+Q4383730,Federal Reserve Bank of St. Louis,entity,Federal Reserve Bank of St. Louis
+Q1400066,Federal Reserve Police,entity,Federal Reserve Police
+Q22243729,Ferrari,entity,Ferrari
+Q1411292,Fidelity Investments,entity,Fidelity Investments
+Q5447564,Fifth Third Center,entity,Fifth Third Center
+Q1982831,"FileMaker, Inc.",entity,"FileMaker, Inc."
+Q3745668,Findomestic,entity,Findomestic
+Q3745690,FinecoBank,entity,FinecoBank
+Q4038751,FingerWorks,entity,FingerWorks
+Q1419532,First Quantum Minerals,entity,First Quantum Minerals
+Q5455414,Fitbit,entity,Fitbit
+Q3045837,Fives ECL,entity,Fives ECL
+Q30255786,Fives Landis (United Kingdom),entity,Fives Landis (United Kingdom)
+Q3552634,Flins Renault Factory,entity,Flins Renault Factory
+Q15712258,Flix SE,entity,Flix SE
+Q111209056,Floa,entity,Floa
+Q20971948,Fonderie de Bretagne,entity,Fonderie de Bretagne
+Q5467279,Forbes Travel Guide,entity,Forbes Travel Guide
+Q571934,Ford of Europe,entity,Ford of Europe
+Q5471573,"Fort Madison, Nuku Hiva",entity,"Fort Madison, Nuku Hiva"
+Q16558,Fort Worth,entity,Fort Worth
+Q5472627,Forties pipeline system,entity,Forties pipeline system
+Q1420189,Fowler Ridge Wind Farm,entity,Fowler Ridge Wind Farm
+Q463094,Foxconn,entity,Foxconn
+Q30338461,Foxconn (Far East),entity,Foxconn (Far East)
+Q9364866,Foxconn Group,entity,Foxconn Group
+Q118137603,Foxconn Technology,entity,Foxconn Technology
+Q30729211,Franck Terner,entity,Franck Terner
+Q1794,Frankfurt,entity,Frankfurt
+Q744683,Franklin Templeton Investments,entity,Franklin Templeton Investments
+Q1445487,Frans van Houten,entity,Frans van Houten
+Q3083238,Française de Mécanique,entity,Française de Mécanique
+Q21181,Fredericia,entity,Fredericia
+Q34236,FreeBSD,entity,FreeBSD
+Q3591845,French State,entity,French State
+Q16992515,Friars Square,entity,Friars Square
+Q16855193,Frédéric Gagey,entity,Frédéric Gagey
+Q1204737,Fuchū-chō,entity,Fuchū-chō
+Q1262515,Fujian Benz Automotive,entity,Fujian Benz Automotive
+Q198605,G. D. Searle & Company,entity,G. D. Searle & Company
+Q5513286,GE Hitachi Nuclear Energy,entity,GE Hitachi Nuclear Energy
+Q4216245,GE Honda Aero Engines,entity,GE Honda Aero Engines
+Q5513860,GM Certified Service,entity,GM Certified Service
+Q5513845,GM Defense,entity,GM Defense
+Q5513853,GM Financial,entity,GM Financial
+Q21160726,GM Global Technology Operations,entity,GM Global Technology Operations
+Q497193,GM Korea,entity,GM Korea
+Q131744903,GM Performance Power Units,entity,GM Performance Power Units
+Q373335,GM Uzbekistan,entity,GM Uzbekistan
+Q1486497,GPS navigation device,entity,GPS navigation device
+Q95726734,GPT-3,entity,GPT-3
+Q116709136,GPT-4,entity,GPT-4
+Q135297698,GPT-5,entity,GPT-5
+Q2591662,GV,entity,GV
+Q2706867,Galleria Ferrari,entity,Galleria Ferrari
+Q1062711,Games for Windows,entity,Games for Windows
+Q30338591,Garmin Ltd.,entity,Garmin Ltd.
+Q5524792,Gary Burrell,entity,Gary Burrell
+Q103841566,Gary Nagle,entity,Gary Nagle
+Q655286,Gates Foundation,entity,Gates Foundation
+Q601448,Gaydon,entity,Gaydon
+Q3488512,GazelEnergie,entity,GazelEnergie
+Q28133964,GeForce Now,entity,GeForce Now
+Q116698014,Gemini,entity,Gemini
+Q1501547,General Atomics,entity,General Atomics
+Q116951874,General Aviation Corp.,entity,General Aviation Corp.
+Q1325893,General Dynamics Electric Boat,entity,General Dynamics Electric Boat
+Q99371808,General Dynamics European Land Systems,entity,General Dynamics European Land Systems
+Q5531850,General Dynamics Land Systems,entity,General Dynamics Land Systems
+Q5531847,General Dynamics Mission Systems,entity,General Dynamics Mission Systems
+Q30338742,General Motors,entity,General Motors
+Q112874411,General Motors (China) Investment,entity,General Motors (China) Investment
+Q112874402,General Motors China,entity,General Motors China
+Q5513844,General Motors Colmotores,entity,General Motors Colmotores
+Q2509797,General Motors Europe,entity,General Motors Europe
+Q5532048,General Motors India Private Limited,entity,General Motors India Private Limited
+Q968076,General Motors Japan,entity,General Motors Japan
+Q16571023,General Motors OBB,entity,General Motors OBB
+Q112728701,General Motors Specialty Vehicles,entity,General Motors Specialty Vehicles
+Q16571026,General Motors de Chile,entity,General Motors de Chile
+Q5876989,General Motors de México,entity,General Motors de México
+Q10752027,General Motors do Brasil,entity,General Motors do Brasil
+Q5876985,General Motors of Argentina,entity,General Motors of Argentina
+Q1475085,General Motors of Canada,entity,General Motors of Canada
+Q1502806,Geo,entity,Geo
+Q105773164,Geode Capital Management,entity,Geode Capital Management
+Q155038,Germanwings,entity,Germanwings
+Q18287094,Gesellschaft zur Beteiligungsverwaltung mbH & Co. KG,entity,Gesellschaft zur Beteiligungsverwaltung mbH & Co. KG
+Q2274634,Getlink,entity,Getlink
+Q741935,Ghawar Field,entity,Ghawar Field
+Q17182894,Giga Nevada,entity,Giga Nevada
+Q28221306,Giga New York,entity,Giga New York
+Q55642234,Giga Shanghai,entity,Giga Shanghai
+Q75327597,Gigafactory Berlin-Brandenburg,entity,Gigafactory Berlin-Brandenburg
+Q116972580,Gigafactory Mexico,entity,Gigafactory Mexico
+Q96379480,Gigafactory Texas,entity,Gigafactory Texas
+Q28971324,Glencore (Canada),entity,Glencore (Canada)
+Q52852870,Glencore Agriculture Czech,entity,Glencore Agriculture Czech
+Q17776423,Glencore Nikkelverk,entity,Glencore Nikkelverk
+Q927455,Glenwood Springs,entity,Glenwood Springs
+Q1139196,Go Fly,entity,Go Fly
+Q5577535,Goh Choon Phong,entity,Goh Choon Phong
+Q5582926,Good Science Studio,entity,Good Science Studio
+Q2359213,Goodreads,entity,Goodreads
+Q30338080,Google (Ireland),entity,Google (Ireland)
+Q29000317,Google (Switzerland),entity,Google (Switzerland)
+Q913902,Google Account,entity,Google Account
+Q183480,Google AdSense,entity,Google AdSense
+Q271982,Google Ads,entity,Google Ads
+Q369089,Google Arts & Culture,entity,Google Arts & Culture
+Q110544181,Google Bus,entity,Google Bus
+Q30338099,Google Canada,entity,Google Canada
+Q1011981,Google China,entity,Google China
+Q16972647,Google Chrome app,entity,Google Chrome app
+Q5583816,Google Chrome extension,entity,Google Chrome extension
+Q540202,Google Cloud Print,entity,Google Cloud Print
+Q4605228,Google Cloud Storage,entity,Google Cloud Storage
+Q664672,Google Code Search,entity,Google Code Search
+Q1537673,Google Contacts,entity,Google Contacts
+Q56512593,Google Dataset Search,entity,Google Dataset Search
+Q15733006,Google DeepMind,entity,Google DeepMind
+Q5583830,Google Dictionary,entity,Google Dictionary
+Q18275458,Google Directory,entity,Google Directory
+Q17385422,Google Domains,entity,Google Domains
+Q16927802,Google Express,entity,Google Express
+Q21614062,Google Fi,entity,Google Fi
+Q166561,Google Fiber,entity,Google Fiber
+Q16638513,Google Garage,entity,Google Garage
+Q840820,Google Groups,entity,Google Groups
+Q2605933,Google Hacking Database,entity,Google Hacking Database
+Q5583847,Google Image Swirl,entity,Google Image Swirl
+Q521550,Google Images,entity,Google Images
+Q26912024,Google Ireland Holdings Unlimited Company,entity,Google Ireland Holdings Unlimited Company
+Q41750199,Google Italy,entity,Google Italy
+Q124060721,Google Japan G.K.,entity,Google Japan G.K.
+Q648625,Google Knowledge Graph,entity,Google Knowledge Graph
+Q20671898,Google Link Graph,entity,Google Link Graph
+Q1138257,Google Map Maker,entity,Google Map Maker
+Q25422520,Google Nearline,entity,Google Nearline
+Q2119882,Google Nest,entity,Google Nest
+Q111351974,Google Open Source,entity,Google Open Source
+Q2334242,Google Pay Send Vivek Kumar,entity,Google Pay Send Vivek Kumar
+Q9274518,Google Poland,entity,Google Poland
+Q2233943,Google Programmable Search Engine,entity,Google Programmable Search Engine
+Q1012004,Google Public DNS,entity,Google Public DNS
+Q3773423,Google Public Data Explorer,entity,Google Public Data Explorer
+Q9366,Google Search,entity,Google Search
+Q328216,Google Search Console,entity,Google Search Console
+Q19758689,Google Store,entity,Google Store
+Q213602,Google Street View,entity,Google Street View
+Q11775280,Google Tag Manager,entity,Google Tag Manager
+Q10847349,Google URL Shortener,entity,Google URL Shortener
+Q219885,Google Videos,entity,Google Videos
+Q2736257,Google Voice Search,entity,Google Voice Search
+Q509284,Google Workspace,entity,Google Workspace
+Q1377855,Google.org,entity,Google.org
+Q3297298,GoogleLLC,entity,GoogleLLC
+Q694178,Googleplex,entity,Googleplex
+Q173222,Gordini,entity,Gordini
+Q243969,Gordon Moore,entity,Gordon Moore
+Q5585609,Gordon Nixon,entity,Gordon Nixon
+Q110376455,Government body of Australia,entity,Government body of Australia
+Q422404,Government of Canada,entity,Government of Canada
+Q1194749,Government of Spain,entity,Government of Spain
+Q5589332,Government of Venezuela,entity,Government of Venezuela
+Q5602200,GreenButton,entity,GreenButton
+Q67812838,Greeninvest Energy,entity,Greeninvest Energy
+Q25169463,Greybull Capital,entity,Greybull Capital
+Q334612,Grumman F4F Wildcat,entity,Grumman F4F Wildcat
+Q33158035,Guillaume Faury,entity,Guillaume Faury
+Q1335331,Guixi,entity,Guixi
+Q1554299,Gulfstream Aerospace,entity,Gulfstream Aerospace
+Q5618736,Gunfleet Sands Offshore Wind Farm,entity,Gunfleet Sands Offshore Wind Farm
+Q238508,Gurgaon,entity,Gurgaon
+Q5962649,HD Hyundai Oilbank,entity,HD Hyundai Oilbank
+Q1365358,HK Express,entity,HK Express
+Q5631175,HMSI,entity,HMSI
+Q5635855,HSBC Armenia,entity,HSBC Armenia
+Q10889901,HSBC Asia Pacific,entity,HSBC Asia Pacific
+Q5413890,HSBC Bank,entity,HSBC Bank
+Q985997,HSBC Bank (China),entity,HSBC Bank (China)
+Q5414064,HSBC Bank Argentina,entity,HSBC Bank Argentina
+Q943097,HSBC Bank Australia,entity,HSBC Bank Australia
+Q5635859,HSBC Bank Bermuda,entity,HSBC Bank Bermuda
+Q370248,HSBC Bank Canada,entity,HSBC Bank Canada
+Q5635854,HSBC Bank Chile,entity,HSBC Bank Chile
+Q5635862,HSBC Bank Egypt,entity,HSBC Bank Egypt
+Q5635866,HSBC Bank Malaysia,entity,HSBC Bank Malaysia
+Q5635863,HSBC Bank Malta,entity,HSBC Bank Malta
+Q5635867,HSBC Bank Middle East,entity,HSBC Bank Middle East
+Q5635869,HSBC Bank USA,entity,HSBC Bank USA
+Q10764339,HSBC Bank Vietnam,entity,HSBC Bank Vietnam
+Q1372014,HSBC Building,entity,HSBC Building
+Q3125186,HSBC Continental Europe,entity,HSBC Continental Europe
+Q5635865,"HSBC Continental Europe, Poland",entity,"HSBC Continental Europe, Poland"
+Q5635877,HSBC Finance,entity,HSBC Finance
+Q5635880,HSBC Life,entity,HSBC Life
+Q5635881,HSBC Mexico,entity,HSBC Mexico
+Q10903852,HSBC North America Holdings,entity,HSBC North America Holdings
+Q1565913,HSBC Private Bank,entity,HSBC Private Bank
+Q884003,HSBC Trinkaus & Burkhardt,entity,HSBC Trinkaus & Burkhardt
+Q1565906,HSBC Turkey,entity,HSBC Turkey
+Q12060584,HSBC Turkey,entity,HSBC Turkey
+Q124952041,HSBC_Bank Uruguay,entity,HSBC_Bank Uruguay
+Q41621,Haifa,entity,Haifa
+Q3782549,Halfaya Field,entity,Halfaya Field
+Q1575470,Hang Seng Bank,entity,Hang Seng Bank
+Q1529289,Hannoversche Beteiligungsgesellschaft,entity,Hannoversche Beteiligungsgesellschaft
+Q707813,Hanseatic city,entity,Hanseatic city
+Q1585599,Harman International Industries,entity,Harman International Industries
+Q5664776,Harris Associates,entity,Harris Associates
+Q5681542,Hathor Exploration,entity,Hathor Exploration
+Q16466338,Hello bank!,entity,Hello bank!
+Q2422150,Hemispheres,entity,Hemispheres
+Q465285,Herman Gref,entity,Herman Gref
+Q2350702,Heroku,entity,Heroku
+Q62114985,Hilde Merete Aasheim,entity,Hilde Merete Aasheim
+Q867667,Hino Motors,entity,Hino Motors
+Q30338859,Hitachi (Canada),entity,Hitachi (Canada)
+Q29124057,Hitachi (Germany),entity,Hitachi (Germany)
+Q30338860,Hitachi (Netherlands),entity,Hitachi (Netherlands)
+Q30338861,Hitachi (South Korea),entity,Hitachi (South Korea)
+Q29124054,Hitachi (United Kingdom),entity,Hitachi (United Kingdom)
+Q5871638,Hitachi Cable,entity,Hitachi Cable
+Q5871641,Hitachi Construction Machinery,entity,Hitachi Construction Machinery
+Q1581165,Hitachi Construction Machinery,entity,Hitachi Construction Machinery
+Q1621108,Hitachi Consulting,entity,Hitachi Consulting
+Q107530770,Hitachi Energy,entity,Hitachi Energy
+Q1366075,Hitachi Kashiwa Soccer Stadium,entity,Hitachi Kashiwa Soccer Stadium
+Q568840,Hitachi Rail Italy,entity,Hitachi Rail Italy
+Q1040139,Hitachi Rail STS,entity,Hitachi Rail STS
+Q2055873,Hitachi Vantara,entity,Hitachi Vantara
+Q5871604,Hitachi-LG Data Storage,entity,Hitachi-LG Data Storage
+Q30137500,HomePod,entity,HomePod
+Q124966298,Honda,entity,Honda
+Q17049527,Honda Aero,entity,Honda Aero
+Q1626480,Honda Aircraft Company,entity,Honda Aircraft Company
+Q5892142,Honda Atlas Cars Pakistan,entity,Honda Atlas Cars Pakistan
+Q28864757,Honda Australia,entity,Honda Australia
+Q55107313,Honda Auto Body,entity,Honda Auto Body
+Q1626564,Honda Canada,entity,Honda Canada
+Q15275579,Honda Cars India,entity,Honda Cars India
+Q5892456,Honda Express,entity,Honda Express
+Q1626620,Honda Manufacturing of Alabama,entity,Honda Manufacturing of Alabama
+Q11338311,Honda Miyakoda Soccer Stadium,entity,Honda Miyakoda Soccer Stadium
+Q11344527,Honda Mobilityland,entity,Honda Mobilityland
+Q19726347,Honda Prospect Motor,entity,Honda Prospect Motor
+Q11520610,Honda R&D,entity,Honda R&D
+Q1093559,Honda Racing Corporation,entity,Honda Racing Corporation
+Q5892736,Honda Taiwan,entity,Honda Taiwan
+Q1626774,Honda of the UK Manufacturing,entity,Honda of the UK Manufacturing
+Q8646,Hong Kong,entity,Hong Kong
+Q16921687,Hong Kong Airport Services,entity,Hong Kong Airport Services
+Q1470525,Hospira,entity,Hospira
+Q1630895,Hotel F1,entity,Hotel F1
+Q658148,Hotmail Calendar,entity,Hotmail Calendar
+Q16555,Houston,entity,Houston
+Q6719614,Hrossey,entity,Hrossey
+Q717461,Hsinchu Science Park,entity,Hsinchu Science Park
+Q56421559,Huami Corporation,entity,Huami Corporation
+Q171468,Hughes AH-64 Apache,entity,Hughes AH-64 Apache
+Q322644,Hutchinson SA,entity,Hutchinson SA
+Q6516312,Hydro Aluminium,entity,Hydro Aluminium
+Q34176274,Hydro Energi,entity,Hydro Energi
+Q1932249,Hydro Extruded Solutions,entity,Hydro Extruded Solutions
+Q104713182,Hydro Vigelands Brug AS,entity,Hydro Vigelands Brug AS
+Q896364,Hypo-Haus,entity,Hypo-Haus
+Q15303575,HypoVereinsbank Art Collection,entity,HypoVereinsbank Art Collection
+Q449646,Hypothekenbank Frankfurt,entity,Hypothekenbank Frankfurt
+Q3148829,ILVA,entity,ILVA
+Q37312,IMDb,entity,IMDb
+Q46973305,"IMDb.com, Inc.",entity,"IMDb.com, Inc."
+Q30338613,INEOS Americas,entity,INEOS Americas
+Q30338616,INEOS Bamble,entity,INEOS Bamble
+Q95422882,INEOS Belgium,entity,INEOS Belgium
+Q30338617,INEOS Europe,entity,INEOS Europe
+Q1416984,INEOS Manufacturing Deutschland,entity,INEOS Manufacturing Deutschland
+Q30338618,INEOS Phenol,entity,INEOS Phenol
+Q1662176,INEOS Styrolution Köln,entity,INEOS Styrolution Köln
+Q68576014,INLT,entity,INLT
+Q9479,IPod,entity,IPod
+Q1654942,IT service,entity,IT service
+Q108251249,ITA Airways,entity,ITA Airways
+Q5974704,ITA Software,entity,ITA Software
+Q1661922,ITP Aero,entity,ITP Aero
+Q5982488,Ian Narev,entity,Ian Narev
+Q1655820,Iberia Express,entity,Iberia Express
+Q1458135,Ibis Budget,entity,Ibis Budget
+Q3147425,Ibis Styles,entity,Ibis Styles
+Q5985959,Icera,entity,Icera
+Q2216770,Idemitsu Kosan,entity,Idemitsu Kosan
+Q6002082,ImageAmerica,entity,ImageAmerica
+Q1119662,Imagination Technologies,entity,Imagination Technologies
+Q40650,Imperial Oil,entity,Imperial Oil
+Q18357313,Inbox by Gmail,entity,Inbox by Gmail
+Q6014129,Incapital,entity,Incapital
+Q116736440,Indiawin Sports,entity,Indiawin Sports
+Q3150535,Indosuez Wealth Management,entity,Indosuez Wealth Management
+Q787879,Industriewerke Ludwigsfelde,entity,Industriewerke Ludwigsfelde
+Q29714,Infiniti,entity,Infiniti
+Q3150871,Infoterra Ltd,entity,Infoterra Ltd
+Q209330,Instagram,entity,Instagram
+Q16252338,Insulin degludec,entity,Insulin degludec
+Q97574470,Insulin degludec/insulin aspart,entity,Insulin degludec/insulin aspart
+Q29000319,Intel (Germany),entity,Intel (Germany)
+Q29000320,Intel (India),entity,Intel (India)
+Q4041454,Intel Architecture Labs,entity,Intel Architecture Labs
+Q18351734,Intel Capital,entity,Intel Capital
+Q16997084,Intel Ireland,entity,Intel Ireland
+Q115663597,Intel Israel,entity,Intel Israel
+Q8774,International Airlines Group,entity,International Airlines Group
+Q1667302,International Industrial and Commercial Bank of the Ivory Coast,entity,International Industrial and Commercial Bank of the Ivory Coast
+Q75,Internet,entity,Internet
+Q168210,Internet forum,entity,Internet forum
+Q56611700,Internet industry,entity,Internet industry
+Q6059912,Inventory Locator Service,entity,Inventory Locator Service
+Q6060784,Investment Dar,entity,Investment Dar
+Q1671804,Investor,entity,Investor
+Q19903356,Iranian Central Oil Fields Company,entity,Iranian Central Oil Fields Company
+Q6067320,Iranian Offshore Oil Company,entity,Iranian Offshore Oil Company
+Q49219,Irvine,entity,Irvine
+Q135265,Issy-les-Moulineaux,entity,Issy-les-Moulineaux
+Q406,Istanbul,entity,Istanbul
+Q283754,Italdesign Giugiaro,entity,Italdesign Giugiaro
+Q38,Italy,entity,Italy
+Q22989,Ivan Glasenberg,entity,Ivan Glasenberg
+Q113466019,J P Morgan Securities PLC,entity,J P Morgan Securities PLC
+Q116895058,J&T Energy Holding,entity,J&T Energy Holding
+Q2633403,J.P. Morgan & Co.,entity,J.P. Morgan & Co.
+Q113466790,J.P. Morgan Securities LLC,entity,J.P. Morgan Securities LLC
+Q935919,JPMorgan Chase Tower,entity,JPMorgan Chase Tower
+Q18337002,JX Building,entity,JX Building
+Q17210819,JX Nippon Mining & Metals,entity,JX Nippon Mining & Metals
+Q110610881,James D. Taiclet,entity,James D. Taiclet
+Q922169,Jamie Dimon,entity,Jamie Dimon
+Q3417395,Jamnagar Refinery,entity,Jamnagar Refinery
+Q6157881,Japan Trustee Services Bank,entity,Japan Trustee Services Bank
+Q10851180,Jatco,entity,Jatco
+Q239216,Jean-Laurent Bonnafé,entity,Jean-Laurent Bonnafé
+Q47107264,Jean-Philippe Imparato,entity,Jean-Philippe Imparato
+Q23416859,Jean-Sébastien Jacques,entity,Jean-Sébastien Jacques
+Q30113,Jeep,entity,Jeep
+Q312556,Jeff Bezos,entity,Jeff Bezos
+Q1353736,Jeffrey Skilling,entity,Jeffrey Skilling
+Q6176911,Jellyfish.com,entity,Jellyfish.com
+Q305177,Jensen Huang,entity,Jensen Huang
+Q570930,Jeppesen,entity,Jeppesen
+Q6185687,Jes Staley,entity,Jes Staley
+Q941940,Jet Aviation,entity,Jet Aviation
+Q1440023,Jim Ratcliffe,entity,Jim Ratcliffe
+Q96418672,Jio Platforms,entity,Jio Platforms
+Q118088909,Joanna Geraghty,entity,Joanna Geraghty
+Q34647,Johannesburg,entity,Johannesburg
+Q6242206,John Joseph Moakley United States Courthouse,entity,John Joseph Moakley United States Courthouse
+Q28021439,John Krafcik,entity,John Krafcik
+Q20709326,John Paul Hammerschmidt Federal Building,entity,John Paul Hammerschmidt Federal Building
+Q7427119,Johns Hopkins Aramco Healthcare,entity,Johns Hopkins Aramco Healthcare
+Q20708056,Johns Hopkins Aramco Healthcare,entity,Johns Hopkins Aramco Healthcare
+Q810,Jordan,entity,Jordan
+Q31202127,Joseph Gorder,entity,Joseph Gorder
+Q6297698,Joyent,entity,Joyent
+Q4534727,Jupiter tape recorders,entity,Jupiter tape recorders
+Q971946,KDDI,entity,KDDI
+Q30378,Kamaz,entity,Kamaz
+Q1734003,Kamewa,entity,Kamewa
+Q3894,Kampala,entity,Kampala
+Q54732,Karlskoga,entity,Karlskoga
+Q844931,Kashiwa Reysol,entity,Kashiwa Reysol
+Q6375096,Katanga Mining,entity,Katanga Mining
+Q60445729,Kathy J. Warden,entity,Kathy J. Warden
+Q164234,Kawasaki,entity,Kawasaki
+Q232,Kazakhstan,entity,Kazakhstan
+Q96385593,Keith Williams,entity,Keith Williams
+Q109767256,Kelly Ortberg,entity,Kelly Ortberg
+Q1165099,Kestrel,entity,Kestrel
+Q21014404,Khurais Airport,entity,Khurais Airport
+Q6411211,King Abdullah Sports City,entity,King Abdullah Sports City
+Q1310990,Kirin Brewery,entity,Kirin Brewery
+Q13403399,Kirin Holdings,entity,Kirin Holdings
+Q152387,Kiryat Yam,entity,Kiryat Yam
+Q115616635,Klaus Zellmer,entity,Klaus Zellmer
+Q11510040,"Koki Holdings Co.,Ltd.",entity,"Koki Holdings Co.,Ltd."
+Q420843,Komsomolsk-on-Amur Aircraft Production Association,entity,Komsomolsk-on-Amur Aircraft Production Association
+Q106751761,Koninklijke Nederlandsche Maatschappij tot Exploitatie van Petroleumbronnen in Nederlandsch-Indië,entity,Koninklijke Nederlandsche Maatschappij tot Exploitatie van Petroleumbronnen in Nederlandsch-Indië
+Q60675300,Krux,entity,Krux
+Q6133919,Kuozui Motors,entity,Kuozui Motors
+Q817,Kuwait,entity,Kuwait
+Q1794766,Kuwait Investment Authority,entity,Kuwait Investment Authority
+Q215871,Kyiv Metro,entity,Kyiv Metro
+Q116935918,Kōji Satō,entity,Kōji Satō
+Q1880638,L'Avion,entity,L'Avion
+Q30292208,L3 TRL Technology (United Kingdom),entity,L3 TRL Technology (United Kingdom)
+Q46965053,LEAG Holding,entity,LEAG Holding
+Q956945,LUKOIL-AVIA,entity,LUKOIL-AVIA
+Q16616337,La Guajira wind farm,entity,La Guajira wind farm
+Q6466810,Labatt Park,entity,Labatt Park
+Q30262529,Laboratoire Sciences de l'Univers au Cerfacs,entity,Laboratoire Sciences de l'Univers au Cerfacs
+Q5968967,Lagoven,entity,Lagoven
+Q191311,Lakshmi Mittal,entity,Lakshmi Mittal
+Q2059978,Lampiris,entity,Lampiris
+Q137210428,Lane Riggs,entity,Lane Riggs
+Q92759,Larry Ellison,entity,Larry Ellison
+Q4934,Larry Page,entity,Larry Page
+Q273309,LaserDisc,entity,LaserDisc
+Q104833239,Lauda Europe Ltd,entity,Lauda Europe Ltd
+Q8043371,Launchworks,entity,Launchworks
+Q261077,Le Méridien,entity,Le Méridien
+Q624109,Lee Jae-yong,entity,Lee Jae-yong
+Q494412,Lee Kun-hee,entity,Lee Kun-hee
+Q9000717,Lei Jun,entity,Lei Jun
+Q43631,Leiden,entity,Leiden
+Q1133203,Leonid Fedun,entity,Leonid Fedun
+Q48898,Levent,entity,Levent
+Q717785,Li Shufu,entity,Li Shufu
+Q58606766,Liberty Engineering Products Ostrava,entity,Liberty Engineering Products Ostrava
+Q10854950,Liberty Ostrava,entity,Liberty Ostrava
+Q65930262,Liberty Ostrava Limited,entity,Liberty Ostrava Limited
+Q1837340,Lierderholthuis,entity,Lierderholthuis
+Q15023900,Lifescape,entity,Lifescape
+Q28000367,Lift Labs,entity,Lift Labs
+Q87437363,Limejump,entity,Limejump
+Q127278673,LinkedIn Corporation,entity,LinkedIn Corporation
+Q80056039,LinkedIn Ireland,entity,LinkedIn Ireland
+Q388,Linux,entity,Linux
+Q765389,Lionhead Studios,entity,Lionhead Studios
+Q18207172,Lisa Su,entity,Lisa Su
+Q2058311,Litton Industries,entity,Litton Industries
+Q3835206,Live Search Academic,entity,Live Search Academic
+Q3835210,Live Search Books,entity,Live Search Books
+Q1152764,Lloyds Banking Group,entity,Lloyds Banking Group
+Q11230337,Lo-D,entity,Lo-D
+Q159881,Lockheed F-104 Starfighter,entity,Lockheed F-104 Starfighter
+Q184491,Lockheed F-117 Nighthawk,entity,Lockheed F-117 Nighthawk
+Q28974595,Lockheed Martin (Australia),entity,Lockheed Martin (Australia)
+Q30290331,Lockheed Martin (United Kingdom),entity,Lockheed Martin (United Kingdom)
+Q1627738,Lockheed Martin Aeronautics,entity,Lockheed Martin Aeronautics
+Q1670373,Lockheed Martin Canada,entity,Lockheed Martin Canada
+Q6665610,Lockheed Martin Missiles and Fire Control,entity,Lockheed Martin Missiles and Fire Control
+Q6665603,Lockheed Martin Mission Systems and Sensors,entity,Lockheed Martin Mission Systems and Sensors
+Q2913694,Lockheed Martin Space,entity,Lockheed Martin Space
+Q190114,Lockheed SR-71 Blackbird,entity,Lockheed SR-71 Blackbird
+Q915979,Lockheed Shipbuilding and Construction Company,entity,Lockheed Shipbuilding and Construction Company
+Q223127,Logitech,entity,Logitech
+Q50312821,LokoTrain,entity,LokoTrain
+Q84,London,entity,London
+Q864802,Long Biên,entity,Long Biên
+Q1190597,Long Island City,entity,Long Island City
+Q21198442,Longview Asset Management,entity,Longview Asset Management
+Q13463146,Loon,entity,Loon
+Q65,Los Angeles,entity,Los Angeles
+Q747509,Los Gatos,entity,Los Gatos
+Q481464,LoveFilm,entity,LoveFilm
+Q265138,Lufthansa Cargo,entity,Lufthansa Cargo
+Q62589018,Lufthansa Group,entity,Lufthansa Group
+Q104666057,Lukoil Bielorussija,entity,Lukoil Bielorussija
+Q2117653,Lukoil Serbia,entity,Lukoil Serbia
+Q12285111,Lukoil-Bulgaria,entity,Lukoil-Bulgaria
+Q32,Luxembourg,entity,Luxembourg
+Q1842,Luxembourg,entity,Luxembourg
+Q1439397,MA Aluminum,entity,MA Aluminum
+Q35953,MAN SE,entity,MAN SE
+Q1475070,MBDA,entity,MBDA
+Q131056360,MCC-JCL Aynak Minerals Company Ltd,entity,MCC-JCL Aynak Minerals Company Ltd
+Q6715642,MFS Investment Management,entity,MFS Investment Management
+Q4043414,MGM Holdings,entity,MGM Holdings
+Q6715783,MGS Mobile Gaming,entity,MGS Mobile Gaming
+Q1940084,MIBRAG,entity,MIBRAG
+Q105529133,MOIA,entity,MOIA
+Q549181,MOL Group,entity,MOL Group
+Q24282966,MONETA Bank,entity,MONETA Bank
+Q192845,MSN,entity,MSN
+Q548006,MTU Friedrichshafen,entity,MTU Friedrichshafen
+Q6719604,MV Hjaltland,entity,MV Hjaltland
+Q75687,Mac,entity,Mac
+Q6721822,MacDonald House,entity,MacDonald House
+Q2807,Madrid,entity,Madrid
+Q630670,Magnavox,entity,Magnavox
+Q6737024,Maison Alcan,entity,Maison Alcan
+Q70092183,Makoto Uchida,entity,Makoto Uchida
+Q64555797,Malta Air,entity,Malta Air
+Q11299,Manhattan,entity,Manhattan
+Q7829836,Mantra Towers of Chevron,entity,Mantra Towers of Chevron
+Q29584639,Manufacture of military fighting vehicles,entity,Manufacture of military fighting vehicles
+Q29584632,Manufacture of parts and accessories for motor vehicles,entity,Manufacture of parts and accessories for motor vehicles
+Q17985544,Mapillary,entity,Mapillary
+Q3287361,Marafiq,entity,Marafiq
+Q100060,Maranello,entity,Maranello
+Q6754999,Marathon Asset Management,entity,Marathon Asset Management
+Q5995301,Maraven,entity,Maraven
+Q1521908,Marc Benioff,entity,Marc Benioff
+Q20669523,Mark Bernhard,entity,Mark Bernhard
+Q36215,Mark Zuckerberg,entity,Mark Zuckerberg
+Q939291,Marquette,entity,Marquette
+Q5558744,Martin Ardbo,entity,Martin Ardbo
+Q1196955,Marunouchi,entity,Marunouchi
+Q6779013,Mary Barra,entity,Mary Barra
+Q15255950,Masamichi Kogai,entity,Masamichi Kogai
+Q6784797,Massive Incorporated,entity,Massive Incorporated
+Q47544149,Matt Comyn,entity,Matt Comyn
+Q2685235,Maupoleum,entity,Maupoleum
+Q166203,Mauser,entity,Mauser
+Q35989,Maybach,entity,Maybach
+Q16040671,Maybach Manufaktur,entity,Maybach Manufaktur
+Q30338811,Mazda (United States),entity,Mazda (United States)
+Q11340566,Mazda Engineering & Technology,entity,Mazda Engineering & Technology
+Q267313,"McAfee, LLC",entity,"McAfee, LLC"
+Q29251,McDonnell Douglas F-15 Eagle,entity,McDonnell Douglas F-15 Eagle
+Q46397,McDonnell Douglas F/A-18 Hornet,entity,McDonnell Douglas F/A-18 Hornet
+Q51576574,Mediterranean country,entity,Mediterranean country
+Q15109907,Medivation,entity,Medivation
+Q130611962,Meg O'Neill,entity,Meg O'Neill
+Q174081,Meiji Yasuda Life,entity,Meiji Yasuda Life
+Q18658020,Meitu,entity,Meitu
+Q949779,Melbourne,entity,Melbourne
+Q3141,Melbourne,entity,Melbourne
+Q6813052,Mellanox Technologies,entity,Mellanox Technologies
+Q74195,Menlo Park,entity,Menlo Park
+Q6817432,Mental Images,entity,Mental Images
+Q173358,Mercedes AMG High Performance Powertrains,entity,Mercedes AMG High Performance Powertrains
+Q26966,Mercedes-AMG,entity,Mercedes-AMG
+Q76754241,Mercedes-Benz AG,entity,Mercedes-Benz AG
+Q23043017,Mercedes-Benz Argentina,entity,Mercedes-Benz Argentina
+Q6818118,Mercedes-Benz India,entity,Mercedes-Benz India
+Q56642538,Mercedes-Benz Minibus,entity,Mercedes-Benz Minibus
+Q1902,Mercedes-Benz Mobility Services,entity,Mercedes-Benz Mobility Services
+Q1921340,Mercedes-Benz U.S. International,entity,Mercedes-Benz U.S. International
+Q1921337,Mercedes-Benz USA,entity,Mercedes-Benz USA
+Q55383469,Mercedes-Benz Vans,entity,Mercedes-Benz Vans
+Q56558958,Mercedes-Benz Vans Charleston Plant,entity,Mercedes-Benz Vans Charleston Plant
+Q1427345,Mercedes-Benz buses,entity,Mercedes-Benz buses
+Q41793775,Mercedes-Benz factory,entity,Mercedes-Benz factory
+Q23902064,Mercedes-Benz plant in Sindelfingen,entity,Mercedes-Benz plant in Sindelfingen
+Q16218337,Mercedes-Maybach,entity,Mercedes-Maybach
+Q1709809,Mercure Hotels,entity,Mercure Hotels
+Q76148,Merlin,entity,Merlin
+Q334122,Merrill,entity,Merrill
+Q116947,Messenger,entity,Messenger
+Q107361304,Meta Spark Studio,entity,Meta Spark Studio
+Q61058404,Meta pixel,entity,Meta pixel
+Q1575434,Metaweb,entity,Metaweb
+Q58101091,Metier Management Systems,entity,Metier Management Systems
+Q96,Mexico,entity,Mexico
+Q1489,Mexico City,entity,Mexico City
+Q55698517,Michael Manley,entity,Michael Manley
+Q131981722,Michelle Johnston Holthaus,entity,Michelle Johnston Holthaus
+Q29000348,Micron (Japan),entity,Micron (Japan)
+Q30338131,Micron (Singapore),entity,Micron (Singapore)
+Q124993733,Microsoft,entity,Microsoft
+Q30273752,Microsoft (France),entity,Microsoft (France)
+Q28973185,Microsoft (Netherlands),entity,Microsoft (Netherlands)
+Q20081886,Microsoft (Ukraine),entity,Microsoft (Ukraine)
+Q28973183,Microsoft (United Kingdom),entity,Microsoft (United Kingdom)
+Q1065154,Microsoft Academic Search,entity,Microsoft Academic Search
+Q6840080,Microsoft Algeria,entity,Microsoft Algeria
+Q182496,Microsoft Bing,entity,Microsoft Bing
+Q103528991,Microsoft Canada,entity,Microsoft Canada
+Q56348898,Microsoft Casual Games,entity,Microsoft Casual Games
+Q856705,Microsoft Dynamics,entity,Microsoft Dynamics
+Q12238437,Microsoft Egypt,entity,Microsoft Egypt
+Q139374916,Microsoft Experiences + Devices,entity,Microsoft Experiences + Devices
+Q112660923,Microsoft Germany,entity,Microsoft Germany
+Q80054807,Microsoft Global Finance,entity,Microsoft Global Finance
+Q6840142,Microsoft India R & D,entity,Microsoft India R & D
+Q80055035,Microsoft Ireland Operations,entity,Microsoft Ireland Operations
+Q80054718,Microsoft Ireland Research,entity,Microsoft Ireland Research
+Q28973181,Microsoft Israel,entity,Microsoft Israel
+Q6840157,Microsoft Japan,entity,Microsoft Japan
+Q3857016,Microsoft Kids,entity,Microsoft Kids
+Q16538568,Microsoft Mobile,entity,Microsoft Mobile
+Q114561988,Microsoft Morocco,entity,Microsoft Morocco
+Q864889,Microsoft OneDrive,entity,Microsoft OneDrive
+Q80055169,Microsoft Online,entity,Microsoft Online
+Q80055510,Microsoft Operations,entity,Microsoft Operations
+Q3857021,Microsoft Pinpoint,entity,Microsoft Pinpoint
+Q4044236,Microsoft Popfly,entity,Microsoft Popfly
+Q3400976,Microsoft PowerToys,entity,Microsoft PowerToys
+Q6840192,Microsoft Production Studios,entity,Microsoft Production Studios
+Q80055723,Microsoft Regional Sales,entity,Microsoft Regional Sales
+Q6840202,Microsoft Research Asia,entity,Microsoft Research Asia
+Q66741799,Microsoft Saudi,entity,Microsoft Saudi
+Q1071340,Microsoft Servers,entity,Microsoft Servers
+Q1688786,Microsoft Store,entity,Microsoft Store
+Q471806,Microsoft Surface,entity,Microsoft Surface
+Q103528505,Microsoft Switzerland,entity,Microsoft Switzerland
+Q958338,Microsoft TechNet,entity,Microsoft TechNet
+Q21490961,Microsoft Translator,entity,Microsoft Translator
+Q6840240,Microsoft Update Catalog,entity,Microsoft Update Catalog
+Q9303048,Microsoft Vine,entity,Microsoft Vine
+Q1406,Microsoft Windows,entity,Microsoft Windows
+Q641542,Microsoft account,entity,Microsoft account
+Q31327320,Microsoft s.r.o.,entity,Microsoft s.r.o.
+Q15357131,Mieschke Hofmann und Partner,entity,Mieschke Hofmann und Partner
+Q135494805,Mike Doustdar,entity,Mike Doustdar
+Q81071198,Mike Henry,entity,Mike Henry
+Q48562446,Mike Wirth,entity,Mike Wirth
+Q490,Milan,entity,Milan
+Q190088,Minato,entity,Minato
+Q29584984,Mining of chemical and fertiliser minerals,entity,Mining of chemical and fertiliser minerals
+Q1416522,Ministry of Finance,entity,Ministry of Finance
+Q3362362,Ministry of Finance of Denmark,entity,Ministry of Finance of Denmark
+Q17276738,Misfit Wearables,entity,Misfit Wearables
+Q3107966,Mitsubishi Chemical Holdings,entity,Mitsubishi Chemical Holdings
+Q650745,Mitsubishi Corporation,entity,Mitsubishi Corporation
+Q53257,Mitsubishi Electric,entity,Mitsubishi Electric
+Q304962,Mitsubishi Estate,entity,Mitsubishi Estate
+Q1190247,Mitsubishi Fuso Truck and Bus Corporation,entity,Mitsubishi Fuso Truck and Bus Corporation
+Q648280,Mitsubishi Heavy Industries,entity,Mitsubishi Heavy Industries
+Q4044381,Mitsubishi Kakoki,entity,Mitsubishi Kakoki
+Q6883089,Mitsubishi Logistics,entity,Mitsubishi Logistics
+Q1423176,Mitsubishi Materials,entity,Mitsubishi Materials
+Q36033,Mitsubishi Motors,entity,Mitsubishi Motors
+Q2984375,Mitsubishi Paper Mills,entity,Mitsubishi Paper Mills
+Q11357130,Mitsubishi Steel,entity,Mitsubishi Steel
+Q1542175,Mitsubishi UFJ Financial Group,entity,Mitsubishi UFJ Financial Group
+Q191805,Mladá Boleslav,entity,Mladá Boleslav
+Q304444,MoPar,entity,MoPar
+Q8842916,Mobil Park,entity,Mobil Park
+Q2901365,Mobileye,entity,Mobileye
+Q2443747,Mobilize Financial Services,entity,Mobilize Financial Services
+Q1129295,Mojang Studios,entity,Mojang Studios
+Q217,Moldova,entity,Moldova
+Q18696656,Montesa Honda,entity,Montesa Honda
+Q240798,Montigny-le-Bretonneux,entity,Montigny-le-Bretonneux
+Q340,Montreal,entity,Montreal
+Q6906474,Montrose Chemical Corporation of California,entity,Montrose Chemical Corporation of California
+Q241021,Montrouge,entity,Montrouge
+Q736627,Montréal–Trudeau International Airport,entity,Montréal–Trudeau International Airport
+Q2225315,Monument commémoratif de Monsec,entity,Monument commémoratif de Monsec
+Q1608810,Morgan Stanley Building,entity,Morgan Stanley Building
+Q93356795,Morgan Stanley Europe S.E.,entity,Morgan Stanley Europe S.E.
+Q448532,Morgan Stanley Wealth Management,entity,Morgan Stanley Wealth Management
+Q649,Moscow,entity,Moscow
+Q2898356,Moteur Bernard,entity,Moteur Bernard
+Q11201012,Motiva Enterprises,entity,Motiva Enterprises
+Q6918585,Motrio,entity,Motrio
+Q6923900,Mount Storm Power Station,entity,Mount Storm Power Station
+Q6924145,Mount Tom Price mine,entity,Mount Tom Price mine
+Q486860,Mountain View,entity,Mountain View
+Q25210951,Movidius,entity,Movidius
+Q688141,Mowag,entity,Mowag
+Q2894122,Ms. Dewey,entity,Ms. Dewey
+Q298547,Mukesh Ambani,entity,Mukesh Ambani
+Q6933868,MuleSoft,entity,MuleSoft
+Q1952198,Mullard,entity,Mullard
+Q1156,Mumbai,entity,Mumbai
+Q1726,Munich,entity,Munich
+Q131402,Munich Airport,entity,Munich Airport
+Q3329137,Museo Enzo Ferrari,entity,Museo Enzo Ferrari
+Q691162,Mövenpick Hotels & Resorts,entity,Mövenpick Hotels & Resorts
+Q58821400,N.V. Philips Phonografische Industrie,entity,N.V. Philips Phonografische Industrie
+Q28687418,"NISSAN TRADING CO., LTD.",entity,"NISSAN TRADING CO., LTD."
+Q84076330,NNE A/S,entity,NNE A/S
+Q96677754,NNGPM,entity,NNGPM
+Q6954781,NNIT,entity,NNIT
+Q6954878,NOGAT Pipeline System,entity,NOGAT Pipeline System
+Q4037807,"NV5 Geospatial Solutions, Inc.",entity,"NV5 Geospatial Solutions, Inc."
+Q16845466,Naft Ghaemshahr F.C.,entity,Naft Ghaemshahr F.C.
+Q171943,Nanchang,entity,Nanchang
+Q6963300,Nandian,entity,Nandian
+Q12435508,Narayana Hrudayalaya,entity,Narayana Hrudayalaya
+Q92955,Nat Friedman,entity,Nat Friedman
+Q13218598,NatWest Group,entity,NatWest Group
+Q5963239,National Iranian South Oil Company,entity,National Iranian South Oil Company
+Q6974864,National Pension Service,entity,National Pension Service
+Q12188930,National Shipping Company of Saudi Arabia,entity,National Shipping Company of Saudi Arabia
+Q14706073,National Solar Thermal Test Facility,entity,National Solar Thermal Test Facility
+Q6978703,National Steel and Shipbuilding Company,entity,National Steel and Shipbuilding Company
+Q16610961,Navantia Sistemas,entity,Navantia Sistemas
+Q571036,Navigon,entity,Navigon
+Q5399377,Nayara Energy,entity,Nayara Energy
+Q7940272,Naša AIK Banka,entity,Naša AIK Banka
+Q6994244,Neotonic Software,entity,Neotonic Software
+Q26962790,Netflix recommender system,entity,Netflix recommender system
+Q55,Netherlands,entity,Netherlands
+Q17078993,Network 18,entity,Network 18
+Q117043738,Neugelb Studios GmbH,entity,Neugelb Studios GmbH
+Q60,New York City,entity,New York City
+Q664,New Zealand,entity,New Zealand
+Q65084181,Newport Trust,entity,Newport Trust
+Q138645521,Newport Trust Company,entity,Newport Trust Company
+Q1218180,Nikon,entity,Nikon
+Q28601953,Nimaanabdala,entity,Nimaanabdala
+Q25431293,Ninebot,entity,Ninebot
+Q7038838,Ninian pipeline,entity,Ninian pipeline
+Q519611,Nippon Life Insurance Company,entity,Nippon Life Insurance Company
+Q1478918,Nippon Yusen,entity,Nippon Yusen
+Q1543585,Nismo,entity,Nismo
+Q11509714,Nissan Car Rental Solutions,entity,Nissan Car Rental Solutions
+Q11509752,Nissan Financial Services,entity,Nissan Financial Services
+Q64915728,Nissan France,entity,Nissan France
+Q11509870,Nissan Kohki,entity,Nissan Kohki
+Q11509869,Nissan Motor Car Carrier,entity,Nissan Motor Car Carrier
+Q1993716,Nissan Motor Ibérica,entity,Nissan Motor Ibérica
+Q9544829,Nissan Motor Indonesia,entity,Nissan Motor Indonesia
+Q11509881,Nissan Motor Kyushu,entity,Nissan Motor Kyushu
+Q822406,Nissan Motor Manufacturing UK,entity,Nissan Motor Manufacturing UK
+Q11509749,Nissan Network Holdings,entity,Nissan Network Holdings
+Q17055920,Nissan New Zealand,entity,Nissan New Zealand
+Q372967,Nissan Shatai,entity,Nissan Shatai
+Q28973233,Nissan Technical Center North America,entity,Nissan Technical Center North America
+Q1065088,Nok Air,entity,Nok Air
+Q3343650,Norelco,entity,Norelco
+Q16707754,Norfolk Hotel,entity,Norfolk Hotel
+Q970769,Norges Bank,entity,Norges Bank
+Q11992019,Norges Bank Investment Management,entity,Norges Bank Investment Management
+Q7051387,Norkom,entity,Norkom
+Q4578405,Norpipe,entity,Norpipe
+Q29123441,Norsk Hydro Deutschland,entity,Norsk Hydro Deutschland
+Q41147750,Norsk Kraftaktieselskab,entity,Norsk Kraftaktieselskab
+Q23681,Northern Cyprus,entity,Northern Cyprus
+Q133852377,Northrop Grumman (Poland),entity,Northrop Grumman (Poland)
+Q64143170,Northrop Grumman (United Kingdom),entity,Northrop Grumman (United Kingdom)
+Q38816650,Northrop Grumman Aeronautics Systems,entity,Northrop Grumman Aeronautics Systems
+Q123741513,Northrop Grumman Defense Systems,entity,Northrop Grumman Defense Systems
+Q123741542,Northrop Grumman Mission Systems,entity,Northrop Grumman Mission Systems
+Q86894155,Northrop Grumman Space Systems,entity,Northrop Grumman Space Systems
+Q20,Norway,entity,Norway
+Q14949405,Noubar Afeyan,entity,Noubar Afeyan
+Q251546,Novatek,entity,Novatek
+Q64732680,Novi Financial,entity,Novi Financial
+Q17513197,Novo Holdings,entity,Novo Holdings
+Q126364563,Novo Nordisk (Algeria),entity,Novo Nordisk (Algeria)
+Q50038746,Novo Nordisk (Germany),entity,Novo Nordisk (Germany)
+Q30343886,Novo Nordisk (Switzerland),entity,Novo Nordisk (Switzerland)
+Q30338738,Novo Nordisk (United States),entity,Novo Nordisk (United States)
+Q22723716,Novo Nordisk Foundation,entity,Novo Nordisk Foundation
+Q101063922,Novo Nordisk s.r.o.,entity,Novo Nordisk s.r.o.
+Q420545,Novotel,entity,Novotel
+Q175470,Novy Urengoy,entity,Novy Urengoy
+Q1137289,Nuance Communications,entity,Nuance Communications
+Q1783821,Number One Observatory Circle,entity,Number One Observatory Circle
+Q673595,Numonyx,entity,Numonyx
+Q29000344,Nvidia Ltd.,entity,Nvidia Ltd.
+Q2005839,Nvidia Riva,entity,Nvidia Riva
+Q3880062,O.ME.CA,entity,O.ME.CA
+Q845042,OKBM Afrikantov,entity,OKBM Afrikantov
+Q7072645,OLCO Petroleum Group,entity,OLCO Petroleum Group
+Q108807603,Octagrabber,entity,Octagrabber
+Q11069710,Oerlikon Rheinmetall Air Defence,entity,Oerlikon Rheinmetall Air Defence
+Q2499854,Office Online,entity,Office Online
+Q19297571,Ola Källenius,entity,Ola Källenius
+Q593022,Olathe,entity,Olathe
+Q21032599,Oliver Blume,entity,Oliver Blume
+Q842,Oman,entity,Oman
+Q3503110,Oman LNG,entity,Oman LNG
+Q1816282,On2 Technologies,entity,On2 Technologies
+Q3569419,OnStar,entity,OnStar
+Q138768,One Churchill Place,entity,One Churchill Place
+Q29054158,One Market Plaza,entity,One Market Plaza
+Q85727717,One Medical,entity,One Medical
+Q7093629,Onefinestay,entity,Onefinestay
+Q1317270,Onkyo,entity,Onkyo
+Q123485668,OpenAI Global,entity,OpenAI Global
+Q136716113,OpenAI Group PBC,entity,OpenAI Group PBC
+Q116374474,OpenAI OpCo,entity,OpenAI OpCo
+Q34215,OpenBSD,entity,OpenBSD
+Q8782,OpenSkies,entity,OpenSkies
+Q7100437,Order management system,entity,Order management system
+Q1573283,Orion Bus Industries,entity,Orion Bus Industries
+Q35765,Osaka,entity,Osaka
+Q7106460,Oseberg Transport System,entity,Oseberg Transport System
+Q585,Oslo,entity,Oslo
+Q3952723,Overdraft,entity,Overdraft
+Q85760291,Oversight Board,entity,Oversight Board
+Q1854061,Oyak Renault,entity,Oyak Renault
+Q1458528,PAI Partners,entity,PAI Partners
+Q7118900,PECO Energy Company,entity,PECO Energy Company
+Q11828362,PG Silesia,entity,PG Silesia
+Q26109510,PHOHI,entity,PHOHI
+Q106317276,POCO,entity,POCO
+Q67812834,POWERSUN,entity,POWERSUN
+Q1536988,PSA Airlines,entity,PSA Airlines
+Q787870,PSA Poissy Plant,entity,PSA Poissy Plant
+Q67813717,PT měření,entity,PT měření
+Q47037195,Pacific Architects and Engineers,entity,Pacific Architects and Engineers
+Q884798,Palais Blücher,entity,Palais Blücher
+Q3891243,Palazzo della Zecca vecchia,entity,Palazzo della Zecca vecchia
+Q219060,Palestine,entity,Palestine
+Q695411,Palm Beach,entity,Palm Beach
+Q90,Paris,entity,Paris
+Q4046487,Parke-Davis,entity,Parke-Davis
+Q7141722,Pascal Soriot,entity,Pascal Soriot
+Q7143480,Pat Gelsinger,entity,Pat Gelsinger
+Q18342983,Patrick Pouyanné,entity,Patrick Pouyanné
+Q1148995,Paul Otellini,entity,Paul Otellini
+Q7157796,PeakStream,entity,PeakStream
+Q214314,Pentium,entity,Pentium
+Q83382,Pentium III,entity,Pentium III
+Q125107077,Per Ove Morberg,entity,Per Ove Morberg
+Q3899649,Perceptive Pixel,entity,Perceptive Pixel
+Q419,Peru,entity,Peru
+Q1658505,Petrofina,entity,Petrofina
+Q104481392,Petroineos Trading,entity,Petroineos Trading
+Q7179121,Petrotel Lukoil Refinery,entity,Petrotel Lukoil Refinery
+Q15094405,Petschek Villa,entity,Petschek Villa
+Q30264132,Pfizer (Australia),entity,Pfizer (Australia)
+Q29123126,Pfizer (Canada),entity,Pfizer (Canada)
+Q29123120,Pfizer (Japan),entity,Pfizer (Japan)
+Q107519880,Pfizer AG,entity,Pfizer AG
+Q29123123,Pfizer Aktiebolag,entity,Pfizer Aktiebolag
+Q43896299,Pfizer Corporation Austria Gesellschaft mbH,entity,Pfizer Corporation Austria Gesellschaft mbH
+Q30292633,Pfizer S.R.L.,entity,Pfizer S.R.L.
+Q30338308,Pfizer SAS,entity,Pfizer SAS
+Q30254492,Pfizer SL,entity,Pfizer SL
+Q7179813,Pfizer UK,entity,Pfizer UK
+Q56373171,Pfizer en Suisse,entity,Pfizer en Suisse
+Q58197334,"Pfizer, spol. s r.o.",entity,"Pfizer, spol. s r.o."
+Q97154240,Pfizer–BioNTech COVID-19 vaccine,entity,Pfizer–BioNTech COVID-19 vaccine
+Q30291288,PhaseBio Pharmaceuticals (United States),entity,PhaseBio Pharmaceuticals (United States)
+Q4970379,Phebe Novakovic,entity,Phebe Novakovic
+Q128205627,Philippe Voisin,entity,Philippe Voisin
+Q29123011,Philips (Belgium),entity,Philips (Belgium)
+Q30338255,Philips (Canada),entity,Philips (Canada)
+Q50038681,Philips (Finland),entity,Philips (Finland)
+Q29123007,Philips (France),entity,Philips (France)
+Q2087954,Philips (Germany),entity,Philips (Germany)
+Q29123015,Philips (Israel),entity,Philips (Israel)
+Q29123003,Philips (United States),entity,Philips (United States)
+Q124300822,Philips Consumer Lifestyle International B.V.,entity,Philips Consumer Lifestyle International B.V.
+Q56054944,"Philips Interactive Media, Inc.",entity,"Philips Interactive Media, Inc."
+Q2915963,Philips Pavilion,entity,Philips Pavilion
+Q11816198,Philips Polska,entity,Philips Polska
+Q1476277,Phillips Petroleum Company,entity,Phillips Petroleum Company
+Q54969937,Pierburg,entity,Pierburg
+Q7193826,Pilbara Iron,entity,Pilbara Iron
+Q7194164,Pillette Road Truck Assembly,entity,Pillette Road Truck Assembly
+Q30272295,Pioneer (United States),entity,Pioneer (United States)
+Q1342,Pittsburgh,entity,Pittsburgh
+Q1344856,Place Ville Marie,entity,Place Ville Marie
+Q123570040,Planetary Ventures,entity,Planetary Ventures
+Q27680882,Play,entity,Play
+Q92586587,PlayGiga,entity,PlayGiga
+Q58206548,Plzeňská teplárenská,entity,Plzeňská teplárenská
+Q67807290,Plzeňská teplárenská SERVIS IN,entity,Plzeňská teplárenská SERVIS IN
+Q42888154,Pod Point,entity,Pod Point
+Q36,Poland,entity,Poland
+Q700359,PolyGram,entity,PolyGram
+Q1983457,PolyGram Filmed Entertainment,entity,PolyGram Filmed Entertainment
+Q636446,Poppenhausen (Wasserkuppe),entity,Poppenhausen (Wasserkuppe)
+Q2104551,Porsche Automobil Holding SE,entity,Porsche Automobil Holding SE
+Q113558553,Porsche Digital,entity,Porsche Digital
+Q18389376,Porsche Engineering,entity,Porsche Engineering
+Q872455,Porsche Holding,entity,Porsche Holding
+Q4373507,Porsche Motorsport,entity,Porsche Motorsport
+Q28007222,Porsche Česká republika,entity,Porsche Česká republika
+Q1623026,Port Melbourne,entity,Port Melbourne
+Q7166207,Potomac Electric Power Company,entity,Potomac Electric Power Company
+Q224599,Powerset,entity,Powerset
+Q1085,Prague,entity,Prague
+Q1969155,Pratt & Whitney Canada,entity,Pratt & Whitney Canada
+Q968710,Pratt & Whitney Rocketdyne,entity,Pratt & Whitney Rocketdyne
+Q27450053,Pražská teplárenská,entity,Pražská teplárenská
+Q27450080,Pražská teplárenská Holding,entity,Pražská teplárenská Holding
+Q16967691,Press Play,entity,Press Play
+Q7244433,Princes,entity,Princes
+Q7245704,Prismo Graphics,entity,Prismo Graphics
+Q7246643,ProClarity,entity,ProClarity
+Q18859887,Project Zero,entity,Project Zero
+Q12220298,Public Investment Fund,entity,Public Investment Fund
+Q7257589,Public Sector Pension Investment Board,entity,Public Sector Pension Investment Board
+Q7553769,Pullman Bangkok Hotel G,entity,Pullman Bangkok Hotel G
+Q3410757,Pullman Hotels and Resorts,entity,Pullman Hotels and Resorts
+Q12694562,Pump Station 3 Airport,entity,Pump Station 3 Airport
+Q1049511,Q1049511,entity,Q1049511
+Q105700850,Q105700850,entity,Q105700850
+Q110608296,Q110608296,entity,Q110608296
+Q111036212,Q111036212,entity,Q111036212
+Q111897729,Q111897729,entity,Q111897729
+Q112165870,Q112165870,entity,Q112165870
+Q11255,Q11255,entity,Q11255
+Q125147189,Q125147189,entity,Q125147189
+Q12569694,Q12569694,entity,Q12569694
+Q128859859,Q128859859,entity,Q128859859
+Q131255953,Q131255953,entity,Q131255953
+Q131641836,Q131641836,entity,Q131641836
+Q131641837,Q131641837,entity,Q131641837
+Q131641838,Q131641838,entity,Q131641838
+Q131641840,Q131641840,entity,Q131641840
+Q131642175,Q131642175,entity,Q131642175
+Q131642177,Q131642177,entity,Q131642177
+Q131645347,Q131645347,entity,Q131645347
+Q131645582,Q131645582,entity,Q131645582
+Q131787920,Q131787920,entity,Q131787920
+Q131789111,Q131789111,entity,Q131789111
+Q131808444,Q131808444,entity,Q131808444
+Q131809148,Q131809148,entity,Q131809148
+Q131809680,Q131809680,entity,Q131809680
+Q132020,Q132020,entity,Q132020
+Q134892160,Q134892160,entity,Q134892160
+Q135494457,Q135494457,entity,Q135494457
+Q1358859,Q1358859,entity,Q1358859
+Q136469,Q136469,entity,Q136469
+Q137718033,Q137718033,entity,Q137718033
+Q138464460,Q138464460,entity,Q138464460
+Q1420724,Q1420724,entity,Q1420724
+Q15281614,Q15281614,entity,Q15281614
+Q15897235,Q15897235,entity,Q15897235
+Q16674620,Q16674620,entity,Q16674620
+Q18168774,Q18168774,entity,Q18168774
+Q192527,Q192527,entity,Q192527
+Q19834616,Q19834616,entity,Q19834616
+Q21515527,Q21515527,entity,Q21515527
+Q2608329,Q2608329,entity,Q2608329
+Q2638043,Q2638043,entity,Q2638043
+Q2660350,Q2660350,entity,Q2660350
+Q2796,Q2796,entity,Q2796
+Q28129037,Q28129037,entity,Q28129037
+Q28666951,Q28666951,entity,Q28666951
+Q28771536,Q28771536,entity,Q28771536
+Q3214522,Q3214522,entity,Q3214522
+Q3890631,Q3890631,entity,Q3890631
+Q40984,Q40984,entity,Q40984
+Q4122947,Q4122947,entity,Q4122947
+Q4123108,Q4123108,entity,Q4123108
+Q4211338,Q4211338,entity,Q4211338
+Q46486594,Q46486594,entity,Q46486594
+Q48754380,Q48754380,entity,Q48754380
+Q5872042,Q5872042,entity,Q5872042
+Q60056285,Q60056285,entity,Q60056285
+Q7114879,Q7114879,entity,Q7114879
+Q719895,Q719895,entity,Q719895
+Q73801,Q73801,entity,Q73801
+Q835847,Q835847,entity,Q835847
+Q848620,Q848620,entity,Q848620
+Q890212,Q890212,entity,Q890212
+Q9340,Q9340,entity,Q9340
+Q934853,Q934853,entity,Q934853
+Q97276344,Q97276344,entity,Q97276344
+Q22084533,Qarmet,entity,Qarmet
+Q846,Qatar,entity,Qatar
+Q1571175,Qatar Investment Authority,entity,Qatar Investment Authority
+Q30338539,Qualcomm (Canada),entity,Qualcomm (Canada)
+Q28974281,Qualcomm (United Kingdom),entity,Qualcomm (United Kingdom)
+Q1083858,Qualcomm Atheros,entity,Qualcomm Atheros
+Q112112396,Qualcomm Communications SARL,entity,Qualcomm Communications SARL
+Q21122254,Qualcomm MEMS Technologies,entity,Qualcomm MEMS Technologies
+Q1193262,Qualcomm Snapdragon,entity,Qualcomm Snapdragon
+Q7269596,Quattor,entity,Quattor
+Q20539341,Quip,entity,Quip
+Q2900,Quito,entity,Quito
+Q54962025,RAILSPED,entity,RAILSPED
+Q3006157,RBA bank,entity,RBA bank
+Q7275919,RBC Bank,entity,RBC Bank
+Q120403244,RBC Ventures Inc.,entity,RBC Ventures Inc.
+Q53399498,RCI Finance CZ,entity,RCI Finance CZ
+Q57172437,RM Lines,entity,RM Lines
+Q89368734,RTX,entity,RTX
+Q56355548,RWM Italia,entity,RWM Italia
+Q3417028,Radiotechnique (Compelec),entity,Radiotechnique (Compelec)
+Q4306661,Raffles Hotels & Resorts,entity,Raffles Hotels & Resorts
+Q7287915,Ralph Norris,entity,Ralph Norris
+Q4135025,Raptor,entity,Raptor
+Q642707,Rare Ltd.,entity,Rare Ltd.
+Q7298416,Raycer,entity,Raycer
+Q30338223,Raytheon (Canada),entity,Raytheon (Canada)
+Q29122917,Raytheon (Germany),entity,Raytheon (Germany)
+Q29122913,Raytheon (United Kingdom),entity,Raytheon (United Kingdom)
+Q7299393,Raytheon Integrated Defense Systems,entity,Raytheon Integrated Defense Systems
+Q3552628,Raytheon Missiles & Defense,entity,Raytheon Missiles & Defense
+Q3421389,Razorfish,entity,Razorfish
+Q7299713,Raízen,entity,Raízen
+Q161491,Reading,entity,Reading
+Q1683930,Real3D,entity,Real3D
+Q16321326,Reality Labs,entity,Reality Labs
+Q4209223,Rechtsstaat,entity,Rechtsstaat
+Q15954223,Redmi,entity,Redmi
+Q223718,Redmond,entity,Redmond
+Q4048134,Reflexive Entertainment,entity,Reflexive Entertainment
+Q29123941,Reliance Industries (United States),entity,Reliance Industries (United States)
+Q98584518,Renault,entity,Renault
+Q281059,Renault Argentina,entity,Renault Argentina
+Q7312729,Renault España,entity,Renault España
+Q98590326,Renault Group,entity,Renault Group
+Q7312733,Renault India Private Limited,entity,Renault India Private Limited
+Q494168,Renault Korea Motors,entity,Renault Korea Motors
+Q2143731,Renault Nissan Automotive India Private Limited,entity,Renault Nissan Automotive India Private Limited
+Q992313,Renault Pars,entity,Renault Pars
+Q3421572,Renault Retail Group,entity,Renault Retail Group
+Q7312751,Renault do Brasil,entity,Renault do Brasil
+Q58169128,Renault Česká republika,entity,Renault Česká republika
+Q1477864,Renault–Nissan–Mitsubishi Alliance,entity,Renault–Nissan–Mitsubishi Alliance
+Q13426199,Republic of China,entity,Republic of China
+Q54983602,ResInvest Commodities CZ,entity,ResInvest Commodities CZ
+Q7315931,Respironics,entity,Respironics
+Q1375280,Reston,entity,Reston
+Q4048220,Revolution Analytics,entity,Revolution Analytics
+Q7318882,Revolutionary War Door,entity,Revolutionary War Door
+Q15090956,Revoz,entity,Revoz
+Q107359726,Rheinische Hypothekenbank,entity,Rheinische Hypothekenbank
+Q30273339,Rheinmetall Air Defence (Switzerland),entity,Rheinmetall Air Defence (Switzerland)
+Q1718989,Rheinmetall Automotive,entity,Rheinmetall Automotive
+Q2147902,Rheinmetall MAN Military Vehicles,entity,Rheinmetall MAN Military Vehicles
+Q7521193,Rheinmetall Nordic,entity,Rheinmetall Nordic
+Q2148024,Rhenania-Ossag,entity,Rhenania-Ossag
+Q436505,Richard S. Fuld,entity,Richard S. Fuld
+Q128375,Richardson,entity,Richardson
+Q43421,Richmond,entity,Richmond
+Q7333756,RightsFlow,entity,RightsFlow
+Q5297222,Ring,entity,Ring
+Q30338746,Rio Tinto (Canada),entity,Rio Tinto (Canada)
+Q29000198,Rio Tinto (France),entity,Rio Tinto (France)
+Q29000212,Rio Tinto (United States),entity,Rio Tinto (United States)
+Q2022261,Rio Tinto Alcan,entity,Rio Tinto Alcan
+Q7335339,Rio Tinto Aluminium,entity,Rio Tinto Aluminium
+Q7335340,Rio Tinto Borax Mine,entity,Rio Tinto Borax Mine
+Q7335342,Rio Tinto Coal Australia,entity,Rio Tinto Coal Australia
+Q8678,Rio de Janeiro,entity,Rio de Janeiro
+Q7341669,Robert Ayling,entity,Robert Ayling
+Q241735,Robert Noyce,entity,Robert Noyce
+Q669597,"Robert S. Langer, Jr.",entity,"Robert S. Langer, Jr."
+Q7353181,Robitussin DAC,entity,Robitussin DAC
+Q88180448,Roborock,entity,Roborock
+Q11277,Rockefeller Center,entity,Rockefeller Center
+Q7356184,Rod Eddington,entity,Rod Eddington
+Q2525979,Rolandstraße 67,entity,Rolandstraße 67
+Q85623218,Rolls-Royce,entity,Rolls-Royce
+Q30338344,Rolls-Royce (Canada),entity,Rolls-Royce (Canada)
+Q30338345,Rolls-Royce (Norway),entity,Rolls-Royce (Norway)
+Q30285288,Rolls-Royce (Sweden),entity,Rolls-Royce (Sweden)
+Q18645656,Rolls-Royce Controls and Data Services,entity,Rolls-Royce Controls and Data Services
+Q3065599,Rolls-Royce Deutschland,entity,Rolls-Royce Deutschland
+Q85622509,Rolls-Royce Group,entity,Rolls-Royce Group
+Q7361332,Rolls-Royce Marine Power Operations,entity,Rolls-Royce Marine Power Operations
+Q4500864,Rolls-Royce North America,entity,Rolls-Royce North America
+Q833456,Rolls-Royce Power Systems,entity,Rolls-Royce Power Systems
+Q218,Romania,entity,Romania
+Q3441689,Ronda (magazine),entity,Ronda (magazine)
+Q1082801,Roseland,entity,Roseland
+Q1141123,Rosneft,entity,Rosneft
+Q16189392,Ross McEwan,entity,Ross McEwan
+Q64876118,Ross Stainton,entity,Ross Stainton
+Q113636437,Roy Jakobs,entity,Roy Jakobs
+Q75517224,Roy Thomas Watts,entity,Roy Thomas Watts
+Q1848303,Royal Bank Plaza,entity,Royal Bank Plaza
+Q107361256,Royal Dutch Shell Group of Companies,entity,Royal Dutch Shell Group of Companies
+Q4491681,Russian National Wealth Fund,entity,Russian National Wealth Fund
+Q7384237,Ryan Lance,entity,Ryan Lance
+Q60521096,Ryanair UK,entity,Ryanair UK
+Q28845729,Ryzen,entity,Ryzen
+Q185564,S-Oil,entity,S-Oil
+Q941283,S60,entity,S60
+Q903219,SABIC,entity,SABIC
+Q1432633,SAIC Volkswagen,entity,SAIC Volkswagen
+Q3459204,SAS Rue La Boétie,entity,SAS Rue La Boétie
+Q188217,SEAT,entity,SEAT
+Q118137576,SIO International Holdings,entity,SIO International Holdings
+Q2297072,SMA Engines,entity,SMA Engines
+Q7392048,SOGEPA,entity,SOGEPA
+Q52995005,SPEDICA,entity,SPEDICA
+Q52991765,SPEDICA LOGISTIC,entity,SPEDICA LOGISTIC
+Q67803264,SPP Storage,entity,SPP Storage
+Q1789249,SRT,entity,SRT
+Q53018816,SSE CZ,entity,SSE CZ
+Q20177373,STELIA Aerospace,entity,STELIA Aerospace
+Q1321624,Saeco,entity,Saeco
+Q2441654,Safaniya Oil Field,entity,Safaniya Oil Field
+Q29123077,Safran (Brazil),entity,Safran (Brazil)
+Q29123082,Safran (Singapore),entity,Safran (Singapore)
+Q30338286,Safran (United Kingdom),entity,Safran (United Kingdom)
+Q2399600,Safran Aero Boosters,entity,Safran Aero Boosters
+Q773875,Safran Aircraft Engines,entity,Safran Aircraft Engines
+Q3133378,Safran Ceramics,entity,Safran Ceramics
+Q3214344,Safran Electrical & Power,entity,Safran Electrical & Power
+Q3461386,Safran Electronics & Defense,entity,Safran Electronics & Defense
+Q3461299,Safran Engineering Services,entity,Safran Engineering Services
+Q1849871,Safran Helicopter Engines,entity,Safran Helicopter Engines
+Q1770349,Safran Landing Systems,entity,Safran Landing Systems
+Q2828264,Safran Nacelles,entity,Safran Nacelles
+Q77930466,Safran Seats,entity,Safran Seats
+Q65166418,Safran Transmission Systems,entity,Safran Transmission Systems
+Q2211570,Saft,entity,Saft
+Q11428097,Sakai Display Products,entity,Sakai Display Products
+Q4409407,Sakhalin Energy,entity,Sakhalin Energy
+Q5419210,Salesforce Marketing Cloud,entity,Salesforce Marketing Cloud
+Q14684154,Salesforce Tower,entity,Salesforce Tower
+Q4406106,Salym Petroleum Development,entity,Salym Petroleum Development
+Q7407093,Sam Altman,entity,Sam Altman
+Q21452026,Samarco,entity,Samarco
+Q113084996,Samsung (China) Semiconductor,entity,Samsung (China) Semiconductor
+Q16767532,Samsung Biologics,entity,Samsung Biologics
+Q499194,Samsung C&T Corporation,entity,Samsung C&T Corporation
+Q16166104,Samsung Display,entity,Samsung Display
+Q627018,Samsung Electro-Mechanics,entity,Samsung Electro-Mechanics
+Q21121088,Samsung Electronics America,entity,Samsung Electronics America
+Q124952183,Samsung Electronics Benelux B.V.,entity,Samsung Electronics Benelux B.V.
+Q58172255,Samsung Electronics Czech and Slovak,entity,Samsung Electronics Czech and Slovak
+Q21121072,Samsung Electronics Holding,entity,Samsung Electronics Holding
+Q21121070,Samsung Electronics Limited,entity,Samsung Electronics Limited
+Q102544902,Samsung Electronics Slovakia,entity,Samsung Electronics Slovakia
+Q624080,Samsung Life Insurance,entity,Samsung Life Insurance
+Q6715307,Samsung Medison,entity,Samsung Medison
+Q21175467,Samsung Mobile Display,entity,Samsung Mobile Display
+Q21120876,Samsung SDI,entity,Samsung SDI
+Q7410538,Samsung SDS,entity,Samsung SDS
+Q975,San Antonio,entity,San Antonio
+Q667738,San Bruno,entity,San Bruno
+Q16552,San Diego,entity,San Diego
+Q62,San Francisco,entity,San Francisco
+Q605472,San Ramon,entity,San Ramon
+Q2032044,Sanat Naft F.C.,entity,Sanat Naft F.C.
+Q630279,Sanfrecce Hiroshima,entity,Sanfrecce Hiroshima
+Q94996,Sant'Agata Bolognese,entity,Sant'Agata Bolognese
+Q159288,Santa Barbara,entity,Santa Barbara
+Q159260,Santa Clara,entity,Santa Clara
+Q491540,Sarasota,entity,Sarasota
+Q2747818,Sarcos,entity,Sarcos
+Q29123937,Sasol (Germany),entity,Sasol (Germany)
+Q116620703,Sasol Delight,entity,Sasol Delight
+Q569235,Saturn Corporation,entity,Saturn Corporation
+Q7426870,Satya Nadella,entity,Satya Nadella
+Q851,Saudi Arabia,entity,Saudi Arabia
+Q30338623,Saudi Aramco (United States),entity,Saudi Aramco (United States)
+Q12184641,Saudi Investment Bank,entity,Saudi Investment Bank
+Q7427146,Saudi Petroleum International,entity,Saudi Petroleum International
+Q16908988,Saudi Refining,entity,Saudi Refining
+Q2140157,Saviem,entity,Saviem
+Q3474646,Sawasdee,entity,Sawasdee
+Q2074915,Sber Bank (Belarus),entity,Sber Bank (Belarus)
+Q14916073,Sberbank CIB,entity,Sberbank CIB
+Q19604540,Sberbank Europe,entity,Sberbank Europe
+Q1411762,Scaled Composites,entity,Scaled Composites
+Q219960,Scania,entity,Scania
+Q7431115,SchemaSoft,entity,SchemaSoft
+Q1319404,Scoot,entity,Scoot
+Q1327514,Scotia Plaza,entity,Scotia Plaza
+Q6122562,Scotiabank Chile,entity,Scotiabank Chile
+Q21072926,Scott Kirby,entity,Scott Kirby
+Q169898,Scuderia Ferrari,entity,Scuderia Ferrari
+Q913386,Scunthorpe,entity,Scunthorpe
+Q17108081,SeaMicro,entity,SeaMicro
+Q7440350,Seafirst Bank,entity,Seafirst Bank
+Q104862847,Sean Doyle,entity,Sean Doyle
+Q5083,Seattle,entity,Seattle
+Q1287969,Second Severn Crossing,entity,Second Severn Crossing
+Q13417155,Seiren,entity,Seiren
+Q8684,Seoul,entity,Seoul
+Q665364,Separative Work Unit,entity,Separative Work Unit
+Q403,Serbia,entity,Serbia
+Q313915,Sergei Kirienko,entity,Sergei Kirienko
+Q92764,Sergey Brin,entity,Sergey Brin
+Q378387,Servair,entity,Servair
+Q82865,Sesto Fiorentino,entity,Sesto Fiorentino
+Q67811550,Severočeská teplárenská,entity,Severočeská teplárenská
+Q1153602,Shandong Airlines,entity,Shandong Airlines
+Q7490345,Sharp Solar,entity,Sharp Solar
+Q7493603,Shelfari,entity,Shelfari
+Q7493634,Shell Aircraft,entity,Shell Aircraft
+Q1360622,Shell Canada,entity,Shell Canada
+Q50321532,Shell Czech Republic,entity,Shell Czech Republic
+Q42294704,Shell Deutschland,entity,Shell Deutschland
+Q91320976,Shell International Petroleum Company,entity,Shell International Petroleum Company
+Q7493681,Shell Nigeria,entity,Shell Nigeria
+Q22987833,Shell Overseas Holdings Limited,entity,Shell Overseas Holdings Limited
+Q50321610,Shell Overseas Investments,entity,Shell Overseas Investments
+Q7493684,Shell Pakistan,entity,Shell Pakistan
+Q105883058,Shell Recharge,entity,Shell Recharge
+Q106750793,Shell Transport and Trading Company,entity,Shell Transport and Trading Company
+Q28974622,Shell U.K.,entity,Shell U.K.
+Q3240764,Shell USA,entity,Shell USA
+Q974899,Shenzhen Airlines,entity,Shenzhen Airlines
+Q17070322,Shohada Stadium (Qods),entity,Shohada Stadium (Qods)
+Q52593600,Shopbop,entity,Shopbop
+Q1923177,Signature Team,entity,Signature Team
+Q549189,Sikorsky Aircraft Corporation,entity,Sikorsky Aircraft Corporation
+Q247531,Silberturm,entity,Silberturm
+Q284748,SilkAir,entity,SilkAir
+Q3483974,SilverKris,entity,SilverKris
+Q334,Singapore,entity,Singapore
+Q1368387,Singapore Airlines Cargo,entity,Singapore Airlines Cargo
+Q787760,Sinpar,entity,Sinpar
+Q21463549,Siri Inc.,entity,Siri Inc.
+Q7940322,Skoda Auto Volkswagen India,entity,Skoda Auto Volkswagen India
+Q15847760,Skulpturengarten Tucherpark,entity,Skulpturengarten Tucherpark
+Q11083177,Skunk Works,entity,Skunk Works
+Q3486420,Sky,entity,Sky
+Q7537476,Sky Regional Airlines,entity,Sky Regional Airlines
+Q3486459,Skylife,entity,Skylife
+Q246125,Skype Technologies,entity,Skype Technologies
+Q17130715,Slack,entity,Slack
+Q15732990,SlickLogin,entity,SlickLogin
+Q27485698,Slovak Power Holding,entity,Slovak Power Holding
+Q214,Slovakia,entity,Slovakia
+Q7543013,Small business software,entity,Small business software
+Q156490,Smart,entity,Smart
+Q18378737,SmartThings,entity,SmartThings
+Q3487146,Snecma Propulsion Solide,entity,Snecma Propulsion Solide
+Q830897,SoFFin,entity,SoFFin
+Q1436777,Sociedad Estatal de Participaciones Industriales,entity,Sociedad Estatal de Participaciones Industriales
+Q270363,Société Générale,entity,Société Générale
+Q1164594,Sofasa,entity,Sofasa
+Q749431,Sofitel,entity,Sofitel
+Q7553760,Sofitel Alger Hamma Garden,entity,Sofitel Alger Hamma Garden
+Q94781916,Softomotive,entity,Softomotive
+Q7555902,Solar Frontier,entity,Solar Frontier
+Q7555824,SolarCity,entity,SolarCity
+Q7558612,Solomon Gold,entity,Solomon Gold
+Q1852268,Somaca,entity,Somaca
+Q116031063,Sony Honda Mobility,entity,Sony Honda Mobility
+Q258,South Africa,entity,South Africa
+Q223763,South African Airways,entity,South African Airways
+Q1749785,Southeast Financial Center,entity,Southeast Financial Center
+Q7570276,Southern Pacific Building,entity,Southern Pacific Building
+Q7571201,Southwest Air Fast Express,entity,Southwest Air Fast Express
+Q15180,Soviet Union,entity,Soviet Union
+Q55713837,Space and Information Systems Division,entity,Space and Information Systems Division
+Q73931,SpaceX Draco,entity,SpaceX Draco
+Q29,Spain,entity,Spain
+Q1192654,Spansion,entity,Spansion
+Q3498815,Spear Tower,entity,Spear Tower
+Q55589660,Spedica Group Companies,entity,Spedica Group Companies
+Q981346,Spring,entity,Spring
+Q7581878,Sqrrl,entity,Sqrrl
+Q64027038,Square Habitat,entity,Square Habitat
+Q38022,St. Louis,entity,St. Louis
+Q53363707,Stack Exchange Inc.,entity,Stack Exchange Inc.
+Q2326181,Stadioner Hof,entity,Stadioner Hof
+Q3121017,Stadionul Oțelul,entity,Stadionul Oțelul
+Q285323,Staines-upon-Thames,entity,Staines-upon-Thames
+Q996550,Standard Chartered Hong Kong,entity,Standard Chartered Hong Kong
+Q61931875,Standard Chartered Singapore,entity,Standard Chartered Singapore
+Q62267023,Standard Chartered Taiwan,entity,Standard Chartered Taiwan
+Q1338630,Standard Chartered Zambia,entity,Standard Chartered Zambia
+Q7598204,Standard Chartered Zimbabwe,entity,Standard Chartered Zimbabwe
+Q16950811,Starbase,entity,Starbase
+Q65395237,Starhopper,entity,Starhopper
+Q62833385,Starship,entity,Starship
+Q20093484,Start Stadium,entity,Start Stadium
+Q2037125,State Street Corporation,entity,State Street Corporation
+Q7603552,State Street Global Advisors,entity,State Street Global Advisors
+Q97439162,Stellantis,entity,Stellantis
+Q3744458,Stellantis Europe,entity,Stellantis Europe
+Q90762,Stephan Winkelmann,entity,Stephan Winkelmann
+Q7610570,Stephen Sondheim Theatre,entity,Stephen Sondheim Theatre
+Q1561837,Stewart Butterfield,entity,Stewart Butterfield
+Q137690705,Storage controller,entity,Storage controller
+Q1666888,Stuart Gulliver,entity,Stuart Gulliver
+Q1022,Stuttgart,entity,Stuttgart
+Q90959587,Stéphane Bancel,entity,Stéphane Bancel
+Q1051297,Subaru Corporation,entity,Subaru Corporation
+Q1300560,Sukhoi Civil Aircraft,entity,Sukhoi Civil Aircraft
+Q387017,Sukhoi Design Bureau,entity,Sukhoi Design Bureau
+Q22059218,Sullair,entity,Sullair
+Q2660418,Sumitomo Mitsui Banking Corporation,entity,Sumitomo Mitsui Banking Corporation
+Q1137136,SunExpress,entity,SunExpress
+Q1726112,SunExpress Deutschland,entity,SunExpress Deutschland
+Q645525,SunPower,entity,SunPower
+Q3503829,Sundar Pichai,entity,Sundar Pichai
+Q208459,Sunnyvale,entity,Sunnyvale
+Q17183363,SuperDraco,entity,SuperDraco
+Q20714,Suwon,entity,Suwon
+Q34,Sweden,entity,Sweden
+Q1141162,Swire Group,entity,Swire Group
+Q156776,Swiss International Air Lines,entity,Swiss International Air Lines
+Q1635974,Swissôtel,entity,Swissôtel
+Q39,Switzerland,entity,Switzerland
+Q3130,Sydney,entity,Sydney
+Q858,Syria,entity,Syria
+Q649655,Sysinternals,entity,Sysinternals
+Q2377175,Systems on Silicon Manufacturing Company Pte. Ltd.,entity,Systems on Silicon Manufacturing Company Pte. Ltd.
+Q3509946,Sébastien Bazin,entity,Sébastien Bazin
+Q112604289,T Media Tech LLC,entity,T Media Tech LLC
+Q3511946,T. Rowe Price,entity,T. Rowe Price
+Q37870112,TB NP 33,entity,TB NP 33
+Q806669,TC Energy Center,entity,TC Energy Center
+Q29000342,TOTAL Deutschland GmbH,entity,TOTAL Deutschland GmbH
+Q7673435,"Tableau Software, Inc.",entity,"Tableau Software, Inc."
+Q106501516,Tacx,entity,Tacx
+Q7674674,Tadpole Computer,entity,Tadpole Computer
+Q1867,Taipei,entity,Taipei
+Q29123772,Taiwan Semiconductor Manufacturing Company (China),entity,Taiwan Semiconductor Manufacturing Company (China)
+Q30338672,Taiwan Semiconductor Manufacturing Company (United States),entity,Taiwan Semiconductor Manufacturing Company (United States)
+Q20855800,Takahiro Hachigō,entity,Takahiro Hachigō
+Q41692920,Takehiko Kakiuchi,entity,Takehiko Kakiuchi
+Q1456473,Tan Chong Motor Holdings Berhad,entity,Tan Chong Motor Holdings Berhad
+Q15238797,Tangerine,entity,Tangerine
+Q3515746,Tarmac Aerosave,entity,Tarmac Aerosave
+Q331715,Tata Group,entity,Tata Group
+Q7692079,Teboil,entity,Teboil
+Q123531962,Ted Pick,entity,Ted Pick
+Q107452212,Tekedra Mawakana,entity,Tekedra Mawakana
+Q1581784,Tekhsnabexport,entity,Tekhsnabexport
+Q19663554,Telis Mistakidis,entity,Telis Mistakidis
+Q7697636,Tellme Networks,entity,Tellme Networks
+Q762479,Temasek Holdings,entity,Temasek Holdings
+Q106414220,Termobahia,entity,Termobahia
+Q17081187,Terra Bella,entity,Terra Bella
+Q487494,Tesco,entity,Tesco
+Q7705509,Tesla Fremont Factory,entity,Tesla Fremont Factory
+Q22674561,Tesla Grohmann Automation,entity,Tesla Grohmann Automation
+Q775060,Texaco,entity,Texaco
+Q1189248,Thai Smile,entity,Thai Smile
+Q869,Thailand,entity,Thailand
+Q1161666,Thales Group,entity,Thales Group
+Q5371801,ThalesRaytheonSystems,entity,ThalesRaytheonSystems
+Q28874479,The Boring Company,entity,The Boring Company
+Q4922077,The Coalition,entity,The Coalition
+Q2412772,The Master Trust Bank of Japan,entity,The Master Trust Bank of Japan
+Q7751833,The MobileStore,entity,The MobileStore
+Q2530803,The Olympic 1931,entity,The Olympic 1931
+Q731639,The Plum,entity,The Plum
+Q849363,The Vanguard Group,entity,The Vanguard Group
+Q7777677,Theddlethorpe Gas Terminal,entity,Theddlethorpe Gas Terminal
+Q2378642,Thomas Built Buses,entity,Thomas Built Buses
+Q84557658,Thomas Gottstein,entity,Thomas Gottstein
+Q16802001,Thomas Kennedy,entity,Thomas Kennedy
+Q100989426,Thomas Schäfer,entity,Thomas Schäfer
+Q7797911,Three Wells Fargo Center,entity,Three Wells Fargo Center
+Q1090978,Tibet Airlines,entity,Tibet Airlines
+Q3528191,Tidjane Thiam,entity,Tidjane Thiam
+Q7803316,Tim Clark,entity,Tim Clark
+Q265852,Tim Cook,entity,Tim Cook
+Q2613060,Tinne Van der Straeten,entity,Tinne Van der Straeten
+Q4981353,Tokai Rika,entity,Tokai Rika
+Q1812086,Tokio Marine,entity,Tokio Marine
+Q1490,Tokyo,entity,Tokyo
+Q11322426,Tomen Devices,entity,Tomen Devices
+Q7824015,Tooheys Brewery,entity,Tooheys Brewery
+Q172,Toronto,entity,Toronto
+Q56349725,Toshiaki Higashihara,entity,Toshiaki Higashihara
+Q30338219,Total (United States),entity,Total (United States)
+Q3029396,Total Direct Énergie,entity,Total Direct Énergie
+Q41463,Total E&P,entity,Total E&P
+Q37934148,Total Gabon,entity,Total Gabon
+Q16734183,Total Petroleum Ghana,entity,Total Petroleum Ghana
+Q30338217,TotalEnergies (in Canada),entity,TotalEnergies (in Canada)
+Q37935436,TotalEnergies Actionnariat France,entity,TotalEnergies Actionnariat France
+Q12007192,TotalEnergies EP Norge,entity,TotalEnergies EP Norge
+Q94820486,TotalEnergies España,entity,TotalEnergies España
+Q125926156,TotalEnergies Italia,entity,TotalEnergies Italia
+Q41568124,TotalEnergies Marketing Česká republika,entity,TotalEnergies Marketing Česká republika
+Q743683,Tour Total,entity,Tour Total
+Q1346081,Tour de la Banque Royale,entity,Tour de la Banque Royale
+Q7829920,Town Center at Corte Madera,entity,Town Center at Corte Madera
+Q11103601,Toyo Advanced Technologies,entity,Toyo Advanced Technologies
+Q11634006,Toyoda Gosei,entity,Toyoda Gosei
+Q201117,Toyota,entity,Toyota
+Q131802011,Toyota Alvark Tokyo,entity,Toyota Alvark Tokyo
+Q2447054,Toyota Australia,entity,Toyota Australia
+Q11321695,Toyota Auto Body,entity,Toyota Auto Body
+Q7830764,Toyota Canada Inc.,entity,Toyota Canada Inc.
+Q1129062,Toyota Financial Services,entity,Toyota Financial Services
+Q11321573,Toyota Housing,entity,Toyota Housing
+Q1476105,Toyota Industries,entity,Toyota Industries
+Q7830808,Toyota Kirloskar Motor Private Limited,entity,Toyota Kirloskar Motor Private Limited
+Q11321683,Toyota Motor East Japan,entity,Toyota Motor East Japan
+Q7830824,Toyota Motor Engineering & Manufacturing North America,entity,Toyota Motor Engineering & Manufacturing North America
+Q7830825,Toyota Motor Europe,entity,Toyota Motor Europe
+Q11321676,Toyota Motor Kyushu,entity,Toyota Motor Kyushu
+Q1464318,Toyota Motor Manufacturing Canada,entity,Toyota Motor Manufacturing Canada
+Q2447191,Toyota Motor Manufacturing France,entity,Toyota Motor Manufacturing France
+Q7830834,Toyota Motor Manufacturing Indiana,entity,Toyota Motor Manufacturing Indiana
+Q1684281,Toyota Motor Manufacturing Kentucky,entity,Toyota Motor Manufacturing Kentucky
+Q7830833,Toyota Motor Manufacturing Mississippi,entity,Toyota Motor Manufacturing Mississippi
+Q7830832,Toyota Motor Manufacturing Texas,entity,Toyota Motor Manufacturing Texas
+Q2447176,Toyota Motor Manufacturing UK,entity,Toyota Motor Manufacturing UK
+Q7830836,Toyota Motor Manufacturing West Virginia,entity,Toyota Motor Manufacturing West Virginia
+Q7830837,Toyota Motor North America,entity,Toyota Motor North America
+Q7830838,"Toyota Motor Sales, U.S.A., Inc.",entity,"Toyota Motor Sales, U.S.A., Inc."
+Q17056215,Toyota Motor Thailand,entity,Toyota Motor Thailand
+Q24874330,Toyota Research Institute,entity,Toyota Research Institute
+Q716457,Toyota Tsusho,entity,Toyota Tsusho
+Q17056197,Toyota UK,entity,Toyota UK
+Q7834816,Transpetro,entity,Transpetro
+Q47011664,Treasure Truck,entity,Treasure Truck
+Q47466752,Treasury Solicitor,entity,Treasury Solicitor
+Q242497,Tremblay-en-France,entity,Tremblay-en-France
+Q17110402,Trilantic Capital Partners,entity,Trilantic Capital Partners
+Q2297063,Trimble,entity,Trimble
+Q15507516,Triumph Group,entity,Triumph Group
+Q4049098,Troika Dialog,entity,Troika Dialog
+Q7846680,Trowbridge House,entity,Trowbridge House
+Q118351577,Tufan Erginbilgiç,entity,Tufan Erginbilgiç
+Q495,Turin,entity,Turin
+Q43,Turkey,entity,Turkey
+Q105675218,"Turkish Airlines Inc., Japan Branch",entity,"Turkish Airlines Inc., Japan Branch"
+Q63088014,Turkish Cargo,entity,Turkish Cargo
+Q130729,Turn 10 Studios,entity,Turn 10 Studios
+Q98081129,Twitch Interactive,entity,Twitch Interactive
+Q660191,Tyrolean Airways,entity,Tyrolean Airways
+Q28745990,Türkiye Wealth Fund,entity,Türkiye Wealth Fund
+Q35657,U.S. state,entity,U.S. state
+Q7863740,UAL Corporation,entity,UAL Corporation
+Q193199,UBS,entity,UBS
+Q1477871,UGS Corp.,entity,UGS Corp.
+Q1976290,UKRSIBBANK BNP Paribas Group,entity,UKRSIBBANK BNP Paribas Group
+Q1036,Uganda,entity,Uganda
+Q30338823,UniCredit,entity,UniCredit
+Q24955147,UniCredit Banca Mediocredito,entity,UniCredit Banca Mediocredito
+Q2882033,UniCredit Banca di Roma,entity,UniCredit Banca di Roma
+Q28050617,UniCredit Bank,entity,UniCredit Bank
+Q11878398,UniCredit Bank Czech Republic and Slovakia,entity,UniCredit Bank Czech Republic and Slovakia
+Q4682050,UniCredit Bank Romania,entity,UniCredit Bank Romania
+Q727011,UniCredit Bank Russia,entity,UniCredit Bank Russia
+Q7884636,UniCredit Bank Serbia,entity,UniCredit Bank Serbia
+Q28223837,UniCredit Bank Slovenia,entity,UniCredit Bank Slovenia
+Q7884635,UniCredit Bulbank,entity,UniCredit Bulbank
+Q4004686,UniCredit Family Financing,entity,UniCredit Family Financing
+Q2494218,UniCredit Leasing,entity,UniCredit Leasing
+Q963111,UniCredit Tower,entity,UniCredit Tower
+Q113466669,Unicredit Bank Hungary Zrt,entity,Unicredit Bank Hungary Zrt
+Q3549950,Unicredit bank Banja Luka,entity,Unicredit bank Banja Luka
+Q1136226,United Aircraft Corporation,entity,United Aircraft Corporation
+Q871700,United Airlines Holdings,entity,United Airlines Holdings
+Q878,United Arab Emirates,entity,United Arab Emirates
+Q145,United Kingdom,entity,United Kingdom
+Q1236833,United Launch Alliance,entity,United Launch Alliance
+Q1541150,United Space Alliance,entity,United Space Alliance
+Q7897911,UpGround,entity,UpGround
+Q3552257,Urchin Software Corporation,entity,Urchin Software Corporation
+Q803,Utrecht,entity,Utrecht
+Q2096434,UzAuto Motors,entity,UzAuto Motors
+Q16889191,VLocity,entity,VLocity
+Q451455,Vagit Alekperov,entity,Vagit Alekperov
+Q22032185,ValueAct Capital,entity,ValueAct Capital
+Q2509637,Valvo,entity,Valvo
+Q16531742,Valvoline,entity,Valvoline
+Q24639,Vancouver,entity,Vancouver
+Q59187,Vauxhall,entity,Vauxhall
+Q4009237,Vega Aircraft Corporation,entity,Vega Aircraft Corporation
+Q2374522,Vela International Marine,entity,Vela International Marine
+Q717,Venezuela,entity,Venezuela
+Q30338762,Vestas (Netherlands),entity,Vestas (Netherlands)
+Q473873,Vevo,entity,Vevo
+Q13220673,Vickers,entity,Vickers
+Q1928913,Video Cassette Recording,entity,Video Cassette Recording
+Q881,Vietnam,entity,Vietnam
+Q56692061,View of the Rjukanfoss,entity,View of the Rjukanfoss
+Q96211534,Vincent Cobée,entity,Vincent Cobée
+Q22080715,Virgin Atlantic Little Red,entity,Virgin Atlantic Little Red
+Q494917,Virgin Group,entity,Virgin Group
+Q7935252,Virtutech,entity,Virtutech
+Q164203,VirusTotal,entity,VirusTotal
+Q7936108,Visio Corporation,entity,Visio Corporation
+Q134067,Visual Studio,entity,Visual Studio
+Q131910,Viva Engage,entity,Viva Engage
+Q695110,Volksbank,entity,Volksbank
+Q33092966,Volkswagen (China) Investment Company,entity,Volkswagen (China) Investment Company
+Q1027973,Volkswagen Amarok,entity,Volkswagen Amarok
+Q1764336,Volkswagen Argentina,entity,Volkswagen Argentina
+Q28064385,Volkswagen Arteon,entity,Volkswagen Arteon
+Q116170621,Volkswagen Autoversicherung AG,entity,Volkswagen Autoversicherung AG
+Q152946,Volkswagen Beetle,entity,Volkswagen Beetle
+Q1968742,Volkswagen Beetle,entity,Volkswagen Beetle
+Q1417237,Volkswagen Bora,entity,Volkswagen Bora
+Q1351132,Volkswagen Crafter,entity,Volkswagen Crafter
+Q1752148,Volkswagen Derby,entity,Volkswagen Derby
+Q500665,Volkswagen Eos,entity,Volkswagen Eos
+Q33092807,Volkswagen Finance Luxemburg,entity,Volkswagen Finance Luxemburg
+Q918047,Volkswagen Fox,entity,Volkswagen Fox
+Q247,Volkswagen Golf,entity,Volkswagen Golf
+Q104836785,Volkswagen Group Components,entity,Volkswagen Group Components
+Q7940324,Volkswagen Group of America,entity,Volkswagen Group of America
+Q55637210,Volkswagen ID. series,entity,Volkswagen ID. series
+Q697152,Volkswagen Jetta,entity,Volkswagen Jetta
+Q817309,Volkswagen Lupo,entity,Volkswagen Lupo
+Q216754,Volkswagen Passat,entity,Volkswagen Passat
+Q158736,Volkswagen Phaeton,entity,Volkswagen Phaeton
+Q247819,Volkswagen Polo,entity,Volkswagen Polo
+Q835078,Volkswagen Scirocco,entity,Volkswagen Scirocco
+Q2532301,Volkswagen Slovakia,entity,Volkswagen Slovakia
+Q39075622,Volkswagen T-Cross,entity,Volkswagen T-Cross
+Q15966358,Volkswagen T-Roc,entity,Volkswagen T-Roc
+Q782671,Volkswagen Tiguan,entity,Volkswagen Tiguan
+Q748949,Volkswagen Up!,entity,Volkswagen Up!
+Q1418315,Volkswagen Vento,entity,Volkswagen Vento
+Q557498,Volkswagen do Brasil,entity,Volkswagen do Brasil
+Q7943726,Vuzix,entity,Vuzix
+Q7948665,WDYL,entity,WDYL
+Q7950747,WIMM One,entity,WIMM One
+Q1415262,Wachovia,entity,Wachovia
+Q113988833,Wael Sawan,entity,Wael Sawan
+Q1330226,Walney Wind Farm,entity,Walney Wind Farm
+Q49190,Waltham,entity,Waltham
+Q7969530,Warlugulong,entity,Warlugulong
+Q7969801,Warner–Lambert,entity,Warner–Lambert
+Q6552450,Waterside,entity,Waterside
+Q100292504,Waymo Holding,entity,Waymo Holding
+Q135926212,Waymo One,entity,Waymo One
+Q942327,Waze,entity,Waze
+Q15961745,Wear OS,entity,Wear OS
+Q2557807,Wellington Management Company,entity,Wellington Management Company
+Q7981643,Wells Fargo Advisors,entity,Wells Fargo Advisors
+Q7981650,Wells Fargo Building,entity,Wells Fargo Building
+Q57767,Wells Fargo Plaza,entity,Wells Fargo Plaza
+Q108933753,Wells Fargo Private Bank,entity,Wells Fargo Private Bank
+Q7958765,Wells Fargo Tower,entity,Wells Fargo Tower
+Q2564611,WestendDou,entity,WestendDou
+Q52410688,WhatsApp LLC,entity,WhatsApp LLC
+Q1471346,Whirlpool,entity,Whirlpool
+Q35525,White House,entity,White House
+Q1809448,Whole Foods Market,entity,Whole Foods Market
+Q7997980,WiPower,entity,WiPower
+Q91615393,Wikidata items that need to be split,entity,Wikidata items that need to be split
+Q20136634,Wikipedia overview article,entity,Wikipedia overview article
+Q2580311,William R. Klesse,entity,William R. Klesse
+Q3569110,Willie Walsh,entity,Willie Walsh
+Q29294,Willis Tower,entity,Willis Tower
+Q1746945,Wind River Systems,entity,Wind River Systems
+Q488244,Windows Embedded Compact,entity,Windows Embedded Compact
+Q841814,Windows Live,entity,Windows Live
+Q522563,Windows Live Admin Center,entity,Windows Live Admin Center
+Q2547997,Windows Live Call,entity,Windows Live Call
+Q1156115,Windows Live Home,entity,Windows Live Home
+Q876646,Windows Live Spaces,entity,Windows Live Spaces
+Q2611367,Windows Live Web Messenger,entity,Windows Live Web Messenger
+Q55513046,Wing,entity,Wing
+Q3014,Wolfsburg,entity,Wolfsburg
+Q1663991,Woot,entity,Woot
+Q901932,Wyeth,entity,Wyeth
+Q918,X,entity,X
+Q133928,X Development,entity,X Development
+Q112626243,"X Holdings I, Inc.",entity,"X Holdings I, Inc."
+Q112626244,"X Holdings II, Inc.",entity,"X Holdings II, Inc."
+Q112626245,"X Holdings III, LLC",entity,"X Holdings III, LLC"
+Q30686532,X.com,entity,X.com
+Q762354,XTO Energy,entity,XTO Energy
+Q100292691,XXVI Holdings,entity,XXVI Holdings
+Q3073996,Xamarin,entity,Xamarin
+Q123574937,Xiaomi Auto,entity,Xiaomi Auto
+Q1046482,Xilinx,entity,Xilinx
+Q901886,Yara International,entity,Yara International
+Q1239559,Yellow Coach Manufacturing Company,entity,Yellow Coach Manufacturing Company
+Q805,Yemen,entity,Yemen
+Q213123,Yoav Har-Even,entity,Yoav Har-Even
+Q38283,Yokohama,entity,Yokohama
+Q30637282,YouTube Kids,entity,YouTube Kids
+Q112247183,YouTube LLC,entity,YouTube LLC
+Q28404534,YouTube Music,entity,YouTube Music
+Q18643737,YouTube Premium,entity,YouTube Premium
+Q99438379,YouTube Shorts,entity,YouTube Shorts
+Q53720737,YouTube TV,entity,YouTube TV
+Q140381,Zagrebačka banka,entity,Zagrebačka banka
+Q147505,Zappos,entity,Zappos
+Q189557,ZeniMax Media,entity,ZeniMax Media
+Q10863656,Zip,entity,Zip
+Q218139,Zodiac Aerospace,entity,Zodiac Aerospace
+Q8073337,Zoetis,entity,Zoetis
+Q72,Zurich,entity,Zurich
+Q296372,aQuantive,entity,aQuantive
+Q11862829,academic discipline,entity,academic discipline
+Q4671286,academic major,entity,academic major
+Q112166038,activities of head offices,entity,activities of head offices
+Q3798668,aerospace engineering,entity,aerospace engineering
+Q3477363,aerospace industry,entity,aerospace industry
+Q936518,aerospace manufacturer,entity,aerospace manufacturer
+Q1757562,air transport,entity,air transport
+Q17423303,airborne radar,entity,airborne radar
+Q11436,aircraft,entity,aircraft
+Q112165459,aircraft and space construction,entity,aircraft and space construction
+Q17205,aircraft carrier,entity,aircraft carrier
+Q1434048,aircraft construction,entity,aircraft construction
+Q743004,aircraft engine,entity,aircraft engine
+Q1875606,aircraft industry,entity,aircraft industry
+Q46970,airline,entity,airline
+Q197,airplane,entity,airplane
+Q663,aluminium,entity,aluminium
+Q447725,aluminium alloy,entity,aluminium alloy
+Q4063722,aluminium industry,entity,aluminium industry
+Q116867175,anthroposophic bank,entity,anthroposophic bank
+Q165194,application programming interface,entity,application programming interface
+Q166142,application software,entity,application software
+Q217302,application-specific integrated circuit,entity,application-specific integrated circuit
+Q166118,archives,entity,archives
+Q873442,asset management,entity,asset management
+Q668093,atorvastatin,entity,atorvastatin
+Q20074337,auto racing team,entity,auto racing team
+Q787422,automation technology,entity,automation technology
+Q786820,automobile manufacturer,entity,automobile manufacturer
+Q112165447,automobile vehicle manufacturing,entity,automobile vehicle manufacturing
+Q6405028,automotive part,entity,automotive part
+Q741490,autonomous car,entity,autonomous car
+Q18603647,autonomous spaceport drone ship,entity,autonomous spaceport drone ship
+Q765633,aviation,entity,aviation
+Q1814021,bank credit,entity,bank credit
+Q4077390,bank operations,entity,bank operations
+Q4077384,banking in Russia,entity,banking in Russia
+Q806750,banking services,entity,banking services
+Q267298,battery,entity,battery
+Q182531,battleship,entity,battleship
+Q4887441,benefit corporation,entity,benefit corporation
+Q1789476,bibliographic database,entity,bibliographic database
+Q1549591,big city,entity,big city
+Q167947,biodiesel,entity,biodiesel
+Q128991,biofuel,entity,biofuel
+Q18537,biomass,entity,biomass
+Q679692,biopharmaceutical,entity,biopharmaceutical
+Q167510,bitumen,entity,bitumen
+Q39057719,bp pulse,entity,bp pulse
+Q123370638,branch of computer science,entity,branch of computer science
+Q2465832,branch of science,entity,branch of science
+Q431289,brand,entity,brand
+Q104218310,buddybank,entity,buddybank
+Q1149653,building automation,entity,building automation
+Q130370871,"business and professional associations, unions",entity,"business and professional associations, unions"
+Q97466003,business software industry,entity,business software industry
+Q1420,car,entity,car
+Q10429667,car brand,entity,car brand
+Q1047352,cash management,entity,cash management
+Q66344,central bank,entity,central bank
+Q5300,central processing unit,entity,central processing unit
+Q111044,chalcopyrite,entity,chalcopyrite
+Q182656,chipset,entity,chipset
+Q2970982,château de Vilgénis,entity,château de Vilgénis
+Q42138,citizenship,entity,citizenship
+Q12131624,city in Ukraine,entity,city in Ukraine
+Q7930989,city or town,entity,city or town
+Q56256173,class of chemical entities with similar applications or functions,entity,class of chemical entities with similar applications or functions
+Q98966309,classification of human settlements,entity,classification of human settlements
+Q483639,cloud computing,entity,cloud computing
+Q740,cobalt,entity,cobalt
+Q16920237,code reviewing software,entity,code reviewing software
+Q1113764,comdirect bank Aktiengesellschaft,entity,comdirect bank Aktiengesellschaft
+Q848507,commercial bank,entity,commercial bank
+Q21980538,commercial organization,entity,commercial organization
+Q580939,commercial vehicle,entity,commercial vehicle
+Q317088,commodity,entity,commodity
+Q484170,commune of France,entity,commune of France
+Q783794,company,entity,company
+Q3966,computer hardware,entity,computer hardware
+Q5830907,computer memory,entity,computer memory
+Q241317,computing platform,entity,computing platform
+Q747074,comune of Italy,entity,comune of Italy
+Q206361,concern,entity,concern
+Q778575,conglomerate,entity,conglomerate
+Q3336843,constituent country of the United Kingdom,entity,constituent country of the United Kingdom
+Q1520223,constitutional republic,entity,constitutional republic
+Q385378,construction,entity,construction
+Q3875186,construction,entity,construction
+Q5107,continent,entity,continent
+Q16947796,continuous integration software,entity,continuous integration software
+Q3277997,cooperative bank,entity,cooperative bank
+Q753,copper,entity,copper
+Q1460010,corporate financing,entity,corporate financing
+Q197952,corporate group,entity,corporate group
+Q170013,corvette,entity,corvette
+Q6256,country,entity,country
+Q182076,credit,entity,credit
+Q161380,credit card,entity,credit card
+Q730038,credit institution,entity,credit institution
+Q93429702,credit organization (business in Russia),entity,credit organization (business in Russia)
+Q1788992,criminal organization,entity,criminal organization
+Q114955954,crowdsourced project,entity,crowdsourced project
+Q3502482,cultural region,entity,cultural region
+Q485643,customer relationship management,entity,customer relationship management
+Q95988573,customer relationship management software,entity,customer relationship management software
+Q5205667,dMarc Broadcasting,entity,dMarc Broadcasting
+Q5227240,data library,entity,data library
+Q5227334,data processing unit,entity,data processing unit
+Q1172284,data set,entity,data set
+Q5597177,data visualization software,entity,data visualization software
+Q265102,dba,entity,dba
+Q13499,debit card,entity,debit card
+Q1934969,defense contractor,entity,defense contractor
+Q16955053,defense industry,entity,defense industry
+Q5255892,democratic republic,entity,democratic republic
+Q282301,demonstrative,entity,demonstrative
+Q11320567,desktop application,entity,desktop application
+Q269415,digital distribution,entity,digital distribution
+Q19307174,digital distribution platform,entity,digital distribution platform
+Q4505959,digital map,entity,digital map
+Q106370,digital signal processor,entity,digital signal processor
+Q1208802,direct-administered municipality,entity,direct-administered municipality
+Q334453,division,entity,division
+Q5287259,docs.com,entity,docs.com
+Q484847,e-commerce,entity,e-commerce
+Q115767496,e-newspaperarchives.ch,entity,e-newspaperarchives.ch
+Q8187769,economic activity,entity,economic activity
+Q3958441,economic sector,entity,economic sector
+Q100711695,eero,entity,eero
+Q11651,electric current,entity,electric current
+Q27137,electric power,entity,electric power
+Q2316331,electric power industry,entity,electric power industry
+Q13629441,electric vehicle,entity,electric vehicle
+Q188447,electrical cable,entity,electrical cable
+Q206799,electrical energy,entity,electrical energy
+Q43035,electrical engineering,entity,electrical engineering
+Q131502,electrical generator,entity,electrical generator
+Q12725,electricity,entity,electricity
+Q383973,electricity generation,entity,electricity generation
+Q5358497,electronics industry,entity,electronics industry
+Q1155133,email marketing,entity,email marketing
+Q5376156,endless.com,entity,endless.com
+Q107594896,energy and water industries,entity,energy and water industries
+Q2151621,energy industry,entity,energy industry
+Q44167,engine,entity,engine
+Q65131596,engine manufacturing,entity,engine manufacturing
+Q1318054,enterprise software,entity,enterprise software
+Q131524,entrepreneur,entity,entrepreneur
+Q4677600,estradiol/norethisterone acetate,entity,estradiol/norethisterone acetate
+Q845653,et cetera,entity,et cetera
+Q746515,ethical banking,entity,ethical banking
+Q12089268,extraction of crude petroleum and natural gas,entity,extraction of crude petroleum and natural gas
+Q1349660,extraction of petroleum,entity,extraction of petroleum
+Q83405,factory,entity,factory
+Q43702,federation,entity,federation
+Q1047113,field of study,entity,field of study
+Q2267705,field of study,entity,field of study
+Q11424,film,entity,film
+Q1414426,film database,entity,film database
+Q3282637,film producer,entity,film producer
+Q650241,financial institution,entity,financial institution
+Q29584334,"financial service activities, except insurance and pension funding",entity,"financial service activities, except insurance and pension funding"
+Q837171,financial services,entity,financial services
+Q34769853,fioulmarket,entity,fioulmarket
+Q517061,flight instrument,entity,flight instrument
+Q411478,fluconazole,entity,fluconazole
+Q55523901,foreign trade financing,entity,foreign trade financing
+Q3077240,forge,entity,forge
+Q15893266,former entity,entity,former entity
+Q129268952,former national capital,entity,former national capital
+Q15043636,fragrance,entity,fragrance
+Q1440676,frame grabber,entity,frame grabber
+Q1417348,free web hosting service,entity,free web hosting service
+Q29585633,freight air transport,entity,freight air transport
+Q161705,frigate,entity,frigate
+Q42501,fuel,entity,fuel
+Q193564,game engine,entity,game engine
+Q1494647,garden tool,entity,garden tool
+Q11432,gas,entity,gas
+Q21328659,gas industry,entity,gas industry
+Q64027599,gas station chain,entity,gas station chain
+Q39558,gasoline,entity,gasoline
+Q133284163,generative artificial intelligence chatbot,entity,generative artificial intelligence chatbot
+Q116777014,generative pre-trained transformer,entity,generative pre-trained transformer
+Q79375,giro,entity,giro
+Q208511,global city,entity,global city
+Q170617,glucagon,entity,glucagon
+Q5572286,glucagon-like peptide-1 agonist,entity,glucagon-like peptide-1 agonist
+Q897,gold,entity,gold
+Q183484,graphics processing unit,entity,graphics processing unit
+Q17326725,group of companies,entity,group of companies
+Q29956617,growth hormone,entity,growth hormone
+Q1195211,hard disk drive platter,entity,hard disk drive platter
+Q1432354,hardware security module,entity,hardware security module
+Q186819,headphone,entity,headphone
+Q34486,helicopter,entity,helicopter
+Q1633693,helicopter engine,entity,helicopter engine
+Q1127242,high speed steel,entity,high speed steel
+Q219577,holding company,entity,holding company
+Q112165992,holding company activities,entity,holding company activities
+Q212920,home appliance,entity,home appliance
+Q1495452,hospitality industry,entity,hospitality industry
+Q3117865,hotel group,entity,hotel group
+Q5,human,entity,human
+Q33829,human population,entity,human population
+Q117350903,hyperscaler,entity,hyperscaler
+Q52983914,hôtel Ibis Yerevan,entity,hôtel Ibis Yerevan
+Q14091,iMac,entity,iMac
+Q48493,iOS,entity,iOS
+Q2766,iPhone,entity,iPhone
+Q14094,iPod touch,entity,iPod touch
+Q285161,iRobot,entity,iRobot
+Q115480372,ibis Family,entity,ibis Family
+Q920166,ibis Hotels,entity,ibis Hotels
+Q5988403,identity provider,entity,identity provider
+Q1752939,independent agency of the United States government,entity,independent agency of the United States government
+Q187939,industrial manufacturing,entity,industrial manufacturing
+Q268592,industry,entity,industry
+Q2976602,industry classification scheme,entity,industry classification scheme
+Q189900,information security,entity,information security
+Q110702998,information technology industry,entity,information technology industry
+Q121359,infrastructure,entity,infrastructure
+Q1346018,infrastructure as a service,entity,infrastructure as a service
+Q174165,innovation,entity,innovation
+Q2132363,installment loan,entity,installment loan
+Q2754775,insulin aspart,entity,insulin aspart
+Q410965,insulin detemir,entity,insulin detemir
+Q43183,insurance,entity,insurance
+Q2143354,insurance company,entity,insurance company
+Q1586573,insurance contract,entity,insurance contract
+Q80831,integrated circuit,entity,integrated circuit
+Q1665471,integration platform,entity,integration platform
+Q1142726,intelligent agent,entity,intelligent agent
+Q1210425,internet hosting service,entity,internet hosting service
+Q124587498,internet map service,entity,internet map service
+Q189507,internet marketing,entity,internet marketing
+Q4290,investment,entity,investment
+Q319845,investment bank,entity,investment bank
+Q11833245,investment banking,entity,investment banking
+Q2285982,iron and steel industry,entity,iron and steel industry
+Q112099,island country,entity,island country
+Q1480561,issue tracking system,entity,issue tracking system
+Q178777,jet engine,entity,jet engine
+Q134161,joint-stock company,entity,joint-stock company
+Q1076547,knowledge market,entity,knowledge market
+Q123480,landlocked country,entity,landlocked country
+Q34770,language,entity,language
+Q1548033,large bank,entity,large bank
+Q115305900,large language model,entity,large language model
+Q51929311,largest city,entity,largest city
+Q11753232,launch service provider,entity,launch service provider
+Q10541491,legal form,entity,legal form
+Q2135465,legal term or legal concept,entity,legal term or legal concept
+Q2666883,light commercial vehicle,entity,light commercial vehicle
+Q358333,liquefied natural gas,entity,liquefied natural gas
+Q2526479,liraglutide,entity,liraglutide
+Q1586306,list of Mercedes-Benz trucks,entity,list of Mercedes-Benz trucks
+Q1921162,list of Mercedes-Benz vehicles,entity,list of Mercedes-Benz vehicles
+Q2131789,lithium grease,entity,lithium grease
+Q102336293,live streaming service,entity,live streaming service
+Q323840,lubricant,entity,lubricant
+Q5581707,luxury vehicle,entity,luxury vehicle
+Q1160928,mBank,entity,mBank
+Q14116,macOS,entity,macOS
+Q107597925,machinery industry and plant construction,entity,machinery industry and plant construction
+Q1273203,mailbox provider,entity,mailbox provider
+Q731,manganese,entity,manganese
+Q29584638,manufacture of air and spacecraft and related machinery,entity,manufacture of air and spacecraft and related machinery
+Q29585254,manufacture of metal structures and parts of structures,entity,manufacture of metal structures and parts of structures
+Q29584629,manufacture of motor vehicles,entity,manufacture of motor vehicles
+Q29584635,manufacture of railway locomotives and rolling stock (NACE 30.2),entity,manufacture of railway locomotives and rolling stock (NACE 30.2)
+Q17103526,marketing automation,entity,marketing automation
+Q1047213,measurement tool,entity,measurement tool
+Q101333,mechanical engineering,entity,mechanical engineering
+Q56611639,media industry,entity,media industry
+Q131782490,medical biotechnology industry,entity,medical biotechnology industry
+Q12140,medication,entity,medication
+Q58508,meebo,entity,meebo
+Q174844,megacity,entity,megacity
+Q1175867,memory controller,entity,memory controller
+Q1924906,metal industry,entity,metal industry
+Q200250,metropolis,entity,metropolis
+Q5297,microprocessor,entity,microprocessor
+Q306093,mineral extraction,entity,mineral extraction
+Q44497,mining,entity,mining
+Q1945600,mining industry,entity,mining industry
+Q974850,missile,entity,missile
+Q169336,mixture,entity,mixture
+Q620615,mobile app,entity,mobile app
+Q17517,mobile phone,entity,mobile phone
+Q56598901,mobile phone industry,entity,mobile phone industry
+Q1288568,modern language,entity,modern language
+Q178030,money market account,entity,money market account
+Q337540,motor fuel,entity,motor fuel
+Q193784,motor oil,entity,motor oil
+Q752870,motor vehicle,entity,motor vehicle
+Q34493,motorcycle,entity,motorcycle
+Q15081030,motorcycle manufacturer,entity,motorcycle manufacturer
+Q161726,multinational corporation,entity,multinational corporation
+Q1380395,municipal or urban engineering,entity,municipal or urban engineering
+Q1072763,muscle car,entity,muscle car
+Q15590336,music streaming service,entity,music streaming service
+Q55850593,music track with vocals,entity,music track with vocals
+Q108178728,national capital,entity,national capital
+Q1066538,national central city,entity,national central city
+Q22806,national library,entity,national library
+Q2990262,national oil company,entity,national oil company
+Q231002,nationality,entity,nationality
+Q40858,natural gas,entity,natural gas
+Q1349212,natural gas storage,entity,natural gas storage
+Q33742,natural language,entity,natural language
+Q4503,network switch,entity,network switch
+Q1546066,networking hardware,entity,networking hardware
+Q28933155,news aggregation website,entity,news aggregation website
+Q744,nickel,entity,nickel
+Q7049495,nonmineral,entity,nonmineral
+Q5155929,note-taking software,entity,note-taking software
+Q4072210,nuclear industry,entity,nuclear industry
+Q12739,nuclear power,entity,nuclear power
+Q134447,nuclear power plant,entity,nuclear power plant
+Q2562824,offshore,entity,offshore
+Q1357601,offshore wind farm,entity,offshore wind farm
+Q14941854,oil company,entity,oil company
+Q214261,oil refining,entity,oil refining
+Q6576792,online community,entity,online community
+Q7094076,online database,entity,online database
+Q43060,online music store,entity,online music store
+Q19967801,online service,entity,online service
+Q1641122,online service provider,entity,online service provider
+Q559856,online video platform,entity,online video platform
+Q43229,organization,entity,organization
+Q29585689,other monetary intermediation,entity,other monetary intermediation
+Q112165989,other monetary intermediations,entity,other monetary intermediations
+Q829548,over-the-top media service,entity,over-the-top media service
+Q2418896,part of the world,entity,part of the world
+Q2055808,passenger air transport,entity,passenger air transport
+Q1144312,passenger car,entity,passenger car
+Q331795,patrol vessel,entity,patrol vessel
+Q178648,peripheral,entity,peripheral
+Q16338,personal computer,entity,personal computer
+Q162768,personal digital assistant,entity,personal digital assistant
+Q1364904,petrochemical product,entity,petrochemical product
+Q862571,petroleum industry,entity,petroleum industry
+Q1059843,petroleum product,entity,petroleum product
+Q28885102,pharmaceutical product,entity,pharmaceutical product
+Q215601,pickup truck,entity,pickup truck
+Q725864,pipeline transport,entity,pipeline transport
+Q185146,plasma display,entity,plasma display
+Q7240673,preproinsulin,entity,preproinsulin
+Q2115026,presentation program,entity,presentation program
+Q15841019,private central bank,entity,private central bank
+Q5621421,private company,entity,private company
+Q1589009,privately held company,entity,privately held company
+Q2424752,product,entity,product
+Q63981612,product category,entity,product category
+Q178512,public transport,entity,public transport
+Q15648574,racecar constructor,entity,racecar constructor
+Q673687,racing automobile,entity,racing automobile
+Q3565868,rail transport,entity,rail transport
+Q2995256,rail vehicle manufacturer,entity,rail vehicle manufacturer
+Q695829,real estate development,entity,real estate development
+Q5940878,recombinant factor VIIa,entity,recombinant factor VIIa
+Q82794,region,entity,region
+Q1110684,regulatory college,entity,regulatory college
+Q12705,renewable energy,entity,renewable energy
+Q48767813,renewable energy industry,entity,renewable energy industry
+Q115203600,repository hosting service,entity,repository hosting service
+Q115217949,repository web interface,entity,repository web interface
+Q7270,republic,entity,republic
+Q126793,retail,entity,retail
+Q1548025,retail banking,entity,retail banking
+Q27973,ridesharing company,entity,ridesharing company
+Q4022,river,entity,river
+Q11012,robot,entity,robot
+Q473932,roll-on/roll-off ship,entity,roll-on/roll-off ship
+Q180173,sailplane,entity,sailplane
+Q109678085,scholarly profiling,entity,scholarly profiling
+Q4182287,search engine,entity,search engine
+Q19541,search engine,entity,search engine
+Q859563,secular state,entity,secular state
+Q2563572,securities account,entity,securities account
+Q29585707,security and commodity contracts brokerage,entity,security and commodity contracts brokerage
+Q27261089,semaglutide,entity,semaglutide
+Q175805,semiconductor device,entity,semiconductor device
+Q1570432,semiconductor device fabrication,entity,semiconductor device fabrication
+Q6593035,separated municipality in Ontario,entity,separated municipality in Ontario
+Q1668024,service on Internet,entity,service on Internet
+Q422812,sex steroid,entity,sex steroid
+Q381136,shareholder,entity,shareholder
+Q474200,shipbuilding,entity,shipbuilding
+Q16274795,shipbuilding company,entity,shipbuilding company
+Q191521,sildenafil,entity,sildenafil
+Q134556,single,entity,single
+Q14762300,single-tier municipality,entity,single-tier municipality
+Q26884850,smart speaker,entity,smart speaker
+Q3220391,social networking service,entity,social networking service
+Q619610,social state,entity,social state
+Q7397,software,entity,software
+Q1254596,software as a service,entity,software as a service
+Q183888,software developer,entity,software developer
+Q3624078,sovereign state,entity,sovereign state
+Q2729047,space industry,entity,space industry
+Q211485,space technology,entity,space technology
+Q40218,spacecraft,entity,spacecraft
+Q372881,spacecraft bus,entity,spacecraft bus
+Q5916,spaceflight,entity,spaceflight
+Q192152,sport utility vehicle,entity,sport utility vehicle
+Q274586,sports car,entity,sports car
+Q12782082,state corporation,entity,state corporation
+Q10711424,state with limited recognition,entity,state with limited recognition
+Q270791,state-owned enterprise,entity,state-owned enterprise
+Q4481739,state-owned enterprise of Russia,entity,state-owned enterprise of Russia
+Q1370818,stationary bicycle,entity,stationary bicycle
+Q11427,steel,entity,steel
+Q11691,stock exchange,entity,stock exchange
+Q37901,strait,entity,strait
+Q220499,streaming media,entity,streaming media
+Q79007,street,entity,street
+Q1128340,subject heading,entity,subject heading
+Q2811,submarine,entity,submarine
+Q7631958,subregion,entity,subregion
+Q658255,subsidiary company,entity,subsidiary company
+Q127693126,successor state,entity,successor state
+Q4118,sulfuric acid,entity,sulfuric acid
+Q815679,supercar,entity,supercar
+Q1489259,superpower,entity,superpower
+Q466704,surface-to-air missile,entity,surface-to-air missile
+Q119143679,system lifecycle phase,entity,system lifecycle phase
+Q155972,tablet computer,entity,tablet computer
+Q14970,tanker,entity,tanker
+Q41222493,taxi service,entity,taxi service
+Q11016,technology,entity,technology
+Q2399626,technology center,entity,technology center
+Q2401742,telecommunications,entity,telecommunications
+Q578109,television producer,entity,television producer
+Q4835091,territory,entity,territory
+Q55638,tertiary sector of the economy,entity,tertiary sector of the economy
+Q640285,time deposit,entity,time deposit
+Q1200957,tourist destination,entity,tourist destination
+Q3957,town,entity,town
+Q601401,trade,entity,trade
+Q2178147,trade association,entity,trade association
+Q112165628,trade in cars and vehicles,entity,trade in cars and vehicles
+Q2356921,trade of electricity,entity,trade of electricity
+Q1323642,transcontinental country,entity,transcontinental country
+Q137186904,transcontinental region,entity,transcontinental region
+Q1516464,treasury stock,entity,treasury stock
+Q43193,truck,entity,truck
+Q22075842,turoctocog alfa,entity,turoctocog alfa
+Q11541386,type of business or company,entity,type of business or company
+Q136653105,type of industry,entity,type of industry
+Q125161275,type of intelligence,entity,type of intelligence
+Q17197366,type of organization,entity,type of organization
+Q112057532,type of technology,entity,type of technology
+Q119520394,type of writing system,entity,type of writing system
+Q1156739,umbrella brand,entity,umbrella brand
+Q179164,unitary state,entity,unitary state
+Q568041,universal bank,entity,universal bank
+Q42744322,urban municipality in Germany,entity,urban municipality in Germany
+Q122759350,user-generated content platform,entity,user-generated content platform
+Q193468,van,entity,van
+Q107597958,vehicle construction,entity,vehicle construction
+Q118140435,very large online platform,entity,very large online platform
+Q723685,video on demand,entity,video on demand
+Q59152282,video streaming service,entity,video streaming service
+Q1358071,virtual agent,entity,virtual agent
+Q210980,virtual community,entity,virtual community
+Q2031121,warship,entity,warship
+Q178794,watch,entity,watch
+Q728,weapon,entity,weapon
+Q392933,weapons industry,entity,weapons industry
+Q1334829,wearable computer,entity,wearable computer
+Q115035207,web analytics software,entity,web analytics software
+Q189210,web application,entity,web application
+Q5892272,web hosting service,entity,web hosting service
+Q6765455,web map,entity,web map
+Q186165,web portal,entity,web portal
+Q193424,web service,entity,web service
+Q327618,webmail,entity,webmail
+Q35127,website,entity,website
+Q6686945,wiki software,entity,wiki software
+Q8024050,wind power industry,entity,wind power industry
+Q26965868,wristwatch,entity,wristwatch
+Q204563,zinc–bromine battery,entity,zinc–bromine battery
+Q22003790,Álex Cruz,entity,Álex Cruz
+Q274591,Électricité de France,entity,Électricité de France
+Q3591380,Éric Trappier,entity,Éric Trappier
+Q50413700,ŠKO-ENERGO,entity,ŠKO-ENERGO
+Q10402912,ŠkoFIN,entity,ŠkoFIN
+Q64778156,Škoda Auto DigiLab,entity,Škoda Auto DigiLab
+Q391963,Škoda Citigo,entity,Škoda Citigo
+Q163053,Škoda Fabia,entity,Škoda Fabia
+Q392016,Škoda Felicia,entity,Škoda Felicia
+Q52054487,Škoda Kamiq,entity,Škoda Kamiq
+Q29584097,Škoda Karoq,entity,Škoda Karoq
+Q11832265,Škoda Kodiaq,entity,Škoda Kodiaq
+Q223696,Škoda Octavia,entity,Škoda Octavia
+Q180270,Škoda Rapid,entity,Škoda Rapid
+Q392071,Škoda Roomster,entity,Škoda Roomster
+Q392083,Škoda Superb,entity,Škoda Superb
+Q392105,Škoda Yeti,entity,Škoda Yeti
+Q394185,Živnostenská banka,entity,Živnostenská banka

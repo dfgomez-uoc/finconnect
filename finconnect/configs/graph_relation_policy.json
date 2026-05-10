@@ -1,0 +1,126 @@
+{
+  "policy_id": "graph-relation-policy",
+  "description": "Single source of truth for FinConnect GraphRAG relation policy. Loaded at runtime by `load_relation_policy` and used as the default for all retrievers. Weights cover multi-sector breadth (tech, banking, oil, pharma, automotive) by combining ownership properties (P1830, P355, P749, P127) with cross-sector signals (P1056 product, P306 regulator, P17 country, P159 headquarters) and industry context (P452, P452_reverse).",
+  "relations": {
+    "P169": {
+      "relation_id": "P169",
+      "relation_label": "chief executive officer",
+      "default_weight": 0.85,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through executive leadership."
+    },
+    "P355": {
+      "relation_id": "P355",
+      "relation_label": "subsidiary",
+      "default_weight": 0.6,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through a subsidiary relationship."
+    },
+    "P749": {
+      "relation_id": "P749",
+      "relation_label": "parent organization",
+      "default_weight": 0.6,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through a parent-organization relationship."
+    },
+    "P1830": {
+      "relation_id": "P1830",
+      "relation_label": "owner of",
+      "default_weight": 0.55,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through ownership."
+    },
+    "P306": {
+      "relation_id": "P306",
+      "relation_label": "regulator",
+      "default_weight": 0.55,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through regulatory oversight."
+    },
+    "P1056": {
+      "relation_id": "P1056",
+      "relation_label": "product or material produced",
+      "default_weight": 0.5,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through a product or material it produces."
+    },
+    "P452": {
+      "relation_id": "P452",
+      "relation_label": "industry",
+      "default_weight": 0.5,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} and {node} are connected through the same industry context."
+    },
+    "P127": {
+      "relation_id": "P127",
+      "relation_label": "owned by",
+      "default_weight": 0.4,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through ownership."
+    },
+    "P159": {
+      "relation_id": "P159",
+      "relation_label": "headquarters location",
+      "default_weight": 0.4,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through its headquarters location."
+    },
+    "P17": {
+      "relation_id": "P17",
+      "relation_label": "country",
+      "default_weight": 0.35,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is linked to {node} through its country."
+    },
+    "P452_reverse": {
+      "relation_id": "P452_reverse",
+      "relation_label": "industry peer",
+      "default_weight": 0.2,
+      "max_hops_allowed": 1,
+      "enabled": true,
+      "bidirectional": false,
+      "fallback_only": true,
+      "explanation_template": "{seed} reaches {node} only through an industry-peer fallback."
+    },
+    "P31": {
+      "relation_id": "P31",
+      "relation_label": "instance of",
+      "default_weight": 0.0,
+      "max_hops_allowed": 0,
+      "enabled": false,
+      "bidirectional": false,
+      "fallback_only": false,
+      "explanation_template": "{seed} is an instance of {node} (type metadata only; not used for retrieval)."
+    }
+  }
+}

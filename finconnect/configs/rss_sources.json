@@ -1,0 +1,273 @@
+{
+  "version": "rss-sources-v6",
+  "notes": [
+    "Multi-sector v6 (post-GDELT removal): with GDELT eliminated as a corpus source, RSS feeds become a primary pillar alongside Guardian. Adds neutral sectoral feeds (no company-specific IR feeds, which would bias the graph to a single entity), with priority on US Tier-A wires (Axios Business, Politico EU) to cover the editorial flank previously occupied by GDELT US-based aggregators. Each new feed was HEAD-validated to return 200 with an XML/RSS content-type at config write time.",
+    "AP Business and Reuters Business feeds were also evaluated but DNS-failed at validation time (feeds.apnews.com / feeds.reuters.com discontinued). Bloomberg markets feed responded 200 but is excluded as anti-scraping behaviour is known and would likely return empty payloads in fetcher; left for a future revisit.",
+    "Multi-sector v5: keeps the 13 v4 generalist/finance feeds and adds 5 sectoral feeds (oil&energy, pharma&healthcare, banking&finance, automotive/EV, defence) to balance the corpus across non-semi sectors.",
+    "Each new feed was HEAD-validated to return 200 with an XML/RSS content-type at config write time.",
+    "autonews.com/rss returned text/html (anti-scraping) and was substituted with InsideEVs, which covers EV industry transitions across Tesla, BYD, VW, Toyota and Stellantis."
+  ],
+  "sources": [
+    {
+      "id": "cnbc_technology",
+      "name": "CNBC Technology",
+      "publisher": "CNBC",
+      "theme": "technology_finance",
+      "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+      "active": true,
+      "rationale": "Alta densidad de tecnologia, IA, chips y Big Tech."
+    },
+    {
+      "id": "cnbc_finance",
+      "name": "CNBC Finance",
+      "publisher": "CNBC",
+      "theme": "markets_finance",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
+      "active": true,
+      "rationale": "Feed financiero ya validado en v1; util para mercado amplio."
+    },
+    {
+      "id": "cnbc_markets",
+      "name": "CNBC Markets",
+      "publisher": "CNBC",
+      "theme": "markets_finance",
+      "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "active": true,
+      "rationale": "Cobertura de movimientos de mercado que puede complementar alertas de cartera."
+    },
+    {
+      "id": "marketwatch_top_stories",
+      "name": "MarketWatch Top Stories",
+      "publisher": "MarketWatch",
+      "theme": "markets_finance",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+      "active": true,
+      "rationale": "Fuente financiera enfocada; complemento de CNBC."
+    },
+    {
+      "id": "marketwatch_market_pulse",
+      "name": "MarketWatch MarketPulse",
+      "publisher": "MarketWatch",
+      "theme": "breaking_markets",
+      "url": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
+      "active": true,
+      "rationale": "Breaking news de mercado; util para frescura, aunque puede ser ruidoso."
+    },
+    {
+      "id": "nasdaq_markets",
+      "name": "Nasdaq Markets",
+      "publisher": "Nasdaq",
+      "theme": "markets_finance",
+      "url": "https://www.nasdaq.com/feed/rssoutbound?category=Markets",
+      "active": true,
+      "rationale": "Feed por categoria de mercado publicado por Nasdaq."
+    },
+    {
+      "id": "nasdaq_stocks",
+      "name": "Nasdaq Stocks",
+      "publisher": "Nasdaq",
+      "theme": "equities",
+      "url": "https://www.nasdaq.com/feed/rssoutbound?category=Stocks",
+      "active": true,
+      "rationale": "Cobertura de acciones; puede aumentar entidades empresa."
+    },
+    {
+      "id": "nasdaq_ai",
+      "name": "Nasdaq AI",
+      "publisher": "Nasdaq",
+      "theme": "ai_semiconductors",
+      "url": "https://www.nasdaq.com/feed/rssoutbound?category=Artificial%20Intelligence",
+      "active": true,
+      "rationale": "Tema IA; relevante para relacionar capex, GPUs, hyperscalers y semiconductores."
+    },
+    {
+      "id": "nasdaq_technology",
+      "name": "Nasdaq Technology",
+      "publisher": "Nasdaq",
+      "theme": "technology_finance",
+      "url": "https://www.nasdaq.com/feed/rssoutbound?category=Technology",
+      "active": true,
+      "rationale": "Tecnologia financiera y empresas cotizadas."
+    },
+    {
+      "id": "bbc_business",
+      "name": "BBC Business",
+      "publisher": "BBC",
+      "theme": "macro_business",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "active": true,
+      "rationale": "Cobertura macro/negocio para riesgos indirectos no centrados en una empresa."
+    },
+    {
+      "id": "bbc_world",
+      "name": "BBC World",
+      "publisher": "BBC",
+      "theme": "geopolitical_risk",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "active": true,
+      "rationale": "Cobertura geopolitica general; ayuda a casos donde el articulo no menciona empresas."
+    },
+    {
+      "id": "theguardian_business",
+      "name": "The Guardian Business",
+      "publisher": "The Guardian",
+      "theme": "macro_business",
+      "url": "https://www.theguardian.com/business/rss",
+      "active": true,
+      "rationale": "Fuente generalista con seccion de negocio y RSS publico."
+    },
+    {
+      "id": "theguardian_world",
+      "name": "The Guardian World",
+      "publisher": "The Guardian",
+      "theme": "geopolitical_risk",
+      "url": "https://www.theguardian.com/world/rss",
+      "active": true,
+      "rationale": "Cobertura geopolitica para eventos de impacto indirecto."
+    },
+    {
+      "id": "oilprice_news",
+      "name": "OilPrice.com Latest News",
+      "publisher": "OilPrice",
+      "theme": "oil_energy",
+      "url": "https://oilprice.com/rss/main",
+      "active": true,
+      "rationale": "Cobertura sectorial energia/petroleo, OPEC y supply chain."
+    },
+    {
+      "id": "fiercebiotech_news",
+      "name": "FierceBiotech",
+      "publisher": "Fierce",
+      "theme": "pharma_healthcare",
+      "url": "https://www.fiercebiotech.com/rss/xml",
+      "active": true,
+      "rationale": "Industria farmaceutica y biotech: pipelines, FDA approvals."
+    },
+    {
+      "id": "banking_dive",
+      "name": "Banking Dive",
+      "publisher": "IndustryDive",
+      "theme": "banking_finance",
+      "url": "https://www.bankingdive.com/feeds/news/",
+      "active": true,
+      "rationale": "Sector bancario US, regulacion y resultados."
+    },
+    {
+      "id": "insideevs_news",
+      "name": "InsideEVs",
+      "publisher": "InsideEVs",
+      "theme": "automotive",
+      "url": "https://insideevs.com/rss/articles/all/",
+      "active": true,
+      "rationale": "Industria EV y transicion electrica de OEM tradicionales (Tesla, BYD, VW, Toyota, Stellantis). Sustituye autonews.com/rss que devolvia text/html."
+    },
+    {
+      "id": "defense_news",
+      "name": "Defense News",
+      "publisher": "DefenseNews",
+      "theme": "defence",
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "active": true,
+      "rationale": "Industria de defensa, contratos, geopolitica."
+    },
+    {
+      "id": "axios_business",
+      "name": "Axios Business",
+      "publisher": "Axios",
+      "theme": "macro_business",
+      "url": "https://api.axios.com/feed/",
+      "active": true,
+      "rationale": "Briefings cortos, alta densidad de entidades. Cobertura policy+business US. Sustituye parcialmente la cobertura US que aportaba GDELT."
+    },
+    {
+      "id": "politico_eu",
+      "name": "Politico EU",
+      "publisher": "Politico",
+      "theme": "policy_eu",
+      "url": "https://www.politico.eu/feed/",
+      "active": true,
+      "rationale": "Policy y regulacion EU. Cubre lo que Banking Dive (US) deja fuera."
+    },
+    {
+      "id": "politico_us_picks",
+      "name": "Politico Picks",
+      "publisher": "Politico",
+      "theme": "policy_us",
+      "url": "https://www.politico.com/rss/politicopicks.xml",
+      "active": true,
+      "rationale": "Editorial picks Politico US: policy, Congress, federal regulators."
+    },
+    {
+      "id": "ars_technica",
+      "name": "Ars Technica",
+      "publisher": "Conde Nast",
+      "theme": "technology_finance",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "active": true,
+      "rationale": "Profundidad tecnica en chips/AI sin clickbait. Refuerza CNBC Technology."
+    },
+    {
+      "id": "the_verge",
+      "name": "The Verge",
+      "publisher": "Vox Media",
+      "theme": "technology_finance",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "active": false,
+      "rationale": "Cobertura general consumer-tech y empresas tecnologicas. Inactivo en v6: el feed es Atom (no RSS); el normalizer actual (rss.py) solo soporta <channel>/<item>. Reactivar tras anadir soporte Atom o usar fetcher alternativo."
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "publisher": "Yahoo",
+      "theme": "technology_startups",
+      "url": "https://techcrunch.com/feed/",
+      "active": true,
+      "rationale": "Startups, deals tecnologicos y AI funding. Cubre eventos no en CNBC."
+    },
+    {
+      "id": "endpoints_news",
+      "name": "Endpoints News",
+      "publisher": "Endpoints",
+      "theme": "pharma_healthcare",
+      "url": "https://endpts.com/feed/",
+      "active": true,
+      "rationale": "Editorial pharma/biotech. Refuerza FierceBiotech con vision de pipeline y FDA."
+    },
+    {
+      "id": "stat_news",
+      "name": "Stat News",
+      "publisher": "Stat",
+      "theme": "pharma_healthcare",
+      "url": "https://www.statnews.com/feed/",
+      "active": true,
+      "rationale": "Editorial healthcare/pharma profundidad. Complemento a Endpoints/FierceBiotech."
+    },
+    {
+      "id": "automotive_dive",
+      "name": "Automotive Dive",
+      "publisher": "IndustryDive",
+      "theme": "automotive",
+      "url": "https://www.automotivedive.com/feeds/news/",
+      "active": true,
+      "rationale": "Mismo formato que Banking Dive. Refuerza InsideEVs con cobertura industria global."
+    },
+    {
+      "id": "breaking_defense",
+      "name": "Breaking Defense",
+      "publisher": "Breaking Media",
+      "theme": "defence",
+      "url": "https://breakingdefense.com/feed/",
+      "active": true,
+      "rationale": "Editorial defensa/aerospace. Refuerza Defense News con cobertura programas y contratos."
+    },
+    {
+      "id": "qz_business",
+      "name": "Quartz",
+      "publisher": "Quartz",
+      "theme": "macro_business",
+      "url": "https://qz.com/feed",
+      "active": true,
+      "rationale": "Cobertura business/economic con vision global. Complemento generalista."
+    }
+  ]
+}

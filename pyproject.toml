@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finconnect"
+version = "0.1.0"
+description = "Local GraphRAG evaluation tooling for FinConnect."
+requires-python = ">=3.11"
+dependencies = [
+  "jinja2",
+  "neo4j>=5.20",
+  "numpy",
+  "pandas",
+  "pyvis",
+  "rank_bm25>=0.2.2",
+]
+
+[project.optional-dependencies]
+fastembed = [
+  "fastembed",
+]
+reranker = [
+  "sentence-transformers>=3",
+]
+anthropic = [
+  "anthropic",
+]
+google = [
+  "google-genai",
+]
+dev = [
+  "pytest",
+]
+
+[tool.setuptools]
+package-dir = {"" = "finconnect/src"}
+
+[tool.setuptools.packages.find]
+where = ["finconnect/src"]
+
+[tool.pytest.ini_options]
+markers = [
+  "llm_smoke: live tests that call real LLM providers; skipped unless RUN_LLM_SMOKE=1.",
+]

@@ -1,0 +1,50 @@
+{
+  "linker_version": "hybrid-linker-v1",
+  "corpus_rows": 3815,
+  "entity_catalog_size": 7569,
+  "linked_articles": 3482,
+  "linked_nodes": 585,
+  "average_links_per_linked_article": 5.3233773693279725,
+  "alias_source_counts": {
+    "embedding": 10584,
+    "ner": 4620,
+    "label": 2242,
+    "wikidata_alias": 675,
+    "manual": 411,
+    "suffix_stripped": 4
+  },
+  "family_counts": {
+    "technology": 6782,
+    "industry": 3777,
+    "unknown": 3593,
+    "company": 3109,
+    "geography": 680,
+    "material": 507,
+    "person": 88
+  },
+  "source_corpus": "data/noticias/procesadas/noticias_normalizadas.csv",
+  "source_nodes": "data/grafo/seeds/wikidata_subgraph/nodes.csv",
+  "source_edges": "data/grafo/seeds/wikidata_subgraph/edges.csv",
+  "aliases_config": "finconnect/configs/entity_aliases.json",
+  "ner_provider": "spacy-ner",
+  "llm_disambiguator": "debug",
+  "embedding_linker": {
+    "enabled": true,
+    "threshold": 0.55,
+    "top_k": 20,
+    "model": "BAAI/bge-small-en-v1.5"
+  },
+  "link_method_counts": {
+    "embedding": 10584,
+    "exact_alias": 3332,
+    "llm": 3072,
+    "ner_substring": 1489,
+    "ner_exact": 59
+  },
+  "mention_count": 18536,
+  "node_exclusion_policy": {
+    "policy_id": "node-exclusion-policy-v1-subtier1",
+    "policy_version": "2026-04-29",
+    "excluded_qid_count": 39
+  }
+}

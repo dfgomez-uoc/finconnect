@@ -1,0 +1,579 @@
+{
+  "version": "entity-aliases-v5",
+  "description": "Typed aliases for the causal GraphRAG v5 graph.",
+  "aliases": {
+    "Q182477": [
+      {
+        "text": "nvidia",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "nvidia corp",
+        "alias_priority": 110,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "nvda",
+        "alias_priority": 115,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "Q128896": [
+      {
+        "text": "amd",
+        "alias_priority": 120,
+        "requires_context": true,
+        "source": "manual"
+      },
+      {
+        "text": "advanced micro devices",
+        "alias_priority": 115,
+        "requires_context": false,
+        "source": "manual"
+      }
+    ],
+    "Q2283": [
+      {
+        "text": "microsoft",
+        "alias_priority": 110,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "msft",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "Q312": [
+      {
+        "text": "apple",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual"
+      },
+      {
+        "text": "apple inc",
+        "alias_priority": 110,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "aapl",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "Q713418": [
+      {
+        "text": "tsmc",
+        "alias_priority": 125,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "taiwan semiconductor",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "taiwan semi",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "tsm",
+        "alias_priority": 118,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "Q248": [
+      {
+        "text": "intel",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "intc",
+        "alias_priority": 112,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "Q1197548": [
+      {
+        "text": "micron",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "micron technology",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "mu",
+        "alias_priority": 112,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "Q1671509": [
+      {
+        "text": "onsemi",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "on semiconductor",
+        "alias_priority": 116,
+        "requires_context": false,
+        "source": "manual"
+      }
+    ],
+    "Q20718": [
+      {
+        "text": "samsung electronics",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "ssnlf",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual"
+      },
+      {
+        "text": "samsung",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "audit-2026-04"
+      }
+    ],
+    "Q865": [
+      {
+        "text": "taiwan",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "geography"
+      },
+      {
+        "text": "the island nation",
+        "alias_priority": 85,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "C:geography:taiwan_strait": [
+      {
+        "text": "taiwan strait",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "geography"
+      },
+      {
+        "text": "strait crisis",
+        "alias_priority": 85,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q148": [
+      {
+        "text": "china",
+        "alias_priority": 115,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q17": [
+      {
+        "text": "japan",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q212": [
+      {
+        "text": "ukraine",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q30": [
+      {
+        "text": "united states",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q458": [
+      {
+        "text": "european union",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q55": [
+      {
+        "text": "netherlands",
+        "alias_priority": 112,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      },
+      {
+        "text": "dutch",
+        "alias_priority": 88,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "Q884": [
+      {
+        "text": "south korea",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      },
+      {
+        "text": "korea",
+        "alias_priority": 90,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "C:geography:hsinchu": [
+      {
+        "text": "hsinchu",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "geography"
+      }
+    ],
+    "C:technology:hbm": [
+      {
+        "text": "hbm",
+        "alias_priority": 125,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "technology"
+      },
+      {
+        "text": "high bandwidth memory",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "technology"
+      }
+    ],
+    "C:technology:cowos": [
+      {
+        "text": "cowos",
+        "alias_priority": 125,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "technology"
+      }
+    ],
+    "C:technology:euv": [
+      {
+        "text": "euv",
+        "alias_priority": 125,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "technology"
+      },
+      {
+        "text": "extreme ultraviolet",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "technology"
+      }
+    ],
+    "C:technology:advanced_packaging": [
+      {
+        "text": "advanced packaging",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "technology"
+      }
+    ],
+    "C:technology:chip_packaging_ip": [
+      {
+        "text": "chip packaging ip",
+        "alias_priority": 110,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "technology"
+      },
+      {
+        "text": "packaging ip",
+        "alias_priority": 105,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "technology"
+      }
+    ],
+    "C:material:neon": [
+      {
+        "text": "neon",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "material"
+      }
+    ],
+    "C:material:gallium": [
+      {
+        "text": "gallium",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "material"
+      }
+    ],
+    "C:material:germanium": [
+      {
+        "text": "germanium",
+        "alias_priority": 108,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "material"
+      }
+    ],
+    "C:material:rare_earths": [
+      {
+        "text": "rare earths",
+        "alias_priority": 112,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "material"
+      },
+      {
+        "text": "rare earth",
+        "alias_priority": 110,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "material"
+      }
+    ],
+    "C:regulation:us_entity_list": [
+      {
+        "text": "us entity list",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      },
+      {
+        "text": "entity list",
+        "alias_priority": 110,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "regulation"
+      }
+    ],
+    "C:regulation:us_ai_export_controls": [
+      {
+        "text": "us ai export controls",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      },
+      {
+        "text": "export controls",
+        "alias_priority": 90,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "regulation"
+      }
+    ],
+    "C:regulation:dutch_export_licensing": [
+      {
+        "text": "dutch export licensing",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      },
+      {
+        "text": "dutch export license",
+        "alias_priority": 116,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      }
+    ],
+    "C:regulation:chips_act": [
+      {
+        "text": "chips act",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      }
+    ],
+    "C:regulation:eu_export_controls": [
+      {
+        "text": "eu export controls",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      }
+    ],
+    "C:regulation:eu_critical_raw_materials_act": [
+      {
+        "text": "eu critical raw materials act",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual",
+        "node_family": "regulation"
+      },
+      {
+        "text": "critical raw materials act",
+        "alias_priority": 112,
+        "requires_context": true,
+        "source": "manual",
+        "node_family": "regulation"
+      }
+    ],
+    "C:company:asml": [
+      {
+        "text": "asml",
+        "alias_priority": 125,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "dutch lithography maker",
+        "alias_priority": 90,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "C:company:sk_hynix": [
+      {
+        "text": "sk hynix",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual"
+      },
+      {
+        "text": "hynix",
+        "alias_priority": 112,
+        "requires_context": true,
+        "source": "manual"
+      }
+    ],
+    "C:company:arm": [
+      {
+        "text": "arm holdings",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "arm ltd",
+        "alias_priority": 116,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "arm",
+        "alias_priority": 100,
+        "requires_context": true,
+        "source": "manual-2026-04"
+      }
+    ],
+    "C:company:huawei": [
+      {
+        "text": "huawei",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "huawei technologies",
+        "alias_priority": 118,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      }
+    ],
+    "C:company:smic": [
+      {
+        "text": "smic",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "semiconductor manufacturing international corporation",
+        "alias_priority": 116,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "semiconductor manufacturing international",
+        "alias_priority": 114,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      }
+    ],
+    "C:company:ymtc": [
+      {
+        "text": "ymtc",
+        "alias_priority": 120,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "yangtze memory technologies",
+        "alias_priority": 116,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      },
+      {
+        "text": "yangtze memory",
+        "alias_priority": 114,
+        "requires_context": false,
+        "source": "manual-2026-04"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1352 @@
+[
+  {
+    "consulta_id": "simple_nvidia_blackwell_supply",
+    "nombre": "Simple Nvidia Blackwell Rubin supply",
+    "query_text": "nvidia blackwell rubin supply",
+    "qids_empresas": [
+      "Q182477"
+    ],
+    "query_terms": [
+      "nvidia",
+      "blackwell",
+      "rubin",
+      "supply"
+    ],
+    "benchmark_note": "Direct Nvidia-plus-next-gen-GPU query; exercises BM25 matching on the 'Blackwell' and 'Rubin' product names which only Nvidia uses.",
+    "category": "ai_accelerators",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_amd_nvidia_rivalry",
+    "nombre": "Simple AMD vs Nvidia AI chip rivalry",
+    "query_text": "amd nvidia ai chip competition",
+    "qids_empresas": [
+      "Q128896",
+      "Q182477"
+    ],
+    "query_terms": [
+      "amd",
+      "nvidia",
+      "ai chip",
+      "competition"
+    ],
+    "benchmark_note": "Direct dual-entity query; both systems should return the many comparative articles between the two accelerator vendors.",
+    "category": "ai_accelerators",
+    "kind": "simple",
+    "profile": "mixed",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_broadcom_custom_ai_chips",
+    "nombre": "Simple Broadcom custom AI chips",
+    "query_text": "broadcom custom ai chips",
+    "qids_empresas": [
+      "Q182477"
+    ],
+    "query_terms": [
+      "broadcom",
+      "custom",
+      "ai chip",
+      "tpu"
+    ],
+    "benchmark_note": "Direct query about Broadcom's custom AI silicon business; BM25 should nail articles containing 'Broadcom' and 'custom'. Seed uses Nvidia as downstream-impact anchor (Broadcom not in seed list).",
+    "category": "ai_accelerators",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_amazon_trainium_ai_chips",
+    "nombre": "Simple Amazon Trainium AI chips",
+    "query_text": "amazon trainium ai chip",
+    "qids_empresas": [
+      "Q182477",
+      "Q128896"
+    ],
+    "query_terms": [
+      "amazon",
+      "trainium",
+      "aws",
+      "ai chip"
+    ],
+    "benchmark_note": "Direct query; 'Trainium' is a low-frequency proper noun that should favour BM25. Seeds cover the Nvidia / AMD competitive angle.",
+    "category": "ai_accelerators",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_hyperscaler_custom_silicon",
+    "nombre": "Indirect hyperscaler custom silicon push",
+    "query_text": "hyperscaler custom silicon ai",
+    "qids_empresas": [
+      "Q182477",
+      "Q248"
+    ],
+    "query_terms": [
+      "hyperscaler",
+      "custom silicon",
+      "tpu",
+      "trainium"
+    ],
+    "benchmark_note": "Indirect demand-side query: hyperscaler diversification threatens Nvidia's share and pulls on Intel / Broadcom / Marvell partnerships. Paraphrased entry favours vector retrieval, while graph should connect the custom-chip ecosystem to Nvidia's competitive exposure.",
+    "category": "ai_accelerators",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_inference_compute_race",
+    "nombre": "Indirect inference compute race",
+    "query_text": "ai inference compute race",
+    "qids_empresas": [
+      "Q182477",
+      "Q128896",
+      "Q248"
+    ],
+    "query_terms": [
+      "inference",
+      "compute",
+      "ai",
+      "supercycle"
+    ],
+    "benchmark_note": "Indirect competitive-landscape query. Vector should match articles about Groq, SambaNova, the inference supercycle without mentioning portfolio tickers.",
+    "category": "ai_accelerators",
+    "kind": "indirect",
+    "profile": "vector",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_ai_capex_hyperscaler_spending",
+    "nombre": "Indirect AI capex from hyperscalers",
+    "query_text": "ai infrastructure spending splurge",
+    "qids_empresas": [
+      "Q182477",
+      "Q128896"
+    ],
+    "query_terms": [
+      "ai infrastructure",
+      "capex",
+      "spending",
+      "data center"
+    ],
+    "benchmark_note": "Indirect demand-pull query. Hyperscaler capex (Meta / CoreWeave, Amazon / OpenAI, Anthropic / Broadcom) flows through to accelerator vendors; portfolio not named.",
+    "category": "ai_accelerators",
+    "kind": "indirect",
+    "profile": "vector",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_openai_cloud_infra_shift",
+    "nombre": "Indirect OpenAI cloud infra realignment",
+    "query_text": "openai amazon microsoft cloud shift",
+    "qids_empresas": [
+      "Q182477",
+      "Q128896"
+    ],
+    "query_terms": [
+      "openai",
+      "amazon",
+      "microsoft",
+      "stargate"
+    ],
+    "benchmark_note": "Indirect: changes to OpenAI's compute partners reshape downstream accelerator demand. Good graph test: OpenAI -> cloud provider -> GPU vendor.",
+    "category": "ai_accelerators",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_gpu_supply_chain_delay",
+    "nombre": "Indirect GPU supply chain delay",
+    "query_text": "gpu supply chain delay",
+    "qids_empresas": [
+      "Q182477",
+      "Q713418"
+    ],
+    "query_terms": [
+      "supply chain",
+      "gpu",
+      "delay",
+      "bottleneck"
+    ],
+    "benchmark_note": "Indirect supply-side risk; favours vector for the paraphrased 'supply chain challenges' articles and graph for the Nvidia <- TSMC packaging chain.",
+    "category": "ai_accelerators",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_ai_correction_bubble_risk",
+    "nombre": "Indirect AI correction and bubble risk",
+    "query_text": "ai bubble correction selloff",
+    "qids_empresas": [
+      "Q182477",
+      "Q128896",
+      "Q248"
+    ],
+    "query_terms": [
+      "ai bubble",
+      "correction",
+      "selloff",
+      "valuation"
+    ],
+    "benchmark_note": "Indirect market-sentiment query. Tests whether systems can retrieve valuation / bubble articles even when portfolio tickers are not mentioned.",
+    "category": "ai_accelerators",
+    "kind": "indirect",
+    "profile": "vector",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_tsmc_q1_ai_record",
+    "nombre": "Simple TSMC Q1 AI-driven record revenue",
+    "query_text": "tsmc q1 revenue ai record",
+    "qids_empresas": [
+      "Q713418"
+    ],
+    "query_terms": [
+      "tsmc",
+      "q1",
+      "revenue",
+      "record"
+    ],
+    "benchmark_note": "Direct earnings query on TSMC's record AI-driven Q1; dense coverage in the corpus, good sanity check for simple-tier retrieval.",
+    "category": "foundry_node",
+    "kind": "simple",
+    "profile": "mixed",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_intel_foundry_turnaround",
+    "nombre": "Simple Intel foundry turnaround",
+    "query_text": "intel foundry turnaround ai",
+    "qids_empresas": [
+      "Q248"
+    ],
+    "query_terms": [
+      "intel",
+      "foundry",
+      "18a",
+      "terafab"
+    ],
+    "benchmark_note": "Direct query about Intel foundry news including the Terafab / Musk project and Intel 18a packaging deals. Differentiates BM25 ('Terafab', '18a') from vector ('foundry turnaround').",
+    "category": "foundry_node",
+    "kind": "simple",
+    "profile": "mixed",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_foundry_capacity_ai_demand",
+    "nombre": "Indirect foundry capacity under AI demand",
+    "query_text": "foundry capacity ai demand",
+    "qids_empresas": [
+      "Q182477",
+      "Q128896",
+      "Q713418"
+    ],
+    "query_terms": [
+      "foundry",
+      "capacity",
+      "ai demand",
+      "choke"
+    ],
+    "benchmark_note": "Indirect supply/demand query. 'AI demand chokes TSMC gives Samsung opening' is paradigmatic here; graph should connect foundry capacity to accelerator vendors.",
+    "category": "foundry_node",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_advanced_packaging_capacity",
+    "nombre": "Indirect advanced packaging capacity crunch",
+    "query_text": "advanced packaging capacity crunch",
+    "qids_empresas": [
+      "Q182477",
+      "Q713418",
+      "Q248"
+    ],
+    "query_terms": [
+      "advanced packaging",
+      "cowos",
+      "emib",
+      "capacity"
+    ],
+    "benchmark_note": "Indirect bottleneck query; BM25 favoured when 'CoWoS' or 'EMIB' acronyms appear, vector favoured for paraphrased 'advanced packaging capacity'.",
+    "category": "foundry_node",
+    "kind": "indirect",
+    "profile": "bm25",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_terafab_us_fab_buildout",
+    "nombre": "Indirect Terafab US fab buildout",
+    "query_text": "terafab us fab megaproject",
+    "qids_empresas": [
+      "Q248",
+      "Q713418"
+    ],
+    "query_terms": [
+      "terafab",
+      "musk",
+      "fab",
+      "megaproject"
+    ],
+    "benchmark_note": "Indirect: 'Terafab' is a distinct proper noun that strongly favours BM25; graph should link it to Intel as foundry partner and propagate to AI-chip customers.",
+    "category": "foundry_node",
+    "kind": "indirect",
+    "profile": "bm25",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_tsmc_geopolitical_resilience",
+    "nombre": "Indirect TSMC geopolitical resilience",
+    "query_text": "tsmc iran war tariff resilience",
+    "qids_empresas": [
+      "Q713418",
+      "Q182477"
+    ],
+    "query_terms": [
+      "tsmc",
+      "iran",
+      "tariff",
+      "geopolitics"
+    ],
+    "benchmark_note": "Indirect: tests whether systems surface TSMC earnings articles that explicitly push back against geopolitical risk narratives. Good graph probe for TSMC + geopolitics node combo.",
+    "category": "foundry_node",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_samsung_ai_memory_earnings",
+    "nombre": "Simple Samsung AI memory record earnings",
+    "query_text": "samsung ai memory record profit",
+    "qids_empresas": [
+      "Q20718"
+    ],
+    "query_terms": [
+      "samsung",
+      "memory",
+      "ai",
+      "profit"
+    ],
+    "benchmark_note": "Direct query on Samsung's AI-memory-driven record Q1; strong corpus coverage. Sanity check for simple-tier.",
+    "category": "hbm_memory",
+    "kind": "simple",
+    "profile": "mixed",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_micron_memory_supercycle",
+    "nombre": "Simple Micron memory supercycle",
+    "query_text": "micron memory supercycle ai",
+    "qids_empresas": [
+      "Q1197548"
+    ],
+    "query_terms": [
+      "micron",
+      "memory",
+      "supercycle",
+      "ai"
+    ],
+    "benchmark_note": "Direct Micron query; 'memory super-cycle' is a paraphrased term that vector should catch well, while 'Micron' anchors BM25.",
+    "category": "hbm_memory",
+    "kind": "simple",
+    "profile": "mixed",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_ai_memory_price_surge",
+    "nombre": "Indirect AI memory price surge",
+    "query_text": "ai memory price surge",
+    "qids_empresas": [
+      "Q182477",
+      "Q20718",
+      "Q1197548"
+    ],
+    "query_terms": [
+      "memory",
+      "price",
+      "ai",
+      "surge"
+    ],
+    "benchmark_note": "Indirect: downstream AI demand lifts memory prices; portfolio not named. Vector-friendly paraphrase with no explicit tickers.",
+    "category": "hbm_memory",
+    "kind": "indirect",
+    "profile": "vector",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_consumer_device_memory_cost_shock",
+    "nombre": "Indirect consumer device memory cost shock",
+    "query_text": "consumer device memory chip cost shock",
+    "qids_empresas": [
+      "Q20718",
+      "Q1197548"
+    ],
+    "query_terms": [
+      "ps5",
+      "memory",
+      "cost",
+      "consumer"
+    ],
+    "benchmark_note": "Indirect ripple-effect query: AI memory tightness -> PS5 / consumer device price hikes. Graph-friendly 2-hop (AI demand -> memory makers -> consumer OEMs).",
+    "category": "hbm_memory",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_memory_supply_ai_dependency",
+    "nombre": "Indirect memory supply AI dependency",
+    "query_text": "ai chip memory dependency",
+    "qids_empresas": [
+      "Q182477",
+      "Q1197548"
+    ],
+    "query_terms": [
+      "memory",
+      "ai chip",
+      "dependency",
+      "dram"
+    ],
+    "benchmark_note": "Indirect: even without naming HBM explicitly (corpus rarely uses the acronym), captures the Nvidia<->Micron memory-exposure narrative. Vector should paraphrase well.",
+    "category": "hbm_memory",
+    "kind": "indirect",
+    "profile": "vector",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_asml_congress_china_restrictions",
+    "nombre": "Simple ASML US Congress China restrictions",
+    "query_text": "asml congress china export",
+    "qids_empresas": [
+      "Q201787"
+    ],
+    "query_terms": [
+      "asml",
+      "congress",
+      "china",
+      "export"
+    ],
+    "benchmark_note": "Direct ASML query; BM25 should match on ASML + Congress. Good simple-tier regulation probe.",
+    "category": "regulation",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_trump_tariffs_chip_supply",
+    "nombre": "Indirect Trump tariffs chip supply",
+    "query_text": "trump china tariffs chip supply",
+    "qids_empresas": [
+      "Q182477",
+      "Q713418",
+      "Q20718"
+    ],
+    "query_terms": [
+      "trump",
+      "tariff",
+      "china",
+      "chip"
+    ],
+    "benchmark_note": "Indirect macro-policy query. Vector should surface Trump-tariff narratives; graph should link tariffs to downstream chip supply chains.",
+    "category": "regulation",
+    "kind": "indirect",
+    "profile": "vector",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_chip_smuggling_enforcement",
+    "nombre": "Indirect chip smuggling enforcement",
+    "query_text": "chip smuggling enforcement china",
+    "qids_empresas": [
+      "Q182477",
+      "Q713418"
+    ],
+    "query_terms": [
+      "supermicro",
+      "smuggl",
+      "china",
+      "chip"
+    ],
+    "benchmark_note": "Indirect enforcement-narrative query. BM25-friendly on 'Supermicro' and 'smuggling' proper nouns; graph should connect to Nvidia (downstream GPUs) and US export regime.",
+    "category": "regulation",
+    "kind": "indirect",
+    "profile": "bm25",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_export_controls_ai_chips",
+    "nombre": "Indirect export controls on AI chips",
+    "query_text": "export controls ai chips",
+    "qids_empresas": [
+      "Q182477",
+      "Q201787",
+      "Q20718"
+    ],
+    "query_terms": [
+      "export",
+      "control",
+      "ai chip",
+      "restrict"
+    ],
+    "benchmark_note": "Indirect regulatory query; distinct from the existing 'indirect_us_ai_export_controls' in consultas.json by focusing on the Congress-ASML-China triangle rather than generic US policy.",
+    "category": "regulation",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 1,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_china_smuggling_ai_gpu",
+    "nombre": "Indirect China smuggling banned AI GPUs",
+    "query_text": "china banned ai gpu procurement",
+    "qids_empresas": [
+      "Q182477",
+      "Q42830"
+    ],
+    "query_terms": [
+      "banned",
+      "gpu",
+      "china",
+      "procure"
+    ],
+    "benchmark_note": "Indirect grey-market narrative: Chinese cloud actors procuring banned Nvidia GPUs. BM25-friendly via 'banned', 'Sharetronic', 'Supermicro'; graph-friendly via Nvidia / Huawei / export-control triangle.",
+    "category": "regulation",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_taiwan_ai_chip_chokepoint",
+    "nombre": "Indirect Taiwan AI chip chokepoint",
+    "query_text": "taiwan chokepoint ai chips depend",
+    "qids_empresas": [
+      "Q182477",
+      "Q713418"
+    ],
+    "query_terms": [
+      "taiwan",
+      "chokepoint",
+      "depend",
+      "ai chip"
+    ],
+    "benchmark_note": "Indirect geopolitical concentration query. Vector should catch the 'hidden choke point' paraphrase; graph should chain Taiwan -> TSMC -> Nvidia.",
+    "category": "geopolitics_semi",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_china_us_ai_chip_race",
+    "nombre": "Indirect China-US AI chip race",
+    "query_text": "china us ai chip race",
+    "qids_empresas": [
+      "Q182477",
+      "Q42830",
+      "Q738867"
+    ],
+    "query_terms": [
+      "china",
+      "ai",
+      "huawei",
+      "race"
+    ],
+    "benchmark_note": "Indirect macro-narrative. Vector should paraphrase well; graph should surface Huawei / Chinese cloud / SMIC nodes and propagate to Nvidia-export-risk.",
+    "category": "geopolitics_semi",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_google_tpu_custom_silicon",
+    "nombre": "Indirect Google TPU custom silicon alliances",
+    "query_text": "google tpu broadcom custom chip",
+    "qids_empresas": [
+      "Q182477",
+      "Q248"
+    ],
+    "query_terms": [
+      "google",
+      "tpu",
+      "broadcom",
+      "custom chip"
+    ],
+    "benchmark_note": "Indirect: Broadcom-Google-Anthropic custom silicon deals threaten Nvidia dominance. TPU is a BM25-friendly acronym; graph-friendly because the Anthropic / Google / Broadcom triangle is multi-hop.",
+    "category": "geopolitics_semi",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_iran_war_chip_cost_shock",
+    "nombre": "Indirect Iran war chip cost shock",
+    "query_text": "iran war memory chip cost",
+    "qids_empresas": [
+      "Q713418",
+      "Q20718",
+      "Q1197548"
+    ],
+    "query_terms": [
+      "iran",
+      "war",
+      "memory",
+      "cost"
+    ],
+    "benchmark_note": "Indirect macro-shock query: Iran conflict pressures memory / chip costs (see PS5 and TSMC articles). Graph should chain Iran / Hormuz -> logistics -> memory / device costs.",
+    "category": "geopolitics_semi",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_korea_memory_ai_dominance",
+    "nombre": "Indirect Korea memory AI dominance",
+    "query_text": "south korea memory ai dominance",
+    "qids_empresas": [
+      "Q20718",
+      "Q502991"
+    ],
+    "query_terms": [
+      "korea",
+      "memory",
+      "samsung",
+      "hynix"
+    ],
+    "benchmark_note": "Indirect regional-concentration query. Vector paraphrases 'Korean memory dominance'; graph should tie Samsung and SK Hynix to South Korea and to AI-memory demand.",
+    "category": "geopolitics_semi",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "simple_asml_revenue_outlook",
+    "nombre": "Simple ASML revenue outlook",
+    "query_text": "asml revenue outlook earnings",
+    "qids_empresas": [
+      "Q201787"
+    ],
+    "query_terms": [
+      "asml",
+      "revenue",
+      "outlook",
+      "earnings"
+    ],
+    "benchmark_note": "Direct ASML simple-tier query. Deliberately paraphrased away from 'EUV shipments' (which the existing simple_asml_euv_shipments query already covers) to focus on revenue / backlog narrative.",
+    "category": "equipment",
+    "kind": "simple",
+    "profile": "mixed",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_euv_export_pressure",
+    "nombre": "Indirect EUV export pressure on ASML",
+    "query_text": "euv export pressure dutch",
+    "qids_empresas": [
+      "Q201787",
+      "Q713418",
+      "Q20718"
+    ],
+    "query_terms": [
+      "euv",
+      "export",
+      "dutch",
+      "lithography"
+    ],
+    "benchmark_note": "Indirect equipment-export query; distinct from the existing 'indirect_asml_dutch_export' by leaning on the EUV-restriction framing rather than the Dutch-licensing framing. Graph-friendly 2-hop Netherlands -> ASML -> TSMC / Samsung.",
+    "category": "equipment",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_equipment_maker_china_exposure",
+    "nombre": "Indirect equipment maker China exposure",
+    "query_text": "semi equipment china exposure",
+    "qids_empresas": [
+      "Q201787",
+      "Q20718"
+    ],
+    "query_terms": [
+      "equipment",
+      "china",
+      "lithography",
+      "restrict"
+    ],
+    "benchmark_note": "Indirect: the narrower equipment-maker angle on China exposure complements the broader 'indirect_lithography_export_pressure' already in consultas.json. Graph should surface ASML plus downstream Samsung / TSMC.",
+    "category": "equipment",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "nonsemi_openai_microsoft_partnership",
+    "nombre": "OpenAI Microsoft cloud partnership",
+    "query_text": "openai microsoft cloud azure partnership",
+    "qids_empresas": [
+      "Q21708200",
+      "Q2283"
+    ],
+    "query_terms": [
+      "openai",
+      "microsoft",
+      "azure",
+      "partnership",
+      "cloud"
+    ],
+    "benchmark_note": "Microsoft is a Wikidata-linked partner/investor of OpenAI (P127). The graph should expand from OpenAI seeds to Microsoft-only articles (and vice versa) that lexical retrieval misses.",
+    "category": "ai_partnerships",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "Exercises P127 ownership/partnership traversal. Vanilla BM25 only returns articles literally mentioning the query phrase; graph expansion surfaces partner-company articles even when the partner is not named in the query.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_anthropic_amazon_compute",
+    "nombre": "Anthropic Amazon AWS investment",
+    "query_text": "anthropic amazon aws cloud compute investment",
+    "qids_empresas": [
+      "Q116758847",
+      "Q3884"
+    ],
+    "query_terms": [
+      "anthropic",
+      "amazon",
+      "aws",
+      "investment",
+      "cloud"
+    ],
+    "benchmark_note": "Amazon is a Wikidata-linked investor/cloud-partner of Anthropic. Anthropic is the most linked entity in the v2 corpus (33 articles); Amazon/AWS appear separately. Graph should bridge them.",
+    "category": "ai_partnerships",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "Exercises P127 (owner of) and P749 (parent organization) traversal: Anthropic <- partial owner Amazon; AWS subsidiary of Amazon. Pure lexical retrieval misses Amazon-only AI compute articles when the query starts at Anthropic.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_hyperscaler_capex_gpu",
+    "nombre": "Hyperscaler data-center capex GPU",
+    "query_text": "data center capex hyperscaler gpu compute",
+    "qids_empresas": [
+      "Q2283",
+      "Q3884",
+      "Q95",
+      "Q380"
+    ],
+    "query_terms": [
+      "data center",
+      "capex",
+      "hyperscaler",
+      "gpu",
+      "compute"
+    ],
+    "benchmark_note": "Largest non-semi-corridor query supported by the corpus (268 articles match theme terms). Tests P452 industry=cloud computing peer expansion across the four hyperscalers.",
+    "category": "ai_infrastructure",
+    "kind": "multihop",
+    "profile": "graph",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "Exercises P452 industry-peer expansion. From any one hyperscaler seed, the graph should reach the others via shared P452=cloud computing industry, surfacing capex articles that mention only one of them.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_apple_tariff_china_supply",
+    "nombre": "Apple China tariff supply-chain exposure",
+    "query_text": "apple china tariff supply chain import",
+    "qids_empresas": [
+      "Q312",
+      "Q713418"
+    ],
+    "query_terms": [
+      "apple",
+      "china",
+      "tariff",
+      "supply",
+      "import"
+    ],
+    "benchmark_note": "Tariffs theme has 127 corpus articles; Apple alone is linked to 21 articles in the v2 graph. Tests cross-entity reasoning: tariff policy -> impacted manufacturer -> upstream foundry (TSMC).",
+    "category": "tariffs_trade",
+    "kind": "multihop",
+    "profile": "hybrid",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Exercises a 2-hop chain: Apple -> P159 headquarters/operations -> Taiwan -> TSMC (manufacturer). BM25 wins on direct Apple-tariff phrasing; graph should add TSMC supply-chain articles that omit the word 'tariff'.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_fed_rate_bank_earnings",
+    "nombre": "Fed rate cut bank earnings",
+    "query_text": "fed rate cut bank earnings",
+    "qids_empresas": [
+      "Q193326",
+      "Q487907",
+      "Q192314",
+      "Q334204"
+    ],
+    "query_terms": [
+      "fed",
+      "rate",
+      "bank",
+      "earnings",
+      "monetary policy"
+    ],
+    "benchmark_note": "Pure non-tech query exercising the new banking seeds (Goldman Sachs, BoA, JPM, Morgan Stanley) added in corpus-first v2 via thematic-seed discovery. 64 corpus articles match theme; 17 link to portfolio banks.",
+    "category": "banking",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "Exercises P452 industry=bank peer expansion. From Goldman Sachs (most-linked bank), the graph should reach JPM/MS/BoA via shared industry edge and surface their earnings articles even when 'fed' or 'rate' appear without them.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_iran_oil_majors_supply",
+    "nombre": "Iran tension oil major supply",
+    "query_text": "iran tension oil supply major crude",
+    "qids_empresas": [
+      "Q154950",
+      "Q319642",
+      "Q156238",
+      "Q214763"
+    ],
+    "query_terms": [
+      "iran",
+      "hormuz",
+      "oil",
+      "crude",
+      "opec"
+    ],
+    "benchmark_note": "Strongest non-tech geopolitics test: 155 corpus articles match terms, 7 link to portfolio oil majors. Stresses whether the corpus-first v2 graph reaches the energy sector outside of semis.",
+    "category": "geopolitics_oil",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "Exercises P452 industry=petroleum peer expansion. Each oil major acts as a seed; graph traversal across the petroleum-industry node should surface articles from the other majors that don't share keyword overlap.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_anthropic_funding_bm25_control",
+    "nombre": "Anthropic funding round (BM25 control)",
+    "query_text": "anthropic funding round series",
+    "qids_empresas": [
+      "Q116758847"
+    ],
+    "query_terms": [
+      "anthropic",
+      "funding",
+      "round",
+      "series"
+    ],
+    "benchmark_note": "BM25 control: direct entity-name + topic. The lexical baseline should retrieve all relevant articles directly; graph should not regress beyond a small relative loss. Used to verify graph retrieval doesn't damage easy queries.",
+    "category": "ai_partnerships",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "graph_test_rationale": "Anti-test: graph should NOT win here. Anthropic-funding articles are lexically dense in 'anthropic' + 'funding'. Confirms graph traversal does not over-expand and dilute precision on simple queries.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "nonsemi_microsoft_q_earnings_bm25_control",
+    "nombre": "Microsoft quarterly earnings (BM25 control)",
+    "query_text": "microsoft quarterly earnings cloud revenue",
+    "qids_empresas": [
+      "Q2283"
+    ],
+    "query_terms": [
+      "microsoft",
+      "quarterly",
+      "earnings",
+      "cloud",
+      "revenue"
+    ],
+    "benchmark_note": "Second BM25 control. Microsoft has 22 linked articles in v2; the relevant subset about quarterly earnings is keyword-dense. Confirms hybrid does not regress vs BM25 on direct corporate-earnings queries.",
+    "category": "ai_infrastructure",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "graph_test_rationale": "Anti-test: graph should NOT win. Microsoft earnings articles match 'microsoft' + 'earnings' lexically. Confirms graph expansion is not destructive on direct entity-financials queries.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "multihop_iran_sanctions_oil_corridor",
+    "nombre": "Iran sanctions oil corridor disruption",
+    "query_text": "iran sanctions oil supply strait of hormuz disruption",
+    "qids_empresas": [
+      "Q593733",
+      "Q79883",
+      "Q794"
+    ],
+    "query_terms": [
+      "iran",
+      "sanctions",
+      "oil",
+      "strait of hormuz",
+      "supply",
+      "disruption"
+    ],
+    "benchmark_note": "Multihop oil×geo×defence: National Iranian Oil Company → Strait of Hormuz → Iran. Tests the graph's ability to bridge a corporate seed (NIOC) with a geographic chokepoint and a state actor mentioned in the same disruption articles. Density 146 (corpus-anchor strong).",
+    "category": "geopolitics_oil",
+    "kind": "multihop",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Exercises P17 country-of and P706 located-on-terrain-feature traversal. From any of the three seeds, k=2 expansion should reach the other two via shared geography, surfacing supply-disruption articles that lexical retrieval might miss when only one seed is named.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_opec_oil_majors_supply",
+    "nombre": "OPEC+ output decisions and oil majors",
+    "query_text": "opec output cuts saudi aramco supply majors",
+    "qids_empresas": [
+      "Q679322",
+      "Q154950",
+      "Q156238",
+      "Q319642"
+    ],
+    "query_terms": [
+      "opec",
+      "output",
+      "production cut",
+      "saudi aramco",
+      "supply"
+    ],
+    "benchmark_note": "Indirect oil-only: links Saudi Aramco (the OPEC+ swing producer) with the Western majors that respond to OPEC decisions. Tests P452 industry=petroleum peer expansion. Density 40.",
+    "category": "oil_supply",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "Exercises P452 industry-peer expansion across petroleum majors. From Aramco, the graph should reach Shell/Exxon/Chevron via shared P452 even when articles only name one major.",
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_oil_majors_energy_transition_ev",
+    "nombre": "Oil majors energy transition pressure from EV demand",
+    "query_text": "oil majors energy transition renewables ev demand peak",
+    "qids_empresas": [
+      "Q154037",
+      "Q152057",
+      "Q154950",
+      "Q478214"
+    ],
+    "query_terms": [
+      "energy transition",
+      "renewables",
+      "peak oil demand",
+      "ev",
+      "stranded assets"
+    ],
+    "benchmark_note": "Cross oil×automotive: TotalEnergies, BP, Shell pivot strategies under EV-driven demand pressure (Tesla as the EV-side anchor). Tests whether graph expansion bridges a non-petroleum demand-side seed (Tesla) into oil-supply articles. Density 98.",
+    "category": "energy_transition",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "P31 instance-of=energy company chain plus P452 industry crossover into automotive. The interesting failure mode is BM25 returning only oil-majors-as-renewables headlines and missing Tesla-driven demand-pivot pieces.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_oil_results_bank_credit_outlook",
+    "nombre": "Oil majors quarterly results and bank credit outlook",
+    "query_text": "oil majors earnings cash flow bank credit downgrade",
+    "qids_empresas": [
+      "Q156238",
+      "Q319642",
+      "Q193326",
+      "Q192314"
+    ],
+    "query_terms": [
+      "earnings",
+      "cash flow",
+      "credit rating",
+      "downgrade",
+      "buyback"
+    ],
+    "benchmark_note": "Cross oil×banking: Exxon and Chevron quarterly results read by Goldman Sachs and JPMorgan analysts. Tests whether graph reaches sell-side bank coverage from oil-major seeds via P127/P749 (analyst-coverage / underwriter relations). Density 63.",
+    "category": "oil_finance",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Bridges petroleum-industry seeds with investment-bank coverage. Vector retrieval will catch obvious 'Goldman cuts Chevron' headlines; graph should additionally surface bank-research articles that mention the macro and the bank but not the specific oil major.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "simple_basel_capital_requirements",
+    "nombre": "Simple Basel III capital requirements US banks",
+    "query_text": "basel iii endgame capital requirements goldman jpmorgan",
+    "qids_empresas": [
+      "Q193326",
+      "Q192314"
+    ],
+    "query_terms": [
+      "basel",
+      "endgame",
+      "capital requirements",
+      "tier 1",
+      "stress test"
+    ],
+    "benchmark_note": "Direct lexical query — 'Basel III endgame' is a fixed proper-noun phrase only banking-regulation pieces use. Sanity check that BM25 still wins on jargon-heavy single-sector queries even after the multi-sector expansion. Density 41 (38 in banking sector).",
+    "category": "banking_regulation",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_megacap_capex_banking_exposure",
+    "nombre": "Megacap AI capex and bank syndicated lending exposure",
+    "query_text": "megacap ai capex syndicated loans bank exposure data center",
+    "qids_empresas": [
+      "Q193326",
+      "Q487907",
+      "Q182477",
+      "Q2283"
+    ],
+    "query_terms": [
+      "capex",
+      "syndicated loan",
+      "ai infrastructure",
+      "exposure",
+      "leverage"
+    ],
+    "benchmark_note": "Cross banking×semi: Goldman/BofA financing exposure to Microsoft/Nvidia AI data-center buildout. Probes whether the graph crosses sector boundaries via P127 ownership / P749 parent-org / P512 academic relationships even when a banking-side article never mentions Nvidia by name. Density 313 (highest of the new batch).",
+    "category": "banking_ai_exposure",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "The marquee cross-sector multihop case for the GraphRAG narrative: a banking-coverage article about syndicated-loan concentration should be retrievable starting from an Nvidia/Microsoft seed even though banks rarely name the borrower in the lede.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_china_chip_export_bank_risk",
+    "nombre": "China chip export controls and bank deal risk",
+    "query_text": "china export controls chips tsmc bank advisory deal risk",
+    "qids_empresas": [
+      "Q193326",
+      "Q192314",
+      "Q713418",
+      "Q148"
+    ],
+    "query_terms": [
+      "export controls",
+      "tsmc",
+      "china",
+      "advisory",
+      "deal risk"
+    ],
+    "benchmark_note": "Cross banking×semi×geo. Bank advisory desks reacting to the US-China chip export rules; bridges Goldman/JPM with TSMC and China geography. Density 301.",
+    "category": "regulation_cross",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Tests cross-sector expansion through P17 country=China and P452 industry=semiconductor manufacturing. Articles about bank advisory views on chip-export rules often name only one of {Goldman, JPM, TSMC} — graph should pull the missing pieces.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_rate_policy_megacap_credit",
+    "nombre": "Rate policy and megacap credit pricing",
+    "query_text": "fed rate cuts megacap credit spread investment grade tech",
+    "qids_empresas": [
+      "Q192314",
+      "Q334204",
+      "Q2283",
+      "Q312"
+    ],
+    "query_terms": [
+      "fed",
+      "rate cut",
+      "credit spread",
+      "investment grade",
+      "tech"
+    ],
+    "benchmark_note": "Cross banking×semi/tech. Rate environment effect on Microsoft/Apple credit issuance, with JPM/Morgan Stanley as bookrunner-side seeds. Density 154.",
+    "category": "macro_credit",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Vector and BM25 split on this one: vector picks up the macro narrative even with a tech-issuer seed; graph should chain bookrunner→issuer relationships through P127 underwriter relations.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "simple_glp1_obesity_drug_pipeline",
+    "nombre": "Simple GLP-1 obesity drug pipeline Lilly Novo",
+    "query_text": "glp-1 obesity tirzepatide semaglutide eli lilly novo nordisk",
+    "qids_empresas": [
+      "Q43896148",
+      "Q818846"
+    ],
+    "query_terms": [
+      "glp-1",
+      "tirzepatide",
+      "semaglutide",
+      "obesity",
+      "wegovy",
+      "zepbound"
+    ],
+    "benchmark_note": "Direct pharma query — 'tirzepatide'/'semaglutide'/'wegovy' are unique to the Lilly–Novo duopoly. BM25 sanity check on pharma terminology after the multi-sector expansion. Density 21 (18 in pharma sector).",
+    "category": "pharma_pipeline",
+    "kind": "simple",
+    "profile": "bm25",
+    "expected_hop_distance": 0,
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "indirect_pharma_ai_drug_discovery",
+    "nombre": "AI-assisted drug discovery pharma compute partnerships",
+    "query_text": "pharma ai drug discovery compute partnership deal",
+    "qids_empresas": [
+      "Q731938",
+      "Q206921",
+      "Q2283",
+      "Q182477"
+    ],
+    "query_terms": [
+      "ai drug discovery",
+      "compute",
+      "partnership",
+      "deal",
+      "collaboration"
+    ],
+    "required_terms": [
+      "compute",
+      "partnership"
+    ],
+    "benchmark_note": "Cross pharma×semi/AI: AstraZeneca/Pfizer compute partnerships with Microsoft/Nvidia for AI drug discovery. Tests whether graph traversal reaches AI-platform seeds from pharma seeds via P127 partnership/parent-org. Density 285 — but the raw count is inflated by tangential AI-in-pharma explainers, so this query tightens grading via `required_terms` (`compute`, `partnership`); the LLM judge should treat hits without those concepts as not-relevant. Effective density after filter expected ~80–120; this is documented intentionally so the post-judge counts are interpretable.",
+    "category": "pharma_ai",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "A clean GraphRAG advantage candidate: BM25 will return generic 'AI in pharma' explainers; graph should surface the specific Pfizer↔Nvidia / AstraZeneca↔Microsoft compute deals via P127 edges.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_pharma_drug_pricing_regulation",
+    "nombre": "Pharma drug pricing IRA regulation pressure",
+    "query_text": "drug pricing ira medicare negotiation pharma majors",
+    "qids_empresas": [
+      "Q43896148",
+      "Q17081612",
+      "Q206921"
+    ],
+    "query_terms": [
+      "drug pricing",
+      "medicare",
+      "ira",
+      "negotiation",
+      "list price"
+    ],
+    "benchmark_note": "Indirect pharma+regulation: IRA price-negotiation impact on Lilly/Moderna/Pfizer. Tests P31=pharmaceutical-company peer expansion plus regulation-keyword ranking. Density 36.",
+    "category": "pharma_regulation",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 1,
+    "graph_test_rationale": "P452 industry-peer expansion across pharma seeds; mixed profile because the policy-keyword half (Medicare, IRA) is what BM25 ranks well.",
+    "domain": "semi"
+  },
+  {
+    "consulta_id": "multihop_china_ev_subsidies_global_competition",
+    "nombre": "China EV subsidies and global automotive competition",
+    "query_text": "china ev subsidies global tesla automotive competition price war",
+    "qids_empresas": [
+      "Q478214",
+      "Q148"
+    ],
+    "query_terms": [
+      "ev",
+      "subsidies",
+      "price war",
+      "byd",
+      "tesla",
+      "china"
+    ],
+    "benchmark_note": "Multihop auto×geo: Tesla → China → EV subsidies. Includes BYD/NIO mentions via lexical terms even where those QIDs are absent from the linker (BYD has no Wikidata seed in the current corpus). Density 240.",
+    "category": "automotive_geopolitics",
+    "kind": "multihop",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Tests whether the graph chains Tesla → P17 country=China → policy/regulation nodes, surfacing subsidy and tariff articles where Tesla is named only once or not at all.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_tesla_robotaxi_autonomy_silicon",
+    "nombre": "Tesla robotaxi autonomy silicon dependencies",
+    "query_text": "tesla robotaxi full self driving autonomy nvidia compute",
+    "qids_empresas": [
+      "Q478214",
+      "Q317521",
+      "Q182477"
+    ],
+    "query_terms": [
+      "robotaxi",
+      "fsd",
+      "autonomy",
+      "compute",
+      "dojo",
+      "nvidia"
+    ],
+    "benchmark_note": "Cross auto×semi: Tesla autonomy stack and its compute dependencies; Elon Musk as a personal-influence node, Nvidia as the silicon competitor. Tests P127 supplier/partner traversal from Tesla to Nvidia and P108 employer for Musk. Density 329.",
+    "category": "automotive_ai",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Person-as-node test: from Q317521 (Musk) the graph should reach articles about both Tesla's Dojo and Nvidia's automotive chips via P108/P127 chains.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_auto_tariffs_supply_chain",
+    "nombre": "Auto tariffs and US-China supply chain pressure",
+    "query_text": "auto tariffs china us supply chain ev imports",
+    "qids_empresas": [
+      "Q478214",
+      "Q148",
+      "Q30"
+    ],
+    "query_terms": [
+      "tariff",
+      "supply chain",
+      "import",
+      "ev",
+      "china",
+      "section 232"
+    ],
+    "benchmark_note": "Cross auto×geo: tariff regime impact on auto supply chains; bridges Tesla, China, and US. Density 276.",
+    "category": "tariffs_trade",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "P17 country expansion plus P452 industry=automotive peer-discovery. Mixed profile because tariff/section-232 keywords reward BM25 too.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_ev_battery_china_supply",
+    "nombre": "EV battery supply chain China dominance",
+    "query_text": "ev battery supply chain china catl lithium tesla",
+    "qids_empresas": [
+      "Q478214",
+      "Q148",
+      "Q99529212"
+    ],
+    "query_terms": [
+      "battery",
+      "lithium",
+      "catl",
+      "ev",
+      "supply chain",
+      "china"
+    ],
+    "benchmark_note": "Cross auto×geo×industry: focus on the upstream battery-supply leg rather than the finished-vehicle market in #12. Anchored on Tesla, China, and battery-industry (Q99529212, the only battery-related Wikidata seed currently in nodes.csv — CATL Q239756 is not present). Density 811 (198 within automotive). The third anchor differentiates this query from #12 at retrieval time: graph expansion through Q99529212 should pull supply-side pieces that vehicle-competition queries miss.",
+    "category": "automotive_supply",
+    "kind": "indirect",
+    "profile": "mixed",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Q478214 + Q148 alone overlap with #12; adding Q99529212 (battery industry, P452 industry node) lets the graph branch into upstream supply through industry-peer expansion, separating the supply theme from the competition theme. Validates that GraphRAG-style retrievers can disambiguate two overlapping seed sets via a third orthogonal node.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "multihop_lockheed_iran_patriot_demand",
+    "nombre": "Lockheed Patriot demand from Iran corridor tension",
+    "query_text": "lockheed martin patriot iran middle east strait of hormuz demand",
+    "qids_empresas": [
+      "Q7240",
+      "Q339025",
+      "Q794",
+      "Q79883"
+    ],
+    "query_terms": [
+      "lockheed",
+      "patriot",
+      "iran",
+      "middle east",
+      "missile defense"
+    ],
+    "benchmark_note": "Multihop defence×geo×oil: Lockheed Martin → MIM-104 Patriot → Iran → Strait of Hormuz. The most ambitious multi-edge chain in the new batch — bridges a corporate seed, a weapon-system node, a state actor, and a geographic chokepoint. Density 113. Caveat for evaluation: declared expected_hop_distance=3 exceeds graphrag_qa locked config (k_hop=2), so this query is structurally undersampled by the canonical retriever unless Phase 5.2 ablates k_hop=3 specifically. The LLM judge and the per-category breakdown in Phase 5.1 should flag results here as 'k_hop-truncated' rather than treating low recall as a quality signal.",
+    "category": "defence_geopolitics",
+    "kind": "multihop",
+    "profile": "graph",
+    "expected_hop_distance": 3,
+    "graph_test_rationale": "Tests P176 manufacturer (Lockheed→Patriot), P137 operator (Patriot→Iran-adjacent allies), and P706 located-in (Hormuz). The hop_distance=3 here is the deepest in the v2 benchmark — a stress test for graphrag_qa k_hop=2/3 selection. With k_hop locked at 2, expect Lockheed↔Patriot and Iran↔Hormuz to resolve cleanly but the full A→B→C→D chain to be partially unreachable; the value of including this query is precisely to motivate the k_hop=3 ablation in §5.2.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_taiwan_chip_defence_dependency",
+    "nombre": "Taiwan chip dependency for defence systems",
+    "query_text": "taiwan chip defence weapon systems tsmc supply risk",
+    "qids_empresas": [
+      "Q713418",
+      "Q865",
+      "Q7240"
+    ],
+    "query_terms": [
+      "taiwan",
+      "chip",
+      "defence",
+      "weapon systems",
+      "tsmc",
+      "supply"
+    ],
+    "benchmark_note": "Cross defence×semi×geo: Taiwan/TSMC strategic chip supply for US defence platforms (Lockheed). Tests whether the graph bridges semiconductor and defence sectors via P17 country=Taiwan as the pivot. Density 152.",
+    "category": "defence_semi",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "Marquee cross-sector test: BM25 will retrieve generic 'Taiwan chip risk' explainers, graph should additionally pull defence-platform articles that name only Lockheed or only TSMC.",
+    "domain": "cross"
+  },
+  {
+    "consulta_id": "indirect_defence_spending_geopolitics_pivot",
+    "nombre": "Defence spending pivot from Russia-Ukraine to Indo-Pacific",
+    "query_text": "defence spending russia ukraine indo pacific pivot lockheed northrop",
+    "qids_empresas": [
+      "Q7240",
+      "Q329953",
+      "Q159",
+      "Q212"
+    ],
+    "query_terms": [
+      "defence spending",
+      "russia",
+      "ukraine",
+      "indo-pacific",
+      "pivot"
+    ],
+    "benchmark_note": "Cross defence×geo: defence-budget reallocation between European (Russia-Ukraine) and Indo-Pacific theatres, with Lockheed and Northrop Grumman as primes. Density 31 — at the lower end but comfortably above the threshold.",
+    "category": "defence_spending",
+    "kind": "indirect",
+    "profile": "graph",
+    "expected_hop_distance": 2,
+    "graph_test_rationale": "P452 industry=defence peer expansion across the primes plus P17 country expansion across geography. Probes whether graph picks up Northrop-only Indo-Pacific pieces from a Lockheed+Russia seed.",
+    "domain": "cross"
+  }
+]

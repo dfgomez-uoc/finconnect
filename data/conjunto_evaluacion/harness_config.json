@@ -1,0 +1,16 @@
+{
+  "description": "Frozen evaluation harness config for FinConnect. Any change here is a deliberate methodology change and should be called out in the memoria.",
+  "provider": "fastembed",
+  "top_k": 10,
+  "max_hops": 3,
+  "hybrid_depth": 30,
+  "hybrid_rrf_k": 60,
+  "audit_size": 5,
+  "metric_thresholds": [2, 1],
+  "headline_threshold": 2,
+  "bidirectional_relations": [
+    "foundry_supplier_of",
+    "located_in",
+    "technology_supplier_of"
+  ]
+}

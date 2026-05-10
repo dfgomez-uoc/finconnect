@@ -1,0 +1,8 @@
+{
+  "dataset_name": "article_embeddings_fastembed",
+  "provider": "fastembed",
+  "rows": 3815,
+  "dimension": 384,
+  "source_dataset": "data/noticias/procesadas/noticias_normalizadas_filtered.csv",
+  "language_filter": "en"
+}

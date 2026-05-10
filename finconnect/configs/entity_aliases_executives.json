@@ -1,0 +1,130 @@
+{
+  "version": "entity-aliases-executives-v1",
+  "description": "CEOs harvested via Wikidata P169 and corpus-anchored against the normalized FinConnect corpus. Each CEO is attached to the QID of the employing company so name mentions resolve back to the company node, not a standalone person node.",
+  "aliases": {
+    "Q3884": [
+      {
+        "text": "Jeff Bezos",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q312556"
+      },
+      {
+        "text": "Andy Jassy",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q41812531"
+      }
+    ],
+    "Q312": [
+      {
+        "text": "Tim Cook",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q265852"
+      }
+    ],
+    "Q487907": [
+      {
+        "text": "Brian Moynihan",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q912811"
+      }
+    ],
+    "Q319642": [
+      {
+        "text": "Mike Wirth",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q48562446"
+      }
+    ],
+    "Q673231": [
+      {
+        "text": "Jim Ratcliffe",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q1440023"
+      }
+    ],
+    "Q192314": [
+      {
+        "text": "Jamie Dimon",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q922169"
+      }
+    ],
+    "Q380": [
+      {
+        "text": "Mark Zuckerberg",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q36215"
+      }
+    ],
+    "Q2283": [
+      {
+        "text": "Satya Nadella",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q7426870"
+      }
+    ],
+    "Q182477": [
+      {
+        "text": "Jensen Huang",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q305177"
+      }
+    ],
+    "Q21708200": [
+      {
+        "text": "Sam Altman",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q7407093"
+      }
+    ],
+    "Q154950": [
+      {
+        "text": "Wael Sawan",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q113988833"
+      }
+    ],
+    "Q478214": [
+      {
+        "text": "Elon Musk",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q317521"
+      }
+    ],
+    "Q174769": [
+      {
+        "text": "Scott Kirby",
+        "alias_priority": 70,
+        "requires_context": true,
+        "source": "wikidata-p169-2026-04",
+        "ceo_qid": "Q21072926"
+      }
+    ]
+  }
+}

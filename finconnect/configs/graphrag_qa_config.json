@@ -1,0 +1,11 @@
+{
+  "n_edge": 3,
+  "k_hop": 2,
+  "alpha": 0.2,
+  "beta": 0.2,
+  "gamma": 0.6,
+  "structural_decay": 0.5,
+  "aggregation": "logsumexp",
+  "entity_score_normalization": "sqrt_degree",
+  "policy_id": "graphrag-qa-locked-v2"
+}

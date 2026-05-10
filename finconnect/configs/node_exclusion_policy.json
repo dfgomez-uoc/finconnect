@@ -1,0 +1,272 @@
+{
+  "policy_id": "node-exclusion-policy-v1-subtier1",
+  "policy_version": "2026-04-29",
+  "rationale": "Sub-tier-1: drop only nodes that are unambiguously artifacts of URL or headline parsing. This covers news-aggregator brands (Bing News, Google News, MSN regional variants, Souq.com), Google product variants extracted from boilerplate, and the spurious 'Memory Net' catalogue matches. Other categories (unresolved-label QIDs, generic single-word concepts, abstract industry or sector hubs) are not removed from the graph; they are handled at retrieval time by the degree-based normalisation in graphrag_qa scoring.",
+  "criteria": {
+    "qid_blocklist": [
+      {
+        "qid": "Q1198691",
+        "label": "Google Finance",
+        "reason_class": "google_product_variant",
+        "reason": "platform name leaked from article-source attribution; not a tradable or relational entity",
+        "evidence": {"mention_count": 1756, "node_family": "technology"}
+      },
+      {
+        "qid": "Q2878637",
+        "label": "Bing News",
+        "reason_class": "news_aggregator_artifact",
+        "reason": "news-aggregator brand extracted from URL/headline parsing; not an economic agent",
+        "evidence": {"mention_count": 1256, "node_family": "industry"}
+      },
+      {
+        "qid": "Q12020",
+        "label": "Google News",
+        "reason_class": "news_aggregator_artifact",
+        "reason": "news-aggregator brand; same rationale as Bing News",
+        "evidence": {"mention_count": 945, "node_family": "industry"}
+      },
+      {
+        "qid": "Q22688437",
+        "label": "Souq.com",
+        "reason_class": "news_aggregator_artifact",
+        "reason": "ecommerce-site domain mentioned as news-source artifact (URL boilerplate); listed under news_aggregator_artifact because the underlying mechanism is identical",
+        "evidence": {"mention_count": 515, "node_family": "technology"}
+      },
+      {
+        "qid": "Q6717831",
+        "label": "MSN China",
+        "reason_class": "news_aggregator_artifact",
+        "reason": "MSN regional news-aggregator variant; same rationale as Bing News",
+        "evidence": {"mention_count": 353, "node_family": "technology"}
+      },
+      {
+        "qid": "Q476786",
+        "label": "Google Buzz",
+        "reason_class": "google_product_variant",
+        "reason": "defunct Google product extracted from URL/social boilerplate; not an active agent",
+        "evidence": {"mention_count": 747, "node_family": "technology"}
+      },
+      {
+        "qid": "Q847115",
+        "label": "Google Trends",
+        "reason_class": "google_product_variant",
+        "reason": "Google product extracted from URL boilerplate; not an economic agent",
+        "evidence": {"mention_count": 687, "node_family": "technology"}
+      },
+      {
+        "qid": "Q220577",
+        "label": "Google Analytics",
+        "reason_class": "google_product_variant",
+        "reason": "Google product extracted from tracking-tag URLs; not an economic agent",
+        "evidence": {"mention_count": 417, "node_family": "technology"}
+      },
+      {
+        "qid": "Q2067785",
+        "label": "Google Alerts",
+        "reason_class": "google_product_variant",
+        "reason": "Google product extracted from URL boilerplate; not an economic agent",
+        "evidence": {"mention_count": 334, "node_family": "technology"}
+      },
+      {
+        "qid": "Q1537691",
+        "label": "Google Optimize",
+        "reason_class": "google_product_variant",
+        "reason": "Google product extracted from tracking-tag URLs; not an economic agent",
+        "evidence": {"mention_count": 285, "node_family": "technology"}
+      },
+      {
+        "qid": "Q356",
+        "label": "Google+",
+        "reason_class": "google_product_variant",
+        "reason": "defunct Google social product; URL boilerplate artifact",
+        "evidence": {"mention_count": 692, "node_family": "technology"}
+      },
+      {
+        "qid": "Q776845",
+        "label": "FeedBurner",
+        "reason_class": "google_product_variant",
+        "reason": "Google RSS-syndication product; URL boilerplate artifact",
+        "evidence": {"mention_count": 610, "node_family": "technology"}
+      },
+      {
+        "qid": "Q431241",
+        "label": "Google Labs",
+        "reason_class": "google_product_variant",
+        "reason": "defunct Google sandbox product; URL boilerplate artifact",
+        "evidence": {"mention_count": 221, "node_family": "technology"}
+      },
+      {
+        "qid": "Q5570493",
+        "label": "Global Memory Net",
+        "reason_class": "catalogue_artifact",
+        "reason": "spurious match — generic phrase mistakenly linked to a Library-of-Congress catalogue entity, not an economic agent",
+        "evidence": {"mention_count": 576, "node_family": "technology"}
+      },
+      {
+        "qid": "Q8035812",
+        "label": "World Heritage Memory Net",
+        "reason_class": "catalogue_artifact",
+        "reason": "same family as Global Memory Net — UNESCO catalogue entity wrongly linked to generic phrasing",
+        "evidence": {"mention_count": 161, "node_family": "technology"}
+      }
+    ],
+    "label_pattern_blocklist": [
+      {
+        "pattern": "^MSN .+",
+        "reason_class": "news_aggregator_artifact",
+        "reason": "MSN regional/product variants — Microsoft news-aggregator artifacts (e.g. MSN Groups, MSN Music, MSN China)"
+      },
+      {
+        "pattern": "^Bing .+",
+        "reason_class": "news_aggregator_artifact",
+        "reason": "Bing product variants — Microsoft search/aggregator artifacts (e.g. Bing News, Bing Health)"
+      },
+      {
+        "pattern": "^Google (Buzz|Trends|News|Finance|Analytics|Alerts|Optimize|Labs|Mars|Sites|Drive|Maps|Earth|Scholar|Shopping|Health|Mail|Mobile|Pages|Catalogs|Code|Reader|Wave|Now|Video|Toolbar|Voice|Apps|Latitude|Goggles|Talk|Photos|Hangouts|Allo|Duo|Keep|Forms|Translate|Books|Patents|Image Search|Image Labeler|Knol|Wallet|Pay|Currents|Currents Magazines|Chrome|Plus)$",
+        "reason_class": "google_product_variant",
+        "reason": "Google product line — extracted from URL/footer boilerplate, not the parent company Alphabet/Google"
+      },
+      {
+        "pattern": "^Google\\+$",
+        "reason_class": "google_product_variant",
+        "reason": "Google+ defunct social product; URL boilerplate artifact"
+      }
+    ],
+    "abstract_class_qids": []
+  },
+  "expected_node_drop_pct": "1-3%",
+  "expected_edge_drop_pct": "3-9%",
+  "expected_metric_direction": "graphrag and graphrag_qa nDCG@10 should rise or stay flat (acceptance: Δ ≥ -0.005); vector and bm25 unchanged; graphrag unjudged_at_10_total should not drift more than +5 vs baseline post-reconcile",
+  "deferred_to_session_04": {
+    "rationale": "Each entry below was a candidate for sesion 03 exclusion but is held back because the right treatment is degree-based deprioritization or scoring rebalancing, not graph removal. Sesion 04 will apply the indicated treatment per reason_class: 'embedding_bridge_suspect' / 'unresolved_label' / 'generic_concept_suspect' → entity_score / sqrt(degree) (or log_idf) in graphrag_qa scoring; 'abstract_industry_hub' → same family of degree-deprioritization; 'domain_artifact_suspect' → re-evaluate alongside news-aggregator family in sesion 04 once the abstract-industry treatment is in place.",
+    "qids": [
+      {"qid": "Q14799884", "label": "Q14799884",  "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases, only embedding-cosine matches; cannot be queried by name but may act as embedding bridge between in-domain entities",
+        "evidence": {"mention_count": 1698, "node_family": "technology"}
+      },
+      {"qid": "Q7854718",  "label": "Q7854718",   "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases; embedding-only matches",
+        "evidence": {"mention_count": 1600, "node_family": "technology"}
+      },
+      {"qid": "Q48817537", "label": "Q48817537",  "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases; embedding-only matches",
+        "evidence": {"mention_count": 808,  "node_family": "technology"}
+      },
+      {"qid": "Q364",      "label": "Q364",       "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases; embedding-only matches",
+        "evidence": {"mention_count": 604,  "node_family": "technology"}
+      },
+      {"qid": "Q40984",    "label": "Q40984",     "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases; embedding-only matches",
+        "evidence": {"mention_count": 555,  "node_family": "technology"}
+      },
+      {"qid": "Q9334",     "label": "Q9334",      "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases; embedding-only matches",
+        "evidence": {"mention_count": 521,  "node_family": "technology"}
+      },
+      {"qid": "Q12013",    "label": "Q12013",     "reason_class": "unresolved_label",
+        "reason": "label==qid, alias 'Where 2 Technologies' is the historical pre-Google-Maps shell; not a current agent but may act as bridge",
+        "evidence": {"mention_count": 453,  "node_family": "technology"}
+      },
+      {"qid": "Q4740860",  "label": "Q4740860",   "reason_class": "unresolved_label",
+        "reason": "label==qid, no aliases; embedding-only matches",
+        "evidence": {"mention_count": 167,  "node_family": "technology"}
+      },
+      {"qid": "Q866",      "label": "YouTube",    "reason_class": "unresolved_label",
+        "reason": "label==qid in nodes.csv (alias-only), matches via youtube.com URL attribution; legitimate platform with possible bridging role",
+        "evidence": {"mention_count": 486,  "node_family": "technology"}
+      },
+      {"qid": "Q3903488",  "label": "Hotmail/Outlook.com", "reason_class": "unresolved_label",
+        "reason": "Microsoft email-product variants matched via URL aliases; node label never resolved (label==qid)",
+        "evidence": {"mention_count": 856,  "node_family": "technology"}
+      },
+      {"qid": "Q9340",     "label": "Drive",      "reason_class": "generic_concept_suspect",
+        "reason": "single-word generic concept matched as 'drive'; node never resolved beyond the bare label",
+        "evidence": {"mention_count": 11,   "node_family": "unknown"}
+      },
+      {"qid": "Q22687",    "label": "bank",       "reason_class": "generic_concept_suspect",
+        "reason": "abstract single-word concept; node_family=unknown with mention_count > 50 — likely embedding bridge between bank-family articles",
+        "evidence": {"mention_count": 111,  "node_family": "unknown"}
+      },
+      {"qid": "Q4830453",  "label": "Business",   "reason_class": "generic_concept_suspect",
+        "reason": "abstract instance-of class root inherited from P31; high degree (123) as Wikidata superclass, not an entity",
+        "evidence": {"degree": 123, "node_family": "unknown"}
+      },
+      {"qid": "Q891723",   "label": "public company", "reason_class": "generic_concept_suspect",
+        "reason": "abstract instance-of class root inherited from P31; high degree (119)",
+        "evidence": {"degree": 119, "node_family": "unknown"}
+      },
+      {"qid": "Q56557504", "label": "city of Iran", "reason_class": "generic_concept_suspect",
+        "reason": "node_family=unknown with mention_count>50; ambiguous geographic concept — likely embedding bridge for Iran-related articles",
+        "evidence": {"mention_count": 144, "node_family": "unknown"}
+      },
+      {"qid": "Q79883",    "label": "Strait of Hormuz", "reason_class": "embedding_bridge_suspect",
+        "reason": "real geographic entity but classified node_family=unknown with 59 mentions; deferred per sesion 03 protocol on unknown-family hubs > 50 mentions; legitimate place, may stay in scoring with degree weighting",
+        "evidence": {"mention_count": 59,  "node_family": "unknown"}
+      },
+      {"qid": "Q223142",   "label": "Box Office Mojo", "reason_class": "domain_artifact_suspect",
+        "reason": "boxofficemojo.com domain artifact; analogous to Souq.com but not strictly news-aggregator; deferred until sesion 04 handles this artifact family alongside others",
+        "evidence": {"mention_count": 287, "node_family": "technology"}
+      },
+      {"qid": "Q57774188", "label": "financial sector",        "reason_class": "abstract_industry_hub", "reason": "abstract sector category; sesion 03 first-pass measurement showed it acts as legitimate aggregator hub for in-sector articles",
+        "evidence": {"mention_count": 1738, "node_family": "industry"}
+      },
+      {"qid": "Q2986369",  "label": "semiconductor industry",  "reason_class": "abstract_industry_hub", "reason": "abstract industry category; aggregator hub",
+        "evidence": {"mention_count": 1361, "node_family": "industry"}
+      },
+      {"qid": "Q806718",   "label": "economics of banking",    "reason_class": "abstract_industry_hub", "reason": "abstract academic-discipline label; aggregator hub for banking articles",
+        "evidence": {"mention_count": 897,  "node_family": "industry"}
+      },
+      {"qid": "Q4234985",  "label": "space-based economy",     "reason_class": "abstract_industry_hub", "reason": "abstract economic-domain label; aggregator hub",
+        "evidence": {"mention_count": 790,  "node_family": "industry"}
+      },
+      {"qid": "Q99529212", "label": "battery industry",        "reason_class": "abstract_industry_hub", "reason": "abstract industry category; aggregator hub",
+        "evidence": {"mention_count": 662,  "node_family": "industry"}
+      },
+      {"qid": "Q12303494", "label": "biotechnology industry",  "reason_class": "abstract_industry_hub", "reason": "abstract industry category; aggregator hub",
+        "evidence": {"mention_count": 633,  "node_family": "industry"}
+      },
+      {"qid": "Q11661",    "label": "information technology",  "reason_class": "abstract_industry_hub", "reason": "abstract umbrella category; aggregator hub",
+        "evidence": {"mention_count": 560,  "node_family": "technology"}
+      },
+      {"qid": "Q1326885",  "label": "electrical industry",     "reason_class": "abstract_industry_hub", "reason": "abstract industry category; aggregator hub",
+        "evidence": {"mention_count": 557,  "node_family": "industry"}
+      },
+      {"qid": "Q1349660",  "label": "extraction of petroleum", "reason_class": "abstract_industry_hub", "reason": "abstract activity category; aggregator hub",
+        "evidence": {"mention_count": 459,  "node_family": "industry"}
+      },
+      {"qid": "Q21328659", "label": "gas industry",            "reason_class": "abstract_industry_hub", "reason": "abstract industry category; aggregator hub",
+        "evidence": {"mention_count": 420,  "node_family": "industry"}
+      },
+      {"qid": "Q3406654",  "label": "steel industry",          "reason_class": "abstract_industry_hub", "reason": "abstract industry category; aggregator hub",
+        "evidence": {"mention_count": 356,  "node_family": "industry"}
+      },
+      {"qid": "Q11016",    "label": "technology",              "reason_class": "abstract_industry_hub", "reason": "top-level abstract umbrella category",
+        "evidence": {"mention_count": 342,  "node_family": "industry"}
+      },
+      {"qid": "Q1153767",  "label": "platform as a service",   "reason_class": "abstract_industry_hub", "reason": "abstract product-category label; aggregator hub",
+        "evidence": {"mention_count": 308,  "node_family": "industry"}
+      },
+      {"qid": "Q174165",   "label": "innovation",              "reason_class": "abstract_industry_hub", "reason": "abstract single-word concept; embedding-only matches but acts as aggregator",
+        "evidence": {"mention_count": 263,  "node_family": "technology"}
+      }
+    ]
+  },
+  "deferred_candidates_other": [
+    {
+      "qid": "Q213660",
+      "label": "LinkedIn",
+      "reason": "borderline — owned by Microsoft and a real platform, but most mentions in this corpus come from URL boilerplate; keep for now and revisit if it is still a hub after sesion 04"
+    },
+    {
+      "qid": "Q22656",
+      "label": "petroleum",
+      "reason": "real commodity (material family), economic meaning is plausible; keep until the abstract-class deprioritization is in place"
+    },
+    {
+      "qid": "Q219136",
+      "label": "Outlook.com",
+      "reason": "Microsoft product extracted from URL aliases; keep for now since the Q3903488 Hotmail/Outlook node already covers the bulk of the mentions"
+    }
+  ]
+}

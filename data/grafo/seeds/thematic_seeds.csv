@@ -1,0 +1,238 @@
+theme_id,category,qid,label,matched_alias,corpus_match_count,discovery_method,industry_qid,industry_label,industry_property,industry_search_query,alias_priority,wikidata_description
+geopolitics_oil_iran,geopolitics_oil,Q859510,Middle East Airlines - Air Liban,Middle East,89,heuristic_corpus,,,,,,
+geopolitics_oil_iran,geopolitics_oil,Q277115,Showa Shell Sekiyu,Shell,31,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,2.0,Japanese oil wholesaler
+geopolitics_oil_iran,geopolitics_oil,Q154950,Shell,Shell,31,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,British multinational oil and gas company
+geopolitics_oil_iran,geopolitics_oil,Q908931,Reliance Industries Limited,Reliance,24,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,2.0,Indian company
+geopolitics_oil_iran,geopolitics_oil,Q1330390,Big Oil,Big Oil,18,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,"group of the world’s largest private oil and gas companies, from 6 to 10"
+geopolitics_oil_iran,geopolitics_oil,Q319642,Chevron Corporation,Chevron,16,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,American multinational energy corporation
+geopolitics_oil_iran,geopolitics_oil,Q156238,ExxonMobil,ExxonMobil,16,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,American multinational oil and gas corporation
+geopolitics_oil_iran,geopolitics_oil,Q154037,TotalEnergies,TotalEnergies,14,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,French multinational energy and petroleum company
+geopolitics_oil_iran,geopolitics_oil,Q130556185,White House,White House,14,heuristic_corpus,,,,,,
+geopolitics_oil_iran,geopolitics_oil,Q214763,ConocoPhillips,ConocoPhillips,10,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,American oil and gas company
+geopolitics_oil_iran,geopolitics_oil,Q673231,Ineos,Ineos,2,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,privately owned multinational chemicals company
+geopolitics_oil_iran,geopolitics_oil,Q679322,Saudi Aramco,Saudi Aramco,2,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,Saudi Arabian state-owned petroleum company
+geopolitics_oil_iran,geopolitics_oil,Q210047,Petrobras,Petrobras,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,Brazilian multinational oil and gas corporation
+geopolitics_oil_iran,geopolitics_oil,Q128577,ENEOS Holdings,ENEOS,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,Japanese petroleum company
+geopolitics_oil_iran,geopolitics_oil,Q329347,Lukoil,Lukoil,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,Russian oil company
+geopolitics_oil_iran,geopolitics_oil,Q718194,PDVSA,PDVSA,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,Venezuelan government-owned oil company
+geopolitics_oil_iran,geopolitics_oil,Q795933,BG Group,BG Group,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,UK energy company (1997-2016)
+geopolitics_oil_iran,geopolitics_oil,Q1283291,Valero Energy,Valero Energy,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,American petroleum company
+geopolitics_oil_iran,geopolitics_oil,Q905998,Sasol,Sasol,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,South African energy and chemical company
+geopolitics_oil_iran,geopolitics_oil,Q846914,Santos,Santos,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,0.0,company
+geopolitics_oil_iran,geopolitics_oil,Q915496,John Wood Group plc,Wood Group,1,industry_sparql,Q862571,petroleum industry,P452,oil and gas industry,1.0,British multinational engineering and consulting business
+geopolitics_middle_east_energy,geopolitics_oil,Q859510,Middle East Airlines - Air Liban,Middle East,573,heuristic_corpus,,,,,,
+geopolitics_middle_east_energy,geopolitics_oil,Q130556185,White House,White House,254,heuristic_corpus,,,,,,
+geopolitics_middle_east_energy,geopolitics_oil,Q679322,Saudi Aramco,Saudi Arabia,138,heuristic_corpus,,,,,,
+geopolitics_middle_east_energy,geopolitics_oil,Q183231,Bank of England,Bank of England,105,heuristic_corpus,,,,,,
+geopolitics_middle_east_energy,geopolitics_oil,Q1341478,energy company,energy company,42,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,company in the energy field
+geopolitics_middle_east_energy,geopolitics_oil,Q243278,Rolls-Royce,Rolls-Royce,18,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,British multinational public holding company
+geopolitics_middle_east_energy,geopolitics_oil,Q154037,TotalEnergies,TotalEnergies,10,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,French multinational energy and petroleum company
+geopolitics_middle_east_energy,geopolitics_oil,Q511031,Norsk Hydro,Hydro,9,industry_sparql,Q2151621,energy industry,P452,energy industry,2.0,Norwegian aluminum and renewable energy company
+geopolitics_middle_east_energy,geopolitics_oil,Q938225,Energoatom,Energoatom,8,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,Ukrainian government-owned corporation
+geopolitics_middle_east_energy,geopolitics_oil,Q846914,Santos,Santos,6,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,company
+geopolitics_middle_east_energy,geopolitics_oil,Q2444610,Torrent Group,Torrent,6,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,Indian multinational conglomerate company
+geopolitics_middle_east_energy,geopolitics_oil,Q495830,British Energy,British Energy,5,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,company
+geopolitics_middle_east_energy,geopolitics_oil,Q1241260,Ørsted,Ørsted,3,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,"integrated energy company based in Fredericia, Denmark"
+geopolitics_middle_east_energy,geopolitics_oil,Q514140,Rosatom,Rosatom,2,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,Russian state corporation (a non-profit entity type) established in 2007
+geopolitics_middle_east_energy,geopolitics_oil,Q847931,Origin Energy,Origin Energy,2,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,"Australian energy company, selling gas and electricity supply"
+geopolitics_middle_east_energy,geopolitics_oil,Q1127536,Consolidated Edison,Con Edison,1,industry_sparql,Q2151621,energy industry,P452,energy industry,1.0,energy company in the United States
+geopolitics_middle_east_energy,geopolitics_oil,Q677464,Dominion Energy,Dominion Energy,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,company
+geopolitics_middle_east_energy,geopolitics_oil,Q327646,Enron,Enron,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,American energy company
+geopolitics_middle_east_energy,geopolitics_oil,Q3045865,EDF Energy,EDF Energy,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,energy company in the United Kingdom
+geopolitics_middle_east_energy,geopolitics_oil,Q1516108,TC Energy,TC Energy,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,company
+geopolitics_middle_east_energy,geopolitics_oil,Q1951366,public utility,utility industry,1,industry_sparql,Q2151621,energy industry,P452,energy industry,1.0,organization that maintains the infrastructure for a public service
+geopolitics_middle_east_energy,geopolitics_oil,Q1406826,WindEurope,WindEurope,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,professional association
+geopolitics_middle_east_energy,geopolitics_oil,Q1383669,Exelon,Exelon,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,energy company headquartered in Chicago
+geopolitics_middle_east_energy,geopolitics_oil,Q1360409,Essar Group,Essar Group,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,Indian multinational conglomerate
+geopolitics_middle_east_energy,geopolitics_oil,Q5206232,DTE Energy,DTE Energy,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,energy company based in Detroit
+geopolitics_middle_east_energy,geopolitics_oil,Q4162216,Energetický a průmyslový holding,Energetický a průmyslový holding,1,industry_sparql,Q2151621,energy industry,P452,energy industry,0.0,company in the Czech Republic
+defense_spending,defense,Q859510,Middle East Airlines - Air Liban,Middle East,316,heuristic_corpus,,,,,,
+defense_spending,defense,Q130556185,White House,White House,220,heuristic_corpus,,,,,,
+defense_spending,defense,Q21660550,Radar (ex-Communist),Radar,57,industry_sparql,Q16955053,defense industry,P452,defense industry,2.0,"Radioelectronic plant in Kyiv, Ukraine"
+defense_spending,defense,Q66,Boeing,Boeing,30,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,American global aerospace and defense corporation
+defense_spending,defense,Q154610,Rafael Advanced Defense Systems,RAFAEL,20,industry_sparql,Q392933,weapons industry,P452,arms industry,2.0,Israeli defense technology company
+defense_spending,defense,Q196253,Hughes Aircraft Company,Hughes,20,industry_sparql,Q392933,weapons industry,P452,arms industry,2.0,defunct American aerospace and defense contractor
+defense_spending,defense,Q2311,Airbus SE,Airbus,20,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,pan-European aerospace and defence group
+defense_spending,defense,Q243278,Rolls-Royce,Rolls-Royce,18,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,British multinational public holding company
+defense_spending,defense,Q739416,BAE Systems,BAE Systems,12,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,"defense, security and aerospace company"
+defense_spending,defense,Q5192235,Cubic Corporation,Cubic,12,industry_sparql,Q16955053,defense industry,P452,defense industry,0.0,American company
+defense_spending,defense,Q7233,Lockheed Corporation,Lockheed,11,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,1926-1995 aerospace manufacturer in the United States
+defense_spending,defense,Q7240,Lockheed Martin,Lockheed Martin,10,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,US aerospace and defense manufacturer
+defense_spending,defense,Q502940,General Dynamics,General Dynamics,4,industry_sparql,Q16955053,defense industry,P452,defense industry,0.0,American defense manufacturing conglomerate
+defense_spending,defense,Q329953,Northrop Grumman Corporation,Northrop Grumman,3,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,American aerospace and defense technology corporation
+defense_spending,defense,Q183275,Mitsubishi,Mitsubishi,3,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,"group of autonomous, Japanese multinational companies"
+defense_spending,defense,Q460487,Dassault Aviation,Dassault Aviation,3,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,aerospace manufacturer in France
+defense_spending,defense,Q201815,McDonnell Douglas,McDonnell Douglas,3,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,1967-1997 aerospace manufacturer and defense contractor
+defense_spending,defense,Q193007,Sukhoi,Sukhoi,3,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,aircraft manufacturer in Russia
+defense_spending,defense,Q463261,Grumman,Grumman,3,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,1929-1994 aerospace manufacturer
+defense_spending,defense,Q156644,Raytheon,Raytheon,3,industry_sparql,Q3477363,aerospace industry,P452,aerospace industry,0.0,defunct American industrial corporation (1922–2020)
+defense_spending,defense,Q173150,Pratt & Whitney,Pratt & Whitney,2,industry_sparql,Q3477363,aerospace industry,P452,aerospace industry,0.0,aircraft engine manufacturer
+defense_spending,defense,Q161544,Rheinmetall AG,Rheinmetall,1,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,automotive and defense company in Germany
+defense_spending,defense,Q378849,Navantia,Navantia,1,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,Spanish shipbuilding company
+defense_spending,defense,Q644459,Vought,Vought,1,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,series of related aerospace companies
+defense_spending,defense,Q904589,Breda,Breda,1,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,"Italian locomotive, machinery, aircraft, and armaments manufacturer"
+defense_spending,defense,Q890353,Bofors,Bofors,1,industry_sparql,Q392933,weapons industry,P452,arms industry,0.0,company
+defense_spending,defense,Q25434691,Proton,Proton,1,industry_sparql,Q16955053,defense industry,P452,defense industry,0.0,factory in Kharkiv
+defense_spending,defense,Q6667667,Logistics Specialist,Logistics Specialist,1,industry_sparql,Q16955053,defense industry,P452,defense industry,0.0,US Navy enlisted rating
+defense_spending,defense,Q1886126,Safran,Safran,1,industry_sparql,Q16955053,defense industry,P452,defense industry,0.0,"French multinational aircraft engine, rocket engine, aerospace-component, defense, and security company"
+defense_spending,defense,Q30291091,L3Harris Technologies,L3Harris,1,industry_sparql,Q16955053,defense industry,P452,defense industry,2.0,"company in Melbourne, United States"
+defense_spending,defense,Q565371,Alexander Schleicher GmbH & Co,Schleicher,1,industry_sparql,Q3477363,aerospace industry,P452,aerospace industry,2.0,sailplane manufacturer in Germany
+renewables_policy,renewables,Q65080540,Renewable Energy Group,Renewable Energy,163,industry_sparql,Q48767813,renewable energy industry,P452,renewable energy industry,0.0,
+renewables_policy,renewables,Q859510,Middle East Airlines - Air Liban,Middle East,56,heuristic_corpus,,,,,,
+renewables_policy,renewables,Q192704,energy efficiency,Energy,21,heuristic_corpus,,,,,,
+renewables_policy,renewables,Q129571669,Greening,Greening,3,industry_sparql,Q48767813,renewable energy industry,P452,renewable energy industry,0.0,Spanish renewable energy corporation
+renewables_policy,renewables,Q868259,Vestas,Vestas,2,industry_sparql,Q8024050,wind power industry,P452,wind power industry,0.0,manufacturer of wind turbines
+airlines_fuel_cost,airlines,Q180432,Emirates,Emirates,196,industry_sparql,Q46970,airline,P31,airline,0.0,flag carrier airline of the United Arab Emirates
+airlines_fuel_cost,airlines,Q859510,Middle East Airlines - Air Liban,Middle East,121,heuristic_corpus,,,,,,
+airlines_fuel_cost,airlines,Q679322,Saudi Aramco,Saudi Arabia,24,heuristic_corpus,,,,,,
+airlines_fuel_cost,airlines,Q8766,British Airways,British Airways,21,industry_sparql,Q46970,airline,P31,airline,0.0,flag carrier airline of the United Kingdom
+airlines_fuel_cost,airlines,Q130556185,White House,White House,20,heuristic_corpus,,,,,,
+airlines_fuel_cost,airlines,Q9325,Lufthansa,Lufthansa,16,industry_sparql,Q46970,airline,P31,airline,0.0,Flag-carrier and largest airline of Germany
+airlines_fuel_cost,airlines,Q170614,Ryanair,Ryanair,16,industry_sparql,Q46970,airline,P31,airline,0.0,low-cost airline of Ireland
+airlines_fuel_cost,airlines,Q37804477,Airlines for Europe,Airlines,13,heuristic_corpus,,,,,,
+airlines_fuel_cost,airlines,Q32396,American Airlines,American Airlines,10,industry_sparql,Q46970,airline,P31,airline,0.0,major airline of the United States
+airlines_fuel_cost,airlines,Q192704,energy efficiency,Energy,10,heuristic_corpus,,,,,,
+airlines_fuel_cost,airlines,Q131005,Air France,Air France,8,industry_sparql,Q46970,airline,P31,airline,0.0,flag-carrier and largest airline in France
+airlines_fuel_cost,airlines,Q174769,United Airlines,United Airlines,7,industry_sparql,Q46970,airline,P31,airline,0.0,American airline
+airlines_fuel_cost,airlines,Q161086,JetBlue Airways,JetBlue,6,industry_sparql,Q46970,airline,P31,airline,2.0,airline from the United States
+airlines_fuel_cost,airlines,Q69906,Air India,Air India,6,industry_sparql,Q46970,airline,P31,airline,0.0,flag-carrier airline of India
+airlines_fuel_cost,airlines,Q185339,Air Canada,Air Canada,5,industry_sparql,Q46970,airline,P31,airline,0.0,flag-carrier and largest airline of Canada
+airlines_fuel_cost,airlines,Q188920,Delta Air Lines,Delta Air Lines,5,industry_sparql,Q46970,airline,P31,airline,0.0,airline in the United States (1929–present)
+airlines_fuel_cost,airlines,Q32141,Cathay Pacific,Cathay Pacific,5,industry_sparql,Q46970,airline,P31,airline,0.0,flag carrier of Hong Kong
+airlines_fuel_cost,airlines,Q32277,Virgin Atlantic,Virgin Atlantic,5,industry_sparql,Q46970,airline,P31,airline,0.0,British airline
+airlines_fuel_cost,airlines,Q187972,Iberia,Iberia,4,industry_sparql,Q46970,airline,P31,airline,0.0,flag-carrier airline of Spain
+airlines_fuel_cost,airlines,Q188710,Thai Airways,Thai Airways,2,industry_sparql,Q46970,airline,P31,airline,0.0,flag carrier airline of Thailand
+airlines_fuel_cost,airlines,Q83716,Aer Lingus,Aer Lingus,2,industry_sparql,Q46970,airline,P31,airline,0.0,flag-carrier airline of Ireland
+airlines_fuel_cost,airlines,Q116595,Mango,Mango,2,industry_sparql,Q46970,airline,P31,airline,0.0,South African low-cost airline
+airlines_fuel_cost,airlines,Q4548,Turkish Airlines,Turkish Airlines,1,industry_sparql,Q46970,airline,P31,airline,0.0,national flag-carrier airline of Turkey
+airlines_fuel_cost,airlines,Q168836,Eurowings,Eurowings,1,industry_sparql,Q46970,airline,P31,airline,0.0,German low-cost airline; part of Lufthansa Group
+airlines_fuel_cost,airlines,Q162189,Lufthansa CityLine,CityLine,1,industry_sparql,Q46970,airline,P31,airline,2.0,German regional airline
+airlines_fuel_cost,airlines,Q174386,Vietnam Airlines,Vietnam Airlines,1,industry_sparql,Q46970,airline,P31,airline,0.0,flag-carrier airline of Vietnam
+airlines_fuel_cost,airlines,Q153571,Brussels Airlines,Brussels Airlines,1,industry_sparql,Q46970,airline,P31,airline,0.0,"airline based in Brussels, Belgium"
+airlines_fuel_cost,airlines,Q32245,Singapore Airlines,Singapore Airlines,1,industry_sparql,Q46970,airline,P31,airline,0.0,the flag carrier airline of Singapore
+airlines_fuel_cost,airlines,Q51747,Air China,Air China,1,industry_sparql,Q46970,airline,P31,airline,0.0,flag carrier of the People's Republic of China
+airlines_fuel_cost,airlines,Q53085,Mexicana de Aviación,Mexicana,1,industry_sparql,Q46970,airline,P31,airline,2.0,defunct Mexican airline
+tourism_geopolitical_risk,tourism,Q859510,Middle East Airlines - Air Liban,Middle East,119,heuristic_corpus,,,,,,
+tourism_geopolitical_risk,tourism,Q130556185,White House,White House,38,heuristic_corpus,,,,,,
+tourism_geopolitical_risk,tourism,Q679322,Saudi Aramco,Saudi Arabia,29,heuristic_corpus,,,,,,
+tourism_geopolitical_risk,tourism,Q212599,Accor,Accor,1,industry_sparql,Q3117865,hotel group,P31,hotel chain,0.0,French hotel group
+tariffs_china_tech,tariffs_trade,Q859510,Middle East Airlines - Air Liban,Middle East,397,heuristic_corpus,,,,,,
+tariffs_china_tech,tariffs_trade,Q130556185,White House,White House,327,heuristic_corpus,,,,,,
+tariffs_china_tech,tariffs_trade,Q53227,Sharp Corporation,Sharp,189,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,Japanese electronics company
+tariffs_china_tech,tariffs_trade,Q312,Apple Inc.,Apple,138,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,"American multinational technology company based in Cupertino, California"
+tariffs_china_tech,tariffs_trade,Q2283,Microsoft,Microsoft,122,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,American multinational technology corporation
+tariffs_china_tech,tariffs_trade,Q156034,Pioneer Corporation,Pioneer,19,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,Japanese electronics company
+tariffs_china_tech,tariffs_trade,Q889363,Monster Inc.,Monster,15,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,company
+tariffs_china_tech,tariffs_trade,Q1961036,Beats Electronics,Beats,15,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,2.0,American audio products manufacturer
+tariffs_china_tech,tariffs_trade,Q581105,consumer electronics,consumer electronics,4,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,"electronic equipment intended for everyday use, typically in private homes"
+tariffs_china_tech,tariffs_trade,Q53238,Hitachi,Hitachi,3,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,Japanese multinational engineering and electronics company
+tariffs_china_tech,tariffs_trade,Q170416,Koninklijke Philips NV,PHILIPS,2,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,2.0,Dutch multinational conglomerate corporation
+tariffs_china_tech,tariffs_trade,Q2904929,Amana Corporation,Amana,2,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,American brand of household appliances
+tariffs_china_tech,tariffs_trade,Q867526,Ultimate Ears,Ultimate Ears,1,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,American headphone company
+tariffs_china_tech,tariffs_trade,Q658789,Garmin Group,Garmin,1,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,US hardware subsidiary of GPS devices
+tariffs_china_tech,tariffs_trade,Q1636958,Xiaomi,Xiaomi,1,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,Chinese electronics company
+tariffs_china_tech,tariffs_trade,Q3492619,Sonos,Sonos,1,industry_sparql,Q73768396,consumer electronics industry,P452,consumer electronics industry,0.0,"American consumer electronics company based in Santa Barbara, California"
+tariffs_eu_china_auto,tariffs_trade,Q859510,Middle East Airlines - Air Liban,Middle East,155,heuristic_corpus,,,,,,
+tariffs_eu_china_auto,tariffs_trade,Q130556185,White House,White House,81,heuristic_corpus,,,,,,
+tariffs_eu_china_auto,tariffs_trade,Q246,Volkswagen,Volkswagen,29,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,German automotive brand; manufacturing subsidiary of Volkswagen Group
+tariffs_eu_china_auto,tariffs_trade,Q20165,Nissan,Nissan,19,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Japanese automobile manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q6686,Renault,Renault,12,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,automotive conglomerate
+tariffs_eu_china_auto,tariffs_trade,Q53268,Toyota,Toyota,12,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Japanese multinational automotive manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q9584,Honda,Honda,11,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,"manufacturer of automobiles, motorcycles, and power equipment"
+tariffs_eu_china_auto,tariffs_trade,Q27564,Dodge,Dodge,10,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,US automotive company
+tariffs_eu_china_auto,tariffs_trade,Q26944,Alpine,Alpine,9,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,French car manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q40993,Porsche,Porsche,8,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,"German automobile manufacturer specializing in high-performance sports cars, SUVs and sedans, owned by Volkswagen AG"
+tariffs_eu_china_auto,tariffs_trade,Q27586,Ferrari,Ferrari,7,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Italian luxury sports car manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q15330,Waymo,Waymo,6,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,autonomous car technology company
+tariffs_eu_china_auto,tariffs_trade,Q27224,Bentley,Bentley,6,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,British automotive brand manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q35886,Lamborghini,Lamborghini,6,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Italian car manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q81965,General Motors,General Motors,6,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,American multinational automotive company
+tariffs_eu_china_auto,tariffs_trade,Q6746,Citroën,Citroën,5,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,French automotive manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q29281,Holden,Holden,4,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,"Australian subsidiary of General Motors, an automaker"
+tariffs_eu_china_auto,tariffs_trade,Q27074,Aston Martin Lagonda,Aston Martin Lagonda,2,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,British luxury sports car manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q26952,Alvis Car and Engineering Company Ltd,Alvis,2,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,2.0,"British manufacturing company in Coventry, England"
+tariffs_eu_china_auto,tariffs_trade,Q35996,Mazda,Mazda,2,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Japanese multinational automaker
+tariffs_eu_china_auto,tariffs_trade,Q35879,Lagonda,Lagonda,2,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,British luxury car marque
+tariffs_eu_china_auto,tariffs_trade,Q26921,Alfa Romeo,Alfa Romeo,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Italian automotive company
+tariffs_eu_china_auto,tariffs_trade,Q27530,Mercedes-Benz Group,Mercedes-Benz Group,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,German automotive manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q27539,Daimler Company,Daimler,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,British motor vehicle manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q29570,Chevrolet,Chevrolet,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,American automobile division of GM
+tariffs_eu_china_auto,tariffs_trade,Q29610,Chrysler,Chrysler,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,US automotive company
+tariffs_eu_china_auto,tariffs_trade,Q29637,Škoda Auto,Škoda,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,2.0,automotive manufacturing subsidiary of Volkswagen Group
+tariffs_eu_china_auto,tariffs_trade,Q40971,Packard,Packard,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,defunct automotive manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q35896,Lancia,Lancia,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Italian automotive company
+tariffs_eu_china_auto,tariffs_trade,Q156578,Volkswagen Group,Volkswagen Group,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,German automotive manufacturing conglomerate
+tariffs_eu_china_auto,tariffs_trade,Q172741,Subaru,Subaru,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,Japanese automobile manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q181114,Stellantis North America,FCA US,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,1.0,American automotive manufacturer
+tariffs_eu_china_auto,tariffs_trade,Q165708,Ram Trucks,Ram Trucks,1,industry_sparql,Q786820,automobile manufacturer,P31,automobile manufacturer,0.0,American brand of light to mid-weight commercial vehicles
+ai_compute_capex,ai_infrastructure,Q130556185,White House,White House,48,heuristic_corpus,,,,,,
+ai_compute_capex,ai_infrastructure,Q859510,Middle East Airlines - Air Liban,Middle East,46,heuristic_corpus,,,,,,
+ai_compute_capex,ai_infrastructure,Q456157,Amazon Web Services,Amazon Web Services,16,industry_sparql,Q483639,cloud computing,P452,cloud computing,0.0,subsidiary of Amazon that provides on-demand cloud computing platforms on a metered pay-as-you-go basis
+ai_compute_capex,ai_infrastructure,Q941127,Salesforce,Salesforce,9,industry_sparql,Q483639,cloud computing,P452,cloud computing,0.0,American cloud-based software company
+ai_compute_capex,ai_infrastructure,Q115602131,Salesforce,Salesforce,9,industry_sparql,Q483639,cloud computing,P452,cloud computing,0.0,"Suite of cloud-based applications, including CRM, sales, artificial intelligence, analytics, and API software."
+ai_compute_capex,ai_infrastructure,Q17054505,Google Cloud Platform,Google Cloud,5,industry_sparql,Q483639,cloud computing,P452,cloud computing,1.0,cloud-based services and infrastructure from Google
+ai_compute_capex,ai_infrastructure,Q135640371,Poweriti,Power IT,5,industry_sparql,Q483639,cloud computing,P452,cloud computing,1.0,french IT and cybersecurity company for SMEs
+ai_compute_capex,ai_infrastructure,Q27150165,Zapier,Zapier,1,industry_sparql,Q483639,cloud computing,P452,cloud computing,0.0,software company based in California
+ai_partnerships_funding,ai_infrastructure,Q859510,Middle East Airlines - Air Liban,Middle East,52,heuristic_corpus,,,,,,
+ai_partnerships_funding,ai_infrastructure,Q130556185,White House,White House,50,heuristic_corpus,,,,,,
+banking_rate_policy,banking,Q859510,Middle East Airlines - Air Liban,Middle East,170,heuristic_corpus,,,,,,
+banking_rate_policy,banking,Q183231,Bank of England,Bank of England,127,heuristic_corpus,,,,,,
+banking_rate_policy,banking,Q130556185,White House,White House,82,heuristic_corpus,,,,,,
+banking_rate_policy,banking,Q193326,Goldman Sachs,Goldman Sachs,60,industry_sparql,Q319845,investment bank,P31,investment bank,0.0,American investment bank
+banking_rate_policy,banking,Q53536,Federal Reserve System,Federal Reserve,55,heuristic_corpus,,,,,,
+banking_rate_policy,banking,Q245343,Barclays,Barclays,52,industry_sparql,Q22687,bank,P31,bank,0.0,British bank
+banking_rate_policy,banking,Q36678,West Bank,West Bank,36,heuristic_corpus,,,,,,
+banking_rate_policy,banking,Q334204,Morgan Stanley,Morgan Stanley,26,industry_sparql,Q22687,bank,P31,bank,0.0,U.S. investment bank
+banking_rate_policy,banking,Q66048,Deutsche Bank,Deutsche Bank,26,industry_sparql,Q22687,bank,P31,bank,0.0,German global banking and financial services company
+banking_rate_policy,banking,Q285328,Commonwealth Bank,Commonwealth Bank,12,industry_sparql,Q22687,bank,P31,bank,0.0,Australian multinational bank
+banking_rate_policy,banking,Q487907,Bank of America,Bank of America,12,industry_sparql,Q22687,bank,P31,bank,0.0,American multinational banking and financial services corporation
+banking_rate_policy,banking,Q192314,JPMorgan Chase,JPMorgan Chase,11,industry_sparql,Q22687,bank,P31,bank,0.0,American multinational banking and financial services holding company
+banking_rate_policy,banking,Q627381,Bank of Scotland,Bank of Scotland,7,industry_sparql,Q22687,bank,P31,bank,0.0,"commercial and clearing bank based in Edinburgh, Scotland"
+banking_rate_policy,banking,Q205012,Sberbank,Sberbank,4,industry_sparql,Q22687,bank,P31,bank,0.0,Russian banking and financial services company
+banking_rate_policy,banking,Q744149,Wells Fargo,Wells Fargo,4,industry_sparql,Q22687,bank,P31,bank,0.0,American multinational banking and financial services company
+banking_rate_policy,banking,Q735261,Royal Bank of Canada,Royal Bank of Canada,4,industry_sparql,Q22687,bank,P31,bank,0.0,financial institution in Canada
+banking_rate_policy,banking,Q6970876,National Bank,National Bank,3,industry_sparql,Q848507,commercial bank,P31,commercial bank,0.0,bank in Bangladesh
+banking_rate_policy,banking,Q548278,Standard Chartered,Standard Chartered,3,industry_sparql,Q22687,bank,P31,bank,0.0,British financial company
+banking_rate_policy,banking,Q372657,Credit Suisse,Credit Suisse,2,industry_sparql,Q319845,investment bank,P31,investment bank,0.0,Swiss multinational banking institution
+banking_rate_policy,banking,Q4859965,Absa Bank Uganda Limited,Barclays Bank,2,industry_sparql,Q848507,commercial bank,P31,commercial bank,1.0,commercial bank in Uganda
+banking_rate_policy,banking,Q7848104,Trust Bank Limited,Trust Bank,2,industry_sparql,Q848507,commercial bank,P31,commercial bank,0.0,bank in Bangladesh
+banking_rate_policy,banking,Q252004,Rabobank,Rabobank,2,industry_sparql,Q22687,bank,P31,bank,0.0,Dutch multinational banking and financial services company
+banking_rate_policy,banking,Q45568,UniCredit,UniCredit,2,industry_sparql,Q22687,bank,P31,bank,0.0,Italian global banking and financial services company
+banking_rate_policy,banking,Q212900,Lehman Brothers,Lehman Brothers,1,industry_sparql,Q319845,investment bank,P31,investment bank,0.0,defunct American financial services firm
+banking_rate_policy,banking,Q6103263,İş Yatırım,Is Investment,1,industry_sparql,Q319845,investment bank,P31,investment bank,1.0,Turkish investment bank arm of the bank İş Bankası
+banking_rate_policy,banking,Q4457878,T-Bank,T-Bank,1,industry_sparql,Q848507,commercial bank,P31,commercial bank,0.0,Russian bank
+banking_rate_policy,banking,Q5635861,HSBC Bank,HSBC Bank,1,industry_sparql,Q848507,commercial bank,P31,commercial bank,0.0,foreign bank to incorporate locally in Taiwan since 2009
+banking_rate_policy,banking,Q157617,Commerzbank AG,Commerzbank,1,industry_sparql,Q22687,bank,P31,bank,0.0,major commercial bank
+banking_rate_policy,banking,Q160126,The Royal Bank of Scotland,The Royal Bank of Scotland,1,industry_sparql,Q22687,bank,P31,bank,0.0,Britain retail banking institution
+banking_rate_policy,banking,Q190464,HSBC,Hongkong and Shanghai Banking,1,industry_sparql,Q22687,bank,P31,bank,1.0,British multinational bank
+banking_rate_policy,banking,Q220189,HypoVereinsbank,HypoVereinsbank,1,industry_sparql,Q22687,bank,P31,bank,0.0,German bank of the UniCredit group
+banking_rate_policy,banking,Q600178,The Hongkong and Shanghai Banking Corporation Limited,The Hongkong and Shanghai Banking,1,industry_sparql,Q22687,bank,P31,bank,0.0,banking services company based in Hong Kong
+banking_rate_policy,banking,Q451476,Scotiabank,Scotiabank,1,industry_sparql,Q22687,bank,P31,bank,0.0,Canadian bank based in Toronto
+banking_rate_policy,banking,Q499707,BNP Paribas,BNP Paribas,1,industry_sparql,Q22687,bank,P31,bank,0.0,French bank and financial services company
+banking_rate_policy,banking,Q524629,Chase Bank,Chase Bank,1,industry_sparql,Q22687,bank,P31,bank,0.0,American bank
+banking_rate_policy,banking,Q590952,Credit Agricole Group,Crédit Agricole,1,industry_sparql,Q22687,bank,P31,bank,1.0,international cooperative financial group headquartered in France
+banking_rate_policy,banking,Q389872,Crelan,Crédit agricole,1,industry_sparql,Q22687,bank,P31,bank,1.0,Belgian banking and insurance company
+banking_rate_policy,banking,Q806187,International Bank,International Bank,1,industry_sparql,Q22687,bank,P31,bank,0.0,Ecuadorian banking chain
+banking_rate_policy,banking,Q806640,Bank Melli Iran,Bank Melli,1,industry_sparql,Q22687,bank,P31,bank,1.0,Iranian banking and financial services corporation
+banking_rate_policy,banking,Q688452,Triodos Bank,Triodos,1,industry_sparql,Q22687,bank,P31,bank,2.0,Ethical Bank
+industrials_steel_demand,industrials_metals,Q859510,Middle East Airlines - Air Liban,Middle East,176,heuristic_corpus,,,,,,
+industrials_steel_demand,industrials_metals,Q130556185,White House,White House,85,heuristic_corpus,,,,,,
+industrials_steel_demand,industrials_metals,Q679322,Saudi Aramco,Saudi Arabia,66,heuristic_corpus,,,,,,
+industrials_steel_demand,industrials_metals,Q920223,British Steel,British Steel,15,industry_sparql,Q3406654,steel industry,P452,steel industry,0.0,steelmaking enterprise in the United Kingdom
+industrials_steel_demand,industrials_metals,Q24910475,British Steel Ltd,British Steel,15,industry_sparql,Q3406654,steel industry,P452,steel industry,0.0,steel producer founded in 2016
+industrials_steel_demand,industrials_metals,Q169339,Glencore,Glencore,11,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,"metals and minerals, and energy products company"
+industrials_steel_demand,industrials_metals,Q196117,bending,bending,8,industry_sparql,Q1924906,metal industry,P452,metallurgy,0.0,metalworking term
+industrials_steel_demand,industrials_metals,Q821293,Rio Tinto Group,Rio Tinto,7,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,Anglo-Australian multinational mining company
+industrials_steel_demand,industrials_metals,Q88313722,Jingye Group,Jingye,6,industry_sparql,Q3406654,steel industry,P452,steel industry,0.0,Chinese steel manufacturer
+industrials_steel_demand,industrials_metals,Q24957727,Liberty House Group,Liberty Steel,4,industry_sparql,Q3406654,steel industry,P452,steel industry,1.0,steel products company founded in the United Kingdom in 1992 and headquartered in London
+industrials_steel_demand,industrials_metals,Q625713,BHP Group,BHP Group,3,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,Australian multinational mining and metals company
+industrials_steel_demand,industrials_metals,Q7171150,Peruvian Corporation,Peruvian,3,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,
+industrials_steel_demand,industrials_metals,Q107503601,The Metals Company,The Metals,3,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,Canadian deep sea mining exploration company
+industrials_steel_demand,industrials_metals,Q98161482,steelmaking factory,steel factory,2,industry_sparql,Q3406654,steel industry,P452,steel industry,1.0,factory that produces steel from raw materials
+industrials_steel_demand,industrials_metals,Q48950722,Arctic LNG 2,Arctic LNG 2,2,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,"petrochemical mining and LNG production project in the Gydan Peninsula, Yamal Nenetsia"
+industrials_steel_demand,industrials_metals,Q1421914,Fives Group,Fives,2,industry_sparql,Q1924906,metal industry,P452,metallurgy,0.0,French industrial conglomerate
+industrials_steel_demand,industrials_metals,Q836945,Newcrest Mining,Newcrest Mining,1,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,Australian based mining company
+industrials_steel_demand,industrials_metals,Q1518015,Jiangxi Copper Company Limited,Jiangxi Copper,1,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,subsidiary of Jiangxi Copper Corporation Limited
+industrials_steel_demand,industrials_metals,Q27893,ArcelorMittal,ArcelorMittal,1,industry_sparql,Q1945600,mining industry,P452,mining industry,0.0,multinational steel manufacturing corporation
+industrials_steel_demand,industrials_metals,Q161544,Rheinmetall AG,Rheinmetall,1,industry_sparql,Q1924906,metal industry,P452,metallurgy,0.0,automotive and defense company in Germany
+industrials_steel_demand,industrials_metals,Q12539487,Rusal,Rusal,1,industry_sparql,Q1924906,metal industry,P452,metallurgy,0.0,"aluminum production company in Russia, dissolved through merger in 2007"

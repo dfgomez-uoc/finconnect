@@ -1,0 +1,301 @@
+entity_surface,canonical_candidate,entity_type,document_frequency,rank_score,qid,resolution_status,wikidata_label,wikidata_description,resolution_score,resolution_source,candidate_count
+Iran,Iran,geography,285,598.5,Q794,exact,Iran,,100.0,local_hint,1
+Google Finance,Google Finance,technology,325,338.5,Q1198691,exact,Google Finance,,100.0,local_hint,1
+Q14799884,Q14799884,technology,288,304.5,Q14799884,exact,Q14799884,,100.0,local_hint,1
+China,China,unknown,131,300.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Nvidia,Nvidia,company,136,297.0,Q182477,exact,Nvidia,,100.0,local_hint,1
+Q7854718,Q7854718,technology,276,292.5,Q7854718,exact,Q7854718,,100.0,local_hint,1
+Bing News,Bing News,industry,229,245.0,Q2878637,exact,Bing News,,100.0,local_hint,1
+Google+,Google+,technology,192,238.5,Q356,exact,Google+,,100.0,local_hint,1
+artificial intelligence,artificial intelligence,technology,179,209.0,Q11660,exact,artificial intelligence,,100.0,local_hint,1
+Google News,Google News,industry,185,197.0,Q12020,exact,Google News,,100.0,local_hint,1
+financial sector,financial sector,industry,174,185.0,Q57774188,exact,financial sector,,100.0,local_hint,1
+Middle East,Middle East,unknown,134,183.0,Q7204,exact,Middle East,,100.0,local_hint,1
+Q48817537,Q48817537,technology,154,168.0,Q48817537,exact,Q48817537,,100.0,local_hint,1
+Q3903488,Q3903488,technology,149,160.5,Q3903488,exact,Q3903488,,100.0,local_hint,1
+semiconductor industry,semiconductor industry,industry,143,158.0,Q2986369,exact,semiconductor industry,,100.0,local_hint,1
+Google Buzz,Google Buzz,technology,137,149.0,Q476786,exact,Google Buzz,,100.0,local_hint,1
+Google Trends,Google Trends,technology,137,147.5,Q847115,exact,Google Trends,,100.0,local_hint,1
+Apple,Apple,unknown,57,143.0,Q312,exact,Apple Inc.,,100.0,local_hint,1
+India,India,company,55,140.0,Q668,exact,India,,100.0,local_hint,1
+information technology,information technology,technology,124,135.5,Q11661,exact,information technology,,100.0,local_hint,1
+OPEC,OPEC,unknown,45,128.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Hormuz,Hormuz,unknown,100,120.0,Q888643,exact,Hormuz,,100.0,local_hint,1
+Europe,Europe,unknown,88,120.0,Q46,exact,Europe,,100.0,local_hint,1
+economics of banking,economics of banking,industry,110,119.5,Q806718,exact,economics of banking,,100.0,local_hint,1
+Renewable,Renewable,unknown,47,119.5,,unresolved,,,0.0,wikidata_search_disabled,0
+FeedBurner,FeedBurner,technology,109,118.0,Q776845,exact,FeedBurner,,100.0,local_hint,1
+Q364,Q364,technology,107,116.5,Q364,exact,Q364,,100.0,local_hint,1
+TSMC,TSMC,company,47,114.0,Q713418,exact,TSMC,,100.0,local_hint,1
+Meta,Meta,company,51,108.5,Q380,exact,Meta,,100.0,local_hint,1
+Q9334,Q9334,technology,97,107.5,Q9334,exact,Q9334,,100.0,local_hint,1
+Samsung,Samsung,unknown,38,107.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Q866,Q866,technology,96,106.0,Q866,exact,Q866,,100.0,local_hint,1
+Souq.com,Souq.com,technology,96,104.5,Q22688437,exact,Souq.com,,100.0,local_hint,1
+Taiwan,Taiwan,geography,40,103.0,Q865,exact,Taiwan,,100.0,local_hint,1
+intel,Intel,company,57,101.5,Q248,exact,Intel,,100.0,local_hint,1
+Tesla,Tesla,company,46,101.0,Q478214,exact,Tesla,,100.0,local_hint,1
+Google Analytics,Google Analytics,technology,92,100.0,Q220577,exact,Google Analytics,,100.0,local_hint,1
+Fed,Fed,unknown,38,99.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Google Labs,Google Labs,technology,88,96.5,Q431241,exact,Google Labs,,100.0,local_hint,1
+Amazon,Amazon,company,53,94.0,Q3884,exact,Amazon,,100.0,local_hint,1
+Ukraine,Ukraine,geography,51,92.5,Q212,exact,Ukraine,,100.0,local_hint,1
+OpenAI,OpenAI,company,46,88.0,Q21708200,exact,OpenAI,,100.0,local_hint,1
+A9.com,A9.com,technology,79,87.0,Q280457,exact,A9.com,,100.0,local_hint,1
+LinkedIn,LinkedIn,technology,75,83.0,Q213660,exact,LinkedIn,,100.0,local_hint,1
+ASML,ASML,unknown,29,81.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Britain,Britain,unknown,68,81.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Google Mars,Google Mars,technology,73,79.5,Q2737191,exact,Google Mars,,100.0,local_hint,1
+Google Optimize,Google Optimize,technology,69,77.5,Q1537691,exact,Google Optimize,,100.0,local_hint,1
+AMD,AMD,company,31,76.0,Q128896,exact,AMD,,100.0,local_hint,1
+Nato,NATO,unknown,44,74.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Strait of Hormuz,Strait of Hormuz,unknown,43,72.5,Q79883,exact,Strait of Hormuz,,100.0,local_hint,1
+Russia,Russia,unknown,49,72.0,Q159,exact,Russia,,100.0,local_hint,1
+Why,Why,unknown,30,72.0,Q113193939,exact,Why,,100.0,local_hint,1
+NVDA,NVDA,unknown,27,72.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Now,Now,unknown,44,70.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Slack Technologies,Slack Technologies,technology,62,70.0,Q7808625,exact,Slack Technologies,,100.0,local_hint,1
+Q12013,Q12013,technology,61,70.0,Q12013,exact,Q12013,,100.0,local_hint,1
+Iran,city of Iran,unknown,65,68.5,Q56557504,exact,city of Iran,,100.0,local_hint,1
+Anthropic,Anthropic,company,46,67.5,Q116758847,exact,Anthropic,,100.0,local_hint,1
+Google Workspace Marketplace,Google Workspace Marketplace,technology,60,66.0,Q5583801,exact,Google Workspace Marketplace,,100.0,local_hint,1
+Prediction,Prediction,unknown,25,65.5,,unresolved,,,0.0,wikidata_search_disabled,0
+FCA,FCA,unknown,25,64.5,,unresolved,,,0.0,wikidata_search_disabled,0
+FDA,FDA,unknown,22,61.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Google Alerts,Google Alerts,technology,55,60.5,Q2067785,exact,Google Alerts,,100.0,local_hint,1
+automation,automation,industry,54,59.5,Q184199,exact,automation,,100.0,local_hint,1
+Russian,Russian,unknown,41,57.5,Q7737,exact,Russian,,100.0,local_hint,1
+Australia,Australia,geography,29,57.0,Q408,exact,Australia,,100.0,local_hint,1
+ETTelecom,ETTelecom,unknown,22,56.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Report,Report,unknown,20,56.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Global,Global,unknown,21,56.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Billion,Billion,unknown,19,56.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Launch,Launch,unknown,18,55.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Micron,Micron,unknown,19,54.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Elon Musk,Elon Musk,person,35,53.5,Q317521,exact,Elon Musk,,100.0,local_hint,1
+Japan,Japan,geography,25,53.5,Q17,exact,Japan,,100.0,local_hint,1
+Microsoft,Microsoft,company,29,53.0,Q2283,exact,Microsoft,,100.0,local_hint,1
+Broadcom,Broadcom,company,26,53.0,Q555925,exact,Broadcom,,100.0,local_hint,1
+Musk,musk,unknown,22,53.0,Q323461,exact,musk,,100.0,local_hint,1
+Ciao,Ciao,technology,45,51.5,Q332268,exact,Ciao,,100.0,local_hint,1
+Box Office Mojo,Box Office Mojo,technology,41,49.0,Q223142,exact,Box Office Mojo,,100.0,local_hint,1
+Washington,Washington,unknown,40,49.0,Q1223,exact,Washington,,100.0,local_hint,1
+Microsoft Developer Network,Microsoft Developer Network,technology,43,48.5,Q848985,exact,Microsoft Developer Network,,100.0,local_hint,1
+Top,Top,unknown,18,48.5,,unresolved,,,0.0,wikidata_search_disabled,0
+United States,United States,company,43,48.0,Q30,exact,United States,,100.0,local_hint,1
+Google Developers,Google Developers,technology,41,47.0,Q963120,exact,Google Developers,,100.0,local_hint,1
+Google Shopping,Google Shopping,technology,41,47.0,Q1433417,exact,Google Shopping,,100.0,local_hint,1
+space-based economy,space-based economy,industry,41,47.0,Q4234985,exact,space-based economy,,100.0,local_hint,1
+so.cl,so.cl,technology,40,47.0,Q2045936,exact,so.cl,,100.0,local_hint,1
+BYD,BYD,unknown,20,47.0,,unresolved,,,0.0,wikidata_search_disabled,0
+MSN China,MSN China,technology,39,46.5,Q6717831,exact,MSN China,,100.0,local_hint,1
+London,London,unknown,33,46.5,Q92561,exact,London,,100.0,local_hint,1
+Graphiq,Graphiq,technology,41,45.5,Q5449851,exact,Graphiq,,100.0,local_hint,1
+analytics,analytics,technology,39,45.0,Q485396,exact,analytics,,100.0,local_hint,1
+White House,White House,unknown,31,45.0,,unresolved,,,0.0,wikidata_search_disabled,0
+America,America,unknown,29,44.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Toyota,Toyota,unknown,17,44.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Germany,Germany,company,27,44.0,Q183,exact,Germany,,100.0,local_hint,1
+EVs,EVs,unknown,25,44.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Israel,Israel,geography,31,43.0,Q801,exact,Israel,,100.0,local_hint,1
+Gulf,Gulf,unknown,34,42.5,,unresolved,,,0.0,wikidata_search_disabled,0
+System Center Advisor,System Center Advisor,technology,37,42.0,Q7663628,exact,System Center Advisor,,100.0,local_hint,1
+google.by,google.by,technology,36,42.0,Q4039596,exact,google.by,,100.0,local_hint,1
+electrical industry,electrical industry,industry,34,42.0,Q1326885,exact,electrical industry,,100.0,local_hint,1
+Americans,Americans,unknown,31,41.5,Q846570,exact,Americans,,100.0,local_hint,1
+Trimble 3D Warehouse,Trimble 3D Warehouse,technology,35,41.0,Q1537675,exact,Trimble 3D Warehouse,,100.0,local_hint,1
+Google Scholar,Google Scholar,technology,35,40.5,Q494817,exact,Google Scholar,,100.0,local_hint,1
+Q4740860,Q4740860,technology,33,40.5,Q4740860,exact,Q4740860,,100.0,local_hint,1
+DeepSeek,DeepSeek,unknown,14,40.5,,unresolved,,,0.0,wikidata_search_disabled,0
+junglee.com,junglee.com,technology,36,40.0,Q6312959,exact,junglee.com,,100.0,local_hint,1
+Google Chrome Experiments,Google Chrome Experiments,technology,34,39.0,Q1827543,exact,Google Chrome Experiments,,100.0,local_hint,1
+Beijing,Beijing,geography,22,39.0,Q956,exact,Beijing,,100.0,local_hint,1
+His,His,unknown,33,38.0,Q1431491,exact,His,,100.0,local_hint,1
+She,She,unknown,33,38.0,Q1082029,exact,She,,100.0,local_hint,1
+Ukrainian,Ukrainian,unknown,23,38.0,Q8798,exact,Ukrainian,,100.0,local_hint,1
+Our,Our,unknown,30,37.5,Q650039,exact,Our,,100.0,local_hint,1
+Digital Photography Review,Digital Photography Review,technology,30,37.0,Q5275948,exact,Digital Photography Review,,100.0,local_hint,1
+NHS,NHS,unknown,22,37.0,,unresolved,,,0.0,wikidata_search_disabled,0
+platform as a service,platform as a service,industry,31,36.5,Q1153767,exact,platform as a service,,100.0,local_hint,1
+Goldman Sachs,Goldman Sachs,company,18,36.5,Q193326,exact,Goldman Sachs,,100.0,local_hint,1
+CBN,CBN,unknown,12,36.5,,unresolved,,,0.0,wikidata_search_disabled,0
+TSM,TSM,unknown,13,36.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Australian,Australian,unknown,19,35.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Asia,Asia,unknown,18,35.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Pentagon,Pentagon,unknown,14,35.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Fold,Fold,unknown,12,34.5,,unresolved,,,0.0,wikidata_search_disabled,0
+ChatGPT,ChatGPT,technology,23,34.0,Q115564437,exact,ChatGPT,,100.0,local_hint,1
+Labour,Labour,unknown,24,33.5,,unresolved,,,0.0,wikidata_search_disabled,0
+AstraZeneca,AstraZeneca,unknown,20,33.5,,unresolved,,,0.0,wikidata_search_disabled,0
+IPO,IPO,unknown,15,33.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Big,Big,unknown,14,33.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Inc,Inc,unknown,11,33.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Tehran,Tehran,geography,28,33.0,Q3616,exact,Tehran,,100.0,local_hint,1
+Google Moon,Google Moon,technology,28,33.0,Q2327932,exact,Google Moon,,100.0,local_hint,1
+SpaceX,SpaceX,company,14,33.0,Q193701,exact,SpaceX,,100.0,local_hint,1
+Big Tech,Big Tech,unknown,11,33.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Investors,Investors,unknown,17,32.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Morgan Stanley,Morgan Stanley,company,13,32.5,Q334204,exact,Morgan Stanley,,100.0,local_hint,1
+Rachel Reeves,Rachel Reeves,unknown,27,31.5,,unresolved,,,0.0,wikidata_search_disabled,0
+MSN Groups,MSN Groups,technology,27,31.5,Q2118736,exact,MSN Groups,,100.0,local_hint,1
+Trump,Trump Media & Technology Group,company,27,31.0,Q109030760,exact,Trump Media & Technology Group,,100.0,local_hint,1
+Truth Social,Truth Social,technology,27,31.0,Q109001687,exact,Truth Social,,100.0,local_hint,1
+Eli Lilly,Eli Lilly,unknown,17,31.0,,unresolved,,,0.0,wikidata_search_disabled,0
+US-Israeli,US-Israeli,unknown,29,30.5,,unresolved,,,0.0,wikidata_search_disabled,0
+German,German,unknown,18,30.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Federal Reserve,Federal Reserve,unknown,14,30.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Shell,Shell,company,14,30.5,Q154950,exact,Shell,,100.0,local_hint,1
+Golden Dome,Golden Dome,unknown,10,30.5,,unresolved,,,0.0,wikidata_search_disabled,0
+TrumpRX,TrumpRX,unknown,10,30.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Outlook.com,Outlook.com,technology,25,30.0,Q219136,exact,Outlook.com,,100.0,local_hint,1
+France,France,company,23,30.0,Q142,exact,France,,100.0,local_hint,1
+Brent,Brent,unknown,17,30.0,,unresolved,,,0.0,wikidata_search_disabled,0
+From,From,unknown,14,30.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Banks,Banks,unknown,11,30.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Venezuela,Venezuela,unknown,11,30.0,,unresolved,,,0.0,wikidata_search_disabled,0
+New,New,unknown,14,29.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Meanwhile,Meanwhile,unknown,27,29.0,,unresolved,,,0.0,wikidata_search_disabled,0
+elgooG,elgooG,technology,24,29.0,Q306623,exact,elgooG,,100.0,local_hint,1
+Pakistan,Pakistan,geography,19,29.0,Q843,exact,Pakistan,,100.0,local_hint,1
+Asian,Asian,unknown,13,29.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Powell,Powell,unknown,13,29.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Deep,Deep,unknown,12,29.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Alphabet,Alphabet,unknown,11,29.0,Q9779,exact,alphabet,,100.0,local_hint,1
+Trillion,Trillion,unknown,10,29.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Lockheed Martin,Lockheed Martin,unknown,10,29.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Microsoft Academic,Microsoft Academic,technology,24,28.0,Q28136779,exact,Microsoft Academic,,100.0,local_hint,1
+England,England,company,23,28.0,Q21,exact,England,,100.0,local_hint,1
+Google Traffic,Google Traffic,technology,23,28.0,Q16927666,exact,Google Traffic,,100.0,local_hint,1
+California,California,unknown,21,28.0,Q99,exact,California,,100.0,local_hint,1
+FTSE,FTSE,unknown,18,28.0,,unresolved,,,0.0,wikidata_search_disabled,0
+North Sea,North Sea,unknown,16,28.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Ford,Ford,unknown,13,28.0,,unresolved,,,0.0,wikidata_search_disabled,0
+oil,petroleum,material,23,27.0,Q22656,exact,petroleum,,100.0,local_hint,1
+Google Sky,Google Sky,technology,22,27.0,Q974700,exact,Google Sky,,100.0,local_hint,1
+Jerome Powell,Jerome Powell,unknown,14,27.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Warsh,Warsh,unknown,13,27.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Nigeria,Nigeria,unknown,11,27.0,,unresolved,,,0.0,wikidata_search_disabled,0
+MSN Games,MSN Games,technology,22,26.5,Q3049573,exact,MSN Games,,100.0,local_hint,1
+Tech,Tech,unknown,10,26.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Huawei,Huawei,unknown,9,26.4,,unresolved,,,0.0,wikidata_search_disabled,0
+Risk,Risk,unknown,9,26.4,,unresolved,,,0.0,wikidata_search_disabled,0
+Electric,Electric,unknown,10,26.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Next,Next,unknown,10,26.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Keir Starmer,Keir Starmer,unknown,21,25.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Lebanon,Lebanon,geography,19,25.5,Q822,exact,Lebanon,,100.0,local_hint,1
+Reuters,Reuters,unknown,18,25.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Silicon Valley,Silicon Valley,unknown,15,25.5,Q163820,exact,Silicon Valley,,100.0,local_hint,1
+Stellantis,Stellantis,unknown,13,25.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Covid,Covid,unknown,20,25.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Barclays,Barclays,company,12,25.0,Q245343,exact,Barclays,,100.0,local_hint,1
+Right Now,Right Now,unknown,9,24.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Reeves,Reeves,unknown,12,24.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Chevron,Chevron,unknown,10,24.5,Q319642,exact,Chevron Corporation,,100.0,local_hint,1
+Indian,Indian,unknown,10,24.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Qualcomm,Qualcomm,unknown,9,24.4,,unresolved,,,0.0,wikidata_search_disabled,0
+Moscow,Moscow,unknown,19,24.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Stack Exchange,Stack Exchange,technology,18,24.0,Q3495447,exact,Stack Exchange,,100.0,local_hint,1
+CoreWeave,CoreWeave,company,17,24.0,Q121875386,exact,CoreWeave,,100.0,local_hint,1
+IMF,IMF,unknown,15,24.0,,unresolved,,,0.0,wikidata_search_disabled,0
+High,High,unknown,11,24.0,,unresolved,,,0.0,wikidata_search_disabled,0
+WTI,WTI,unknown,9,23.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Galaxy,Galaxy,unknown,9,23.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Apple,Apple Inc.,company,19,23.5,Q312,exact,Apple Inc.,,100.0,local_hint,1
+People,People,unknown,17,23.5,,unresolved,,,0.0,wikidata_search_disabled,0
+US-Israel,US-Israel,unknown,20,23.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Those,those,unknown,19,23.0,Q15614921,exact,those,,100.0,local_hint,1
+Google Sites,Google Sites,technology,18,23.0,Q623456,exact,Google Sites,,100.0,local_hint,1
+French,French,unknown,16,23.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Africa,Africa,unknown,13,23.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Canada,Canada,company,12,23.0,Q16,exact,Canada,,100.0,local_hint,1
+Dow,Dow,unknown,8,22.8,,unresolved,,,0.0,wikidata_search_disabled,0
+Update,Update,unknown,8,22.7,,unresolved,,,0.0,wikidata_search_disabled,0
+Israeli,Israeli,unknown,21,22.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Google,Alphabet Inc.,company,18,22.5,Q20800404,exact,Alphabet Inc.,,100.0,local_hint,1
+US and Iran,US and Iran,unknown,14,22.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Bank of America,Bank of America,company,9,22.5,Q487907,exact,Bank of America,,100.0,local_hint,1
+Ireland,Ireland,company,9,22.5,Q27,exact,Ireland,,100.0,local_hint,1
+Years,Years,unknown,8,22.3,,unresolved,,,0.0,wikidata_search_disabled,0
+Analysis,Analysis,unknown,8,22.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Senate,Senate,unknown,13,22.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Dow Jones,Dow Jones,unknown,9,21.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Pro,Pro,unknown,9,21.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Smartphone,Smartphone,unknown,7,21.7,Q22645,exact,smartphone,,100.0,local_hint,1
+War,War,unknown,7,21.7,,unresolved,,,0.0,wikidata_search_disabled,0
+Sign,Sign,unknown,18,21.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Another,Another,unknown,14,21.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Putin,Putin,unknown,13,21.5,Q125999766,exact,Putin,,100.0,local_hint,1
+ExxonMobil,ExxonMobil,unknown,10,21.5,Q156238,exact,ExxonMobil,,100.0,local_hint,1
+Palantir,Palantir,unknown,8,21.5,Q19404767,exact,Palantir,,100.0,local_hint,1
+Gazette,Gazette,unknown,8,21.3,,unresolved,,,0.0,wikidata_search_disabled,0
+Citi,Citi,unknown,8,21.3,,unresolved,,,0.0,wikidata_search_disabled,0
+Basel,Basel,unknown,7,21.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Live Search,Live Search,technology,18,21.0,Q1146863,exact,Live Search,,100.0,local_hint,1
+Bing Webmaster Center,Bing Webmaster Center,technology,17,21.0,Q2889043,exact,Bing Webmaster Center,,100.0,local_hint,1
+Google Help Forums,Google Help Forums,technology,17,21.0,Q5583843,exact,Google Help Forums,,100.0,local_hint,1
+steel industry,steel industry,industry,16,21.0,Q3406654,exact,steel industry,,100.0,local_hint,1
+Air,Air,unknown,10,21.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Inflation,Inflation,unknown,10,21.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Texas,Texas,unknown,10,21.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Weather,Weather,unknown,8,20.8,,unresolved,,,0.0,wikidata_search_disabled,0
+Battery,Battery,unknown,8,20.8,,unresolved,,,0.0,wikidata_search_disabled,0
+Bing Videos,Bing Videos,technology,16,20.5,Q4914152,exact,Bing Videos,,100.0,local_hint,1
+like.com,like.com,technology,16,20.5,Q6547045,exact,like.com,,100.0,local_hint,1
+Hungary,Hungary,unknown,12,20.5,Q28,exact,Hungary,,100.0,local_hint,1
+Bank,Bank,unknown,10,20.5,Q22687,exact,bank,,100.0,local_hint,1
+RAM,RAM,unknown,11,20.3,,unresolved,,,0.0,wikidata_search_disabled,0
+Sports,Sports,unknown,7,20.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Just,Just,unknown,16,20.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Google Flights,Google Flights,technology,15,20.0,Q5583836,exact,Google Flights,,100.0,local_hint,1
+Bank of England,Bank of England,unknown,13,20.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Still,Still,unknown,12,20.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Samsung,Samsung Electronics,company,10,19.9,Q20718,exact,Samsung Electronics,,100.0,local_hint,1
+Deal,Deal,unknown,9,19.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Oracle,Oracle,unknown,9,19.9,,unresolved,,,0.0,wikidata_search_disabled,0
+Advanced Micro Devices,Advanced Micro Devices,unknown,7,19.7,,unresolved,,,0.0,wikidata_search_disabled,0
+LLY,LLY,unknown,7,19.7,,unresolved,,,0.0,wikidata_search_disabled,0
+Moderna,Moderna,unknown,7,19.7,,unresolved,,,0.0,wikidata_search_disabled,0
+Companies,Companies,unknown,10,19.5,,unresolved,,,0.0,wikidata_search_disabled,0
+ASX,ASX,unknown,7,19.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Despite,Despite,unknown,17,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Sway,Sway,technology,15,19.0,Q18199129,exact,Sway,,100.0,local_hint,1
+Congress,Congress,unknown,14,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Other,Other,unknown,14,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Spain,Spain,unknown,14,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Kyiv,Kyiv,unknown,13,19.0,Q1899,exact,Kyiv,,100.0,local_hint,1
+Starmer,Starmer,unknown,11,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+GSK,GSK,unknown,10,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Kevin Warsh,Kevin Warsh,unknown,10,19.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Military,Military,unknown,8,18.8,,unresolved,,,0.0,wikidata_search_disabled,0
+Winnipeg Free Press,Winnipeg Free Press,unknown,7,18.7,,unresolved,,,0.0,wikidata_search_disabled,0
+SK Hynix,SK Hynix,unknown,6,18.6,,unresolved,,,0.0,wikidata_search_disabled,0
+Ultra,Ultra,unknown,6,18.6,,unresolved,,,0.0,wikidata_search_disabled,0
+MSN Travel,MSN Travel,technology,15,18.5,Q4914149,exact,MSN Travel,,100.0,local_hint,1
+City,City,unknown,10,18.5,Q515,exact,city,,100.0,local_hint,1
+Iraq,Iraq,unknown,9,18.4,Q796,exact,Iraq,,100.0,local_hint,1
+Who,Who,unknown,10,18.3,,unresolved,,,0.0,wikidata_search_disabled,0
+Altman,Altman,unknown,8,18.3,,unresolved,,,0.0,wikidata_search_disabled,0
+Dutch,Dutch,unknown,7,18.2,,unresolved,,,0.0,wikidata_search_disabled,0
+South Africa,South Africa,unknown,7,18.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Best,Best,unknown,6,18.1,,unresolved,,,0.0,wikidata_search_disabled,0
+Dollar,Dollar,unknown,6,18.1,,unresolved,,,0.0,wikidata_search_disabled,0
+Northrop Grumman,Northrop Grumman,unknown,6,18.1,,unresolved,,,0.0,wikidata_search_disabled,0
+US and Israel,US and Israel,unknown,16,18.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Both,Both,unknown,14,18.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Instead,INSTEAD,unknown,14,18.0,Q4041077,exact,INSTEAD,,100.0,local_hint,1
+Microsoft Garage,Microsoft Garage,technology,14,18.0,Q20712437,exact,Microsoft Garage,,100.0,local_hint,1
+battery industry,battery industry,industry,14,18.0,Q99529212,exact,battery industry,,100.0,local_hint,1
+South Korea,South Korea,company,9,18.0,Q884,exact,South Korea,,100.0,local_hint,1
+Opinion,Opinion,unknown,6,18.0,,unresolved,,,0.0,wikidata_search_disabled,0
+Economic,Economic,unknown,7,17.7,,unresolved,,,0.0,wikidata_search_disabled,0
+DOJ,DOJ,unknown,7,17.6,,unresolved,,,0.0,wikidata_search_disabled,0
+Check,Check,unknown,6,17.6,,unresolved,,,0.0,wikidata_search_disabled,0
+LMT,LMT,unknown,6,17.6,,unresolved,,,0.0,wikidata_search_disabled,0
+Samsung Galaxy S26 Ultra,Samsung Galaxy S26 Ultra,unknown,6,17.6,,unresolved,,,0.0,wikidata_search_disabled,0
+Their,Their,unknown,16,17.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Most,Most,unknown,14,17.5,,unresolved,,,0.0,wikidata_search_disabled,0
+Netflix,Netflix,technology,8,17.3,Q907311,exact,Netflix,,100.0,local_hint,1
+Nils Pratley,Nils Pratley,unknown,7,17.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Gold,Gold,unknown,7,17.2,,unresolved,,,0.0,wikidata_search_disabled,0
+Egypt,Egypt,company,7,17.2,Q79,exact,Egypt,,100.0,local_hint,1
+Rubio,Rubio,unknown,6,17.1,,unresolved,,,0.0,wikidata_search_disabled,0

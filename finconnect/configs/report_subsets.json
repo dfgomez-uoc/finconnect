@@ -1,0 +1,45 @@
+{
+  "version": "subset-views-v1",
+  "views": [
+    {
+      "name": "by_profile",
+      "field": "profile",
+      "buckets": [
+        {"label": "graph",  "values": ["graph"]},
+        {"label": "bm25",   "values": ["bm25"]},
+        {"label": "vector", "values": ["vector"]},
+        {"label": "mixed",  "values": ["mixed", "hybrid"]}
+      ],
+      "narrative": "Main view: by benchmark design intent."
+    },
+    {
+      "name": "by_kind",
+      "field": "kind",
+      "buckets": [
+        {"label": "simple",   "values": ["simple"]},
+        {"label": "indirect", "values": ["indirect"]},
+        {"label": "multihop", "values": ["multihop"]}
+      ],
+      "narrative": "By query complexity."
+    },
+    {
+      "name": "by_domain",
+      "field": "domain",
+      "buckets": [
+        {"label": "semi",  "values": ["semi"]},
+        {"label": "cross", "values": ["cross"]}
+      ],
+      "narrative": "Single-sector vs cross-sector."
+    },
+    {
+      "name": "by_hub_density",
+      "field": "computed:hub_density",
+      "buckets": [
+        {"label": "high",  "rule": "max_seed_mentions >= 200"},
+        {"label": "mid",   "rule": "50 <= max_seed_mentions < 200"},
+        {"label": "low",   "rule": "max_seed_mentions < 50"}
+      ],
+      "narrative": "Hub-bias diagnostic: queries whose densest seed lives among the most mentioned graph nodes."
+    }
+  ]
+}

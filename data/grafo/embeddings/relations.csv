@@ -1,0 +1,23 @@
+relation_id,property_id,text,direction
+P31,P31,instance of,forward
+P749,P749,parent organization,forward
+P1056,P1056,product or material produced,forward
+P127,P127,owned by,forward
+P159,P159,headquarters location,forward
+P169,P169,chief executive officer,forward
+P17,P17,country,forward
+P1830,P1830,owner of,forward
+P355,P355,subsidiary,forward
+P452,P452,industry,forward
+P306,P306,regulator,forward
+P31_reverse,P31,instance of (reverse),reverse
+P749_reverse,P749,parent organization (reverse),reverse
+P1056_reverse,P1056,product or material produced (reverse),reverse
+P127_reverse,P127,owned by (reverse),reverse
+P159_reverse,P159,headquarters location (reverse),reverse
+P169_reverse,P169,chief executive officer (reverse),reverse
+P17_reverse,P17,country (reverse),reverse
+P1830_reverse,P1830,owner of (reverse),reverse
+P355_reverse,P355,subsidiary (reverse),reverse
+P452_reverse,P452,industry peer,reverse
+P306_reverse,P306,regulator (reverse),reverse

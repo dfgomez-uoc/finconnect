@@ -1,0 +1,1823 @@
+node_id,label,node_type,is_seed,source_system,node_family,wikidata_aliases
+Q280457,A9.com,entity,True,wikidata,technology,A9 search engine|Block View|BlockView
+Q128896,AMD,entity,True,wikidata,company,Advanced Micro Devices
+Q67,Airbus SAS,entity,True,wikidata,company,Airbus|Airbus Commercial Aircraft|Airbus GIE|Airbus Integrated Company SAS|Airbus SNC
+Q20800404,Alphabet Inc.,entity,True,wikidata,company,"abc.xyz|Alphabet company|Alphabet Inc|Alphabet Incorporated|Alphabet, Inc|Alphabet, Inc.|Google holding|Alphabet|Google"
+Q3884,Amazon,entity,True,wikidata,company,
+Q846570,Americans,entity,True,wikidata,unknown,Yanks|American|Yankees|American people|Americans (U.S.)|Statesian|U.S. Americans|U.S.-American|United States residents|United Statesian|United-Statesian|Usonians|أميركيون
+Q116758847,Anthropic,entity,True,wikidata,company,Anthropic PBC
+Q312,Apple Inc.,entity,True,wikidata,company,
+Q621610,Applied Materials,entity,True,wikidata,company,"APPLIED MATERIALS, INC. (Santa Clara, CA)"
+Q408,Australia,entity,True,wikidata,geography,'Straya|Down Under|Oz|Stria|Commonwealth of Australia|New Holland|Straya|Nova Hollandia|Aussieland|New Hollandia|Stralia|The Commonwealth of Australia
+Q739416,BAE Systems,entity,True,wikidata,company,BAE|BAE Systems plc
+Q795933,BG Group,entity,True,wikidata,company,BG Group plc
+Q152057,BP,entity,True,wikidata,company,BP Connect|BP P.L.C.|BP 2go|BP plc
+Q487907,Bank of America,entity,True,wikidata,company,BoA|BofA|Bank of America Corporation|BANK OF AMERICA CORPORATION
+Q245343,Barclays,entity,True,wikidata,company,Barclays Bank|Barclays (United Kingdom)|Barclays PLC
+Q956,Beijing,entity,True,wikidata,geography,Peking|BJ|Chi|Khanbalik|Khanbaliq|Ji|Pekin|Shun-t'ien|Zhongdu|Chi-ch'eng|Chi-ch’êng|Chi-cheng|Bei Jing Shi|Peking Shi|Beiping|Yanjing|Jicheng|Shuntian|Beijing Shi|Pei-p'ing|Peip'ing|Peiping|Chungtu|Shuntian Fu|Bākgīng|Beeijing|Chung-tu|Pak-kiann|Pe-king|Pei-ching|Pei-ping|Poh-cin|Shun-tien|Shuntianfu|Yan-ching|Yanking
+Q1330390,Big Oil,entity,True,wikidata,unknown,seven sisters|Supermajor
+Q2878637,Bing News,entity,True,wikidata,industry,
+Q4914152,Bing Videos,entity,True,wikidata,technology,Live Search Video
+Q2889043,Bing Webmaster Center,entity,True,wikidata,technology,Bing Webmaster Tools
+Q66,Boeing,entity,True,wikidata,company,"Boeing Company|The Boeing Company (Chicago, IL)|United Aircraft and Transport Corp"
+Q223142,Box Office Mojo,entity,True,wikidata,technology,boxofficemojo.com|boxofficemojo
+Q555925,Broadcom,entity,True,wikidata,company,
+Q4830453,Business,entity,True,wikidata,unknown,businesses
+Q99,California,entity,True,wikidata,geography,"The Golden State|CA|Golden State|State of California|California, United States|Cal.|Cali.|Calif.|US-CA"
+Q16,Canada,entity,True,wikidata,geography,Can
+Q115564437,ChatGPT,entity,True,wikidata,technology,Chat generative pre-trained transformer|Chat Generative Pre-trained Transformer|Chat GPT|Chat.openai.com|Chat.openai.com/chat|Chatbot Generative Pre-trained Transformer|Chatbot GPT|GPTChat|chatgpt.com
+Q319642,Chevron Corporation,entity,True,wikidata,company,Chevron|Chevron México|Standard Oil of California
+Q332268,Ciao,entity,True,wikidata,technology,Ciao.co.uk
+Q42830,Cisliano,entity,True,wikidata,unknown,
+Q219508,Citigroup,entity,True,wikidata,company,City Bank of New York|Citi Bank|Citigroup Inc.
+Q214763,ConocoPhillips,entity,True,wikidata,company,Continental Oil Company|Conoco Phillips
+Q121875386,CoreWeave,entity,True,wikidata,company,
+Q66048,Deutsche Bank,entity,True,wikidata,company,DB|German Bank
+Q5275948,Digital Photography Review,entity,True,wikidata,technology,DPReview|dpreview.com
+Q128577,ENEOS Holdings,entity,True,wikidata,company,JX Holdings|JXTG Holdings
+Q79,Egypt,entity,True,wikidata,geography,Misr|Republic of Egypt|Arab Rep. Egypt|Arab Republic of Egypt|Rep. Egypt
+Q43896148,Eli Lilly,entity,True,wikidata,company,
+Q317521,Elon Musk,entity,True,wikidata,person,Elon Reeve Musk
+Q21,England,entity,True,wikidata,geography,"ENG|England, UK|England, United Kingdom"
+Q46,Europe,entity,True,wikidata,unknown,European Continent|European continent|European Peninsula|Old Continent|The Old Continent
+Q156238,ExxonMobil,entity,True,wikidata,company,Exxon Mobil Corp.
+Q776845,FeedBurner,entity,True,wikidata,technology,feedburner.com
+Q356212,Fossil,entity,True,wikidata,company,"Fossil Group|Fossil Group, Inc."
+Q142,France,entity,True,wikidata,geography,French Republic
+Q502940,General Dynamics,entity,True,wikidata,company,
+Q81965,General Motors,entity,True,wikidata,company,GM|General Motors Corporation
+Q183,Germany,entity,True,wikidata,geography,Federal Republic of Germany
+Q193326,Goldman Sachs,entity,True,wikidata,company,"Goldman Sachs & Co. (US)|Goldman Sachs and Co.|Goldman Sachs Group|GSCO|The Goldman Sachs Group|The Goldman Sachs Group, Inc.|Goldman"
+Q95,Google,entity,True,wikidata,company,Big G
+Q2067785,Google Alerts,entity,True,wikidata,technology,
+Q220577,Google Analytics,entity,True,wikidata,technology,
+Q476786,Google Buzz,entity,True,wikidata,technology,Google Buzz service|Buzz by Google
+Q1827543,Google Chrome Experiments,entity,True,wikidata,technology,Chrome Experiment|chromeexperiments.com
+Q963120,Google Developers,entity,True,wikidata,technology,
+Q1198691,Google Finance,entity,True,wikidata,technology,
+Q5583836,Google Flights,entity,True,wikidata,technology,Flights
+Q5583843,Google Help Forums,entity,True,wikidata,technology,
+Q431241,Google Labs,entity,True,wikidata,technology,
+Q2737191,Google Mars,entity,True,wikidata,technology,
+Q2327932,Google Moon,entity,True,wikidata,technology,
+Q12020,Google News,entity,True,wikidata,industry,news.google.com
+Q1537691,Google Optimize,entity,True,wikidata,technology,
+Q494817,Google Scholar,entity,True,wikidata,technology,scholar.google.com
+Q1433417,Google Shopping,entity,True,wikidata,technology,Froogle|Google Product Search|Google Products
+Q623456,Google Sites,entity,True,wikidata,technology,JotSpot
+Q974700,Google Sky,entity,True,wikidata,technology,
+Q16927666,Google Traffic,entity,True,wikidata,technology,
+Q847115,Google Trends,entity,True,wikidata,technology,GoogleTrends|trends.google.com
+Q5583801,Google Workspace Marketplace,entity,True,wikidata,technology,G Suite Marketplace|Google Apps Marketplace
+Q356,Google+,entity,True,wikidata,technology,G+|Google Plus
+Q5449851,Graphiq,entity,True,wikidata,technology,"Graphiq, Inc.|graphiq.com"
+Q190464,HSBC,entity,True,wikidata,company,Bital|Hong Kong and Shanghai Banking Corporation|Hongkong and Shanghai Banking Corporation Limited|HSBC Bank USA|HSBC Holdings plc
+Q1431491,His,entity,True,wikidata,company,
+Q888643,Hormuz,entity,True,wikidata,geography,New Hormuz
+Q28,Hungary,entity,True,wikidata,geography,
+Q4041077,INSTEAD,entity,True,wikidata,unknown,
+Q668,India,entity,True,wikidata,geography,Al Hind|Bharatvarsh|Tenjiku|Bharat Ganarajya|Indostan|Republic of India|Bharat|Hindustan|Bharata|Tianzhu|Hindoostan
+Q673231,Ineos,entity,True,wikidata,company,INEOS Group Holdings|Ineos Group Limited
+Q248,Intel,entity,True,wikidata,company,INTC|Intel Corporation|N M Electronics|Intel Corp|Intel Corp.
+Q1666934,International Standard Industrial Classification,entity,True,wikidata,unknown,ISIC|International Standard Industrial Classification of All Economic Activities
+Q794,Iran,entity,True,wikidata,geography,Islamic Rep. Iran|Islamic Republic of Iran|Persia|IRI|ir
+Q796,Iraq,entity,True,wikidata,geography,Republic of Iraq|iq
+Q27,Ireland,entity,True,wikidata,geography,Éire|Republic of Ireland|Hibernia|Southern Ireland|Irish Republic
+Q801,Israel,entity,True,wikidata,geography,State of Israel|ISR|IL|il|Yisrael
+Q192314,JPMorgan Chase,entity,True,wikidata,company,JPMC|Bank of the Manhattan Company|JP Morgan|JP Morgan Chase|JPMorgan
+Q17,Japan,entity,True,wikidata,geography,Land of the Rising Sun|Nippon|Nihon|Iapan|Iapon|Land of Rising Sun|Nihon-koku|Nippon-koku|State of Japan
+Q915496,John Wood Group plc,entity,True,wikidata,company,John Wood Group|Wood Group|Wood.
+Q1899,Kyiv,entity,True,wikidata,geography,Kiev|Kiou|Kief|Kiew|Kieff|Kiof|Kioff|Kiovia|Kiow|Kiowia|Kiyev|Kyïv|Kyiw|Kyjiv|Kyjiw|Kyyiv|Kyїv|Київ
+Q822,Lebanon,entity,True,wikidata,geography,lb|Lebanese Republic|Lubnan|Republic of Lebanon|State of Lebanon
+Q213660,LinkedIn,entity,True,wikidata,technology,LinkedIn.com
+Q1146863,Live Search,entity,True,wikidata,technology,Windows Live Search
+Q7240,Lockheed Martin,entity,True,wikidata,company,Lockheed|Lockheed-Martin|LockMart
+Q92561,London,entity,True,wikidata,geography,"London, ON|City of London|London, Ontario"
+Q329347,Lukoil,entity,True,wikidata,company,LUKoil|Lukoil OAO|PJSC LUKOIL
+Q6717831,MSN China,entity,True,wikidata,technology,
+Q3049573,MSN Games,entity,True,wikidata,technology,Internet Gaming Zone|MSN Games by Zone.com|MSN Gaming Zone|Zone.com
+Q2118736,MSN Groups,entity,True,wikidata,technology,
+Q4914149,MSN Travel,entity,True,wikidata,technology,Bing Travel
+Q738867,Maipo River,entity,True,wikidata,unknown,
+Q1347782,Marvell Technology,entity,True,wikidata,company,"Marvell|Marvell (United States)|Marvell Technology Group|Marvell Technology, Inc."
+Q380,Meta,entity,True,wikidata,company,
+Q1197548,Micron Technology,entity,True,wikidata,company,"Micron Technology, Inc.|Micron"
+Q2283,Microsoft,entity,True,wikidata,company,
+Q28136779,Microsoft Academic,entity,True,wikidata,technology,academic.microsoft.com
+Q848985,Microsoft Developer Network,entity,True,wikidata,technology,"MSDN|MSDN, Microsoft Developer Network"
+Q20712437,Microsoft Garage,entity,True,wikidata,technology,
+Q7204,Middle East,entity,True,wikidata,unknown,Mid East|Mideast
+Q859510,Middle East Airlines - Air Liban,entity,True,wikidata,company,MEA|Middle East|ME|Middle East Airlines – Air Liban S.A.L.|Middle East Airlines – Air Liban SAL|Middle East Airlines Air Liban SAL
+Q17081612,Moderna,entity,True,wikidata,company,"Moderna Therapeutics|Moderna Therapeutics, Inc.|Moderna, Inc."
+Q334204,Morgan Stanley,entity,True,wikidata,company,Morgan Stanley & Co.|MorganStanley
+Q907311,Netflix,entity,True,wikidata,technology,
+Q502991,Neustadt,entity,True,wikidata,geography,
+Q329953,Northrop Grumman Corporation,entity,True,wikidata,company,
+Q182477,Nvidia,entity,True,wikidata,company,nVidia|NVIDIA
+Q21708200,OpenAI,entity,True,wikidata,company,
+Q650039,Our,entity,True,wikidata,company,
+Q219136,Outlook.com,entity,True,wikidata,technology,Outlook|HoTMaiL|Microsoft Hotmail|MSN Hotmail|Windows Live Hotmail
+Q718194,PDVSA,entity,True,wikidata,company,Petroleos de Venezuela|Petróleos de Venezuela|Petroleos de Venezuela SA|Petroleum of Venezuela
+Q843,Pakistan,entity,True,wikidata,geography,Islamic Republic of Pakistan|Republic of Pakistan|Hồi Quốc|Tây Hồi|PAK|pk
+Q19404767,Palantir,entity,True,wikidata,unknown,
+Q56276186,Peloton,entity,True,wikidata,company,"Peloton Interactive, Inc."
+Q210047,Petrobras,entity,True,wikidata,company,Petróleo Brasileiro S.A.|Petroleo Brasileiro SA
+Q206921,Pfizer,entity,True,wikidata,company,"PFE|Pfizer Inc.|Pfizer, Inc."
+Q125999766,Putin,entity,True,wikidata,unknown,The Vor in Law
+Q12013,Q12013,entity,True,wikidata,technology,Where 2 Technologies
+Q14799884,Q14799884,entity,True,wikidata,technology,
+Q364,Q364,entity,True,wikidata,technology,
+Q3903488,Q3903488,entity,True,wikidata,technology,HoTMaiL|Microsoft Hotmail|MSN Hotmail|Outlook.com|Windows Live Hotmail
+Q4740860,Q4740860,entity,True,wikidata,technology,
+Q48817537,Q48817537,entity,True,wikidata,technology,
+Q7854718,Q7854718,entity,True,wikidata,technology,
+Q866,Q866,entity,True,wikidata,technology,www.youtube.com|youtu.be|Youtube.com|YouTube.com
+Q9334,Q9334,entity,True,wikidata,technology,
+Q544847,Qualcomm,entity,True,wikidata,company,"QCOM (NASDAQ)|Qualcomm Incorporated|QUALCOMM Incorporated (San Diego, CA)|Qualcomm, Inc.|QUALity COMMunications"
+Q156644,Raytheon,entity,True,wikidata,company,Raytheon Company|The Raytheon Company
+Q908931,Reliance Industries Limited,entity,True,wikidata,company,Reliance|RIL|Reliance Industries
+Q159,Russia,entity,True,wikidata,geography,Russian Federation|Federation of Russia
+Q7737,Russian,entity,True,wikidata,unknown,Russian language|Russkiy|Russkiy yazyk
+Q20718,Samsung Electronics,entity,True,wikidata,company,"Samsung|Samsung Electric Industries|Samsung Electronics Co.|Samsung Electronics Co., Ltd|Samsung Electronics Co., Ltd.|Samsung Electronics Co., Ltd. (Suwon-si)|Samsung Electronics Ltd|Samsung Semiconductor|SΛMSUNG"
+Q846914,Santos,entity,True,wikidata,company,Santos Limited|SANTOS LIMITED
+Q905998,Sasol,entity,True,wikidata,company,Sasol Limited|Sasol Ltd
+Q679322,Saudi Aramco,entity,True,wikidata,company,Arabian-American Oil Company|Aramco|Saudi Arabian Oil Company|Saudi Arabian Oil Company (Dhahran)|Saudi Arabian Oil Group
+Q1082029,She,entity,True,wikidata,unknown,
+Q154950,Shell,entity,True,wikidata,company,RDS|Royal Dutch Shell
+Q277115,Showa Shell Sekiyu,entity,True,wikidata,company,"Shell|RS Energy Co., Ltd.|Showa Shell|Showa Shell Sekiyu K.K."
+Q163820,Silicon Valley,entity,True,wikidata,unknown,"Silicon Valley, CA|Silicon Valley, California"
+Q7808625,Slack Technologies,entity,True,wikidata,technology,"Slack|Slack Technologies, Inc.|Tiny Speck"
+Q22688437,Souq.com,entity,True,wikidata,technology,Souq
+Q884,South Korea,entity,True,wikidata,geography,Daehanminguk|Korea Republic|Rep. Korea|S. Korea|Republic of Korea|Silla|Choson|Korea (South)|Hanguk|Daehan Minguk
+Q193701,SpaceX,entity,True,wikidata,company,Space Exploration Technologies Corp.|Space Exploration Technologies Corporation
+Q3495447,Stack Exchange,entity,True,wikidata,technology,StackExchange|stackexchange.com|The Stack Exchange Network
+Q79883,Strait of Hormuz,entity,True,wikidata,unknown,SoH|Strait of Ormus|Strait of Ormuz
+Q18199129,Sway,entity,True,wikidata,technology,Microsoft Sway|Office Sway
+Q201787,Swiss National Library,entity,True,wikidata,facility,SNL|SNB|NL|SZ|SLB|BNS
+Q7663628,System Center Advisor,entity,True,wikidata,technology,Microsoft System Center Advisor|systemcenteradvisor.com
+Q713418,TSMC,entity,True,wikidata,company,"Taiwan Semiconductor|Táiwān Jītǐ Diànlù Zhìzào Gōngsī|Taiwan Semiconductor Co., Ltd.|TAIWAN SEMICONDUCTOR MANUFACTURING CO., LTD. (Hsinchu)|Taiwan Semiconductor Manufacturing Corporation|Tsmc"
+Q865,Taiwan,entity,True,wikidata,geography,"TPE|ROC|Chinese Taipei|TWN|Free China|Taiwan ROC|Chunghwa Minkuo|Chunghwa Minkwo|The ROC|Formosa|Republic of China (Taiwan)|TW|Republic of China|Nationalist China|China, Republic of|Chinese Republic"
+Q3616,Tehran,entity,True,wikidata,geography,Tehran|Teheran|Ṭihrán
+Q478214,Tesla,entity,True,wikidata,company,"Tesla Inc.|Tesla, Inc."
+Q154037,TotalEnergies,entity,True,wikidata,company,CFP|Total|Compagnie Française des Pétroles|Total − CFP|Total − Compagnie Française des Pétroles|TotalFina|TotalFinaElf
+Q1537675,Trimble 3D Warehouse,entity,True,wikidata,technology,
+Q109030760,Trump Media & Technology Group,entity,True,wikidata,company,TMTG
+Q109001687,Truth Social,entity,True,wikidata,technology,TRUTH Social|TruthSocial
+Q212,Ukraine,entity,True,wikidata,geography,Ukrainia|Ukraina|Ukr.|Ukraïna
+Q8798,Ukrainian,entity,True,wikidata,unknown,Ukrainska|Ukrainian language
+Q30,United States,entity,True,wikidata,geography,America|the United States|United States of America|the USA|Murica|U.S.A.|U.S.|Merica|the States|the U.S.|the U.S. of A|the U.S. of America|the U.S.A.|the United States of America|the US|the US of A|the US of America|U. S.|U. S. A.|U.S. of America|US of A|US of America
+Q1283291,Valero Energy,entity,True,wikidata,company,Valero Energy Corporation
+Q1223,Washington,entity,True,wikidata,geography,WA|Evergreen State|State of Washington|US-WA|Washington (state)|Washington State
+Q130556185,White House,entity,True,wikidata,company,"White House, s.r.o."
+Q113193939,Why,entity,True,wikidata,industry,
+Q9779,alphabet,entity,True,wikidata,unknown,ABC|alphabetic writing system
+Q485396,analytics,entity,True,wikidata,technology,data analytics
+Q11660,artificial intelligence,entity,True,wikidata,technology,AI|intelligent machine|AI software|artificial Intelligence|artificial smartness|artificially intelligent|artificially intelligent beings|computational rationality|machine intelligence|machine thought|machine understanding|machines that can think|simulated intelligence|artificial stupidity|AI science
+Q184199,automation,entity,True,wikidata,industry,auto|automatic control
+Q190117,automotive industry,entity,True,wikidata,unknown,"manufacture of motor vehicles, trailers and semi-trailers|Automobile industry and trade|ISIC 29|NACE 29|motor vehicle industry"
+Q22687,bank,entity,True,wikidata,unknown,financial institution
+Q99529212,battery industry,entity,True,wikidata,industry,
+Q3575260,bijou,entity,True,wikidata,unknown,costume jewelry|piece of jewelry
+Q131784011,biopharmaceutical company,entity,True,wikidata,unknown,biopharma company
+Q12303494,biotechnology industry,entity,True,wikidata,industry,biotech industry
+Q515,city,entity,True,wikidata,unknown,cities
+Q56557504,city of Iran,entity,True,wikidata,unknown,
+Q1067601,computer industry,entity,True,wikidata,unknown,
+Q73768396,consumer electronics industry,entity,True,wikidata,industry,
+Q167037,corporation,entity,True,wikidata,unknown,corporated entity|Corp.|Co.
+Q806718,economics of banking,entity,True,wikidata,industry,banking
+Q1326885,electrical industry,entity,True,wikidata,industry,electric appliances industry|electrotechnical industry
+Q306623,elgooG,entity,True,wikidata,technology,Google mirror
+Q6881511,enterprise,entity,True,wikidata,unknown,company|firm|undertaking|enterprises|companies|firms|business enterprise|undertakings|business enterprises
+Q57774188,financial sector,entity,True,wikidata,industry,finance industry|financial industry|financial institutions|financial services industry|financial services sector
+Q4039596,google.by,entity,True,wikidata,technology,
+Q11661,information technology,entity,True,wikidata,technology,I.T.|IT|info tech|Shelf:Information technology
+Q1389311,integrated device manufacturer,entity,True,wikidata,unknown,semiconductor manufacturer|IDM|Integrated Device Manufacturer|semiconductor manufacturing company
+Q6312959,junglee.com,entity,True,wikidata,technology,Junglee
+Q6547045,like.com,entity,True,wikidata,technology,
+Q323461,musk,entity,True,wikidata,unknown,
+Q22656,petroleum,entity,True,wikidata,material,Petroleum|oil|crude oil|black gold|conventional oil|fossil oil|fossil-oil|pampetro|petrol oil|raw oil
+Q507443,pharmaceutical industry,entity,True,wikidata,unknown,drug industry|pharma|pharma industry|pharmaceutical wholesaler|Pharmaceuticals industry
+Q1153767,platform as a service,entity,True,wikidata,industry,aPaaS|application platform as a service|PaaS
+Q891723,public company,entity,True,wikidata,unknown,public corporation|listed company|publicly traded company|publicly listed company|publicly held company
+Q872,radio,entity,True,wikidata,industry,
+Q2986369,semiconductor industry,entity,True,wikidata,industry,semiconductor manufacturing industry
+Q22645,smartphone,entity,True,wikidata,unknown,smartphones|smart phone
+Q2045936,so.cl,entity,True,wikidata,technology,
+Q1058914,software company,entity,True,wikidata,unknown,software development company|tech company|computer software company|software house|software enterprise|tech enterprise
+Q638608,software development,entity,True,wikidata,technology,
+Q880371,software industry,entity,True,wikidata,unknown,tech industry|computer software industry
+Q15847894,solar industry,entity,True,wikidata,unknown,
+Q4234985,space-based economy,entity,True,wikidata,industry,
+Q3406654,steel industry,entity,True,wikidata,industry,
+Q18388277,technology company,entity,True,wikidata,unknown,IT company|tech company|IT firm
+Q21157865,technology industry,entity,True,wikidata,unknown,tech industry
+Q418,telecommunications,entity,True,wikidata,technology,electric communications
+Q15614921,those,entity,True,wikidata,technology,aquellas|aquellos|あの|あれ
+Q24063850,.NET My Services,entity,False,wikidata,unknown,HailStorm|Microsoft HailStorm
+Q20571273,.bing,entity,False,wikidata,unknown,dot bing
+Q2617469,.free,entity,False,wikidata,unknown,dot free
+Q20573011,.gle,entity,False,wikidata,unknown,
+Q20573262,.google,entity,False,wikidata,unknown,dot google
+Q24033137,.yamaxun,entity,False,wikidata,unknown,dot yamaxun
+Q25550681,.zappos,entity,False,wikidata,unknown,dot zappos
+Q16049689,.みんな,entity,False,wikidata,unknown,.xn--q9jyb4c
+Q4546763,108 North State Street,entity,False,wikidata,facility,
+Q170438,111 Eighth Avenue,entity,False,wikidata,unknown,Commerce Building|Union Inland Terminal #1
+Q2807962,1500 Louisiana Street,entity,False,wikidata,unknown,1500 Louisiana St.|Enron Center South
+Q5453029,1st Franklin Financial,entity,False,wikidata,company,1st Franklin Financial Corporation|First Franklin Financial Corp
+Q116002,200 West Street,entity,False,wikidata,unknown,Goldman Sachs Tower
+Q2275601,30 Hudson Street,entity,False,wikidata,unknown,Goldman Sachs Tower
+Q3538182,388 Greenwich Street,entity,False,wikidata,unknown,
+Q4639808,505 Montgomery Street,entity,False,wikidata,unknown,
+Q247887,60 Wall Street,entity,False,wikidata,unknown,
+Q572887,8 Canada Square,entity,False,wikidata,unknown,HSBC Tower|HSBC Group Head Office
+Q58641733,ABSA Group Limited,entity,False,wikidata,company,1986/003934/06|Absa Bank
+Q288170,ACDelco,entity,False,wikidata,company,A.C. Delco|AC Delco|AC Spark Plug|AC-Delco|Delco Moraine|Delco United|Delco-Moraine|United Motors Company|United Motors Corporation|United Motors Service
+Q33083031,AMD EPYC,entity,False,wikidata,unknown,EPYC|Epyc|AMD Epyc|Extreme Performance Yield Computing
+Q12047069,AMD microprocessor,entity,False,wikidata,unknown,AMD central processing unit|AMD CPU|AMD processor
+Q304769,ARCO,entity,False,wikidata,company,Arco|Atlantic Research Corporation|Atlantic Richfield Company
+Q2819394,AS 24,entity,False,wikidata,unknown,
+Q213849,ATI Technologies,entity,False,wikidata,company,ATI|Array Technologies Incorporated|Array Technology Incorporated
+Q4664033,Abbey Life,entity,False,wikidata,company,Abbey Life Assurance|Abbey Life Assurance Company|Abbey Life Assurance Company Limited|Lloyds Abbey Life
+Q318128,AbeBooks,entity,False,wikidata,company,Abe Books|Abe's Books
+Q36405,Aberdeen,entity,False,wikidata,geography,"Granite City|The Silver City|Aberdeen, Scotland|Aiberdeen|Aiberdein|Obar Dheathain"
+Q4670132,Abu Dhabi Gas Industries Limited,entity,False,wikidata,company,
+Q4673224,Aces Studio,entity,False,wikidata,company,
+Q344341,Activision Blizzard,entity,False,wikidata,company,"Activision Blizzard, Inc.|Activision|Blizzard"
+Q1318441,AdMob,entity,False,wikidata,company,
+Q83473736,Adani Green Energy,entity,False,wikidata,company,AGEL|Adani Green Energy Limited
+Q106206007,Adani Total Gas Limited,entity,False,wikidata,company,
+Q5112,Adelaide,entity,False,wikidata,geography,"Adelaide, South Australia|Adelaide, Australia|Adelaide, S. Aust.|Adelaide, SA"
+Q4687942,Aera Energy,entity,False,wikidata,company,
+Q889,Afghanistan,entity,False,wikidata,geography,Affghanistan|Affghanisthan|Affghaunistan|Afghania|Afghanisthan|Afghaunistan|Afghaunistaun
+Q392357,Ageia,entity,False,wikidata,company,"ageia|Ageia Technologies, Inc."
+Q112081321,Agouron Pharmaceuticals,entity,False,wikidata,company,"Agouron Pharmaceuticals, Inc."
+Q406828,Air Astana,entity,False,wikidata,company,KC|KZR
+Q26936286,AirPods,entity,False,wikidata,unknown,Apple AirPods
+Q28971301,Airbus (India),entity,False,wikidata,company,
+Q426074,Airbus A220,entity,False,wikidata,unknown,A220|Bombardier CS300|Bombardier CS100|Bombardier CSeries
+Q6437,Airbus A300,entity,False,wikidata,unknown,A300
+Q6471,Airbus A310,entity,False,wikidata,unknown,A310|A300B10
+Q6475,Airbus A320 family,entity,False,wikidata,unknown,Airbus A318/319/320/321/ACJ
+Q6478,Airbus A330,entity,False,wikidata,unknown,A330|A330ceo
+Q6481,Airbus A340,entity,False,wikidata,unknown,A340|Airbus 340
+Q6484,Airbus A350,entity,False,wikidata,unknown,A350
+Q5830,Airbus A380,entity,False,wikidata,unknown,A380|A380neo|A380plus
+Q1163412,Airbus Corporate Jets,entity,False,wikidata,unknown,
+Q888608,Airbus Military,entity,False,wikidata,company,
+Q4698480,Airbus Operations S.A.S.,entity,False,wikidata,unknown,
+Q4698479,Airbus ProSky,entity,False,wikidata,unknown,
+Q2311,Airbus SE,entity,False,wikidata,company,EADS|European Aeronautic Defence and Space Company|Airbus Group|Airbus Group NV|Airbus Group SE
+Q36363805,Airbus Training Centre Europe,entity,False,wikidata,unknown,
+Q408396,Airbus Transport International,entity,False,wikidata,company,
+Q107150954,Aktiengesellschaft für Vermögensverwertung,entity,False,wikidata,company,
+Q63400080,Albert Bourla,entity,False,wikidata,person,A. Bourla
+Q230051,Alexa Internet,entity,False,wikidata,facility,"Alexa|Alexa Internet, Inc.|alexa.com"
+Q2336640,Aliiolani Hale,entity,False,wikidata,facility,
+Q63481268,Alooma,entity,False,wikidata,company,
+Q2552512,Alteon Training,entity,False,wikidata,unknown,
+Q48732422,Amazon Air,entity,False,wikidata,company,
+Q456078,Amazon Appstore,entity,False,wikidata,company,Amazon App Store
+Q22906322,Amazon Books,entity,False,wikidata,company,Amazon Physical Stores
+Q73136962,Amazon Czech Republic Services,entity,False,wikidata,company,
+Q18511815,Amazon Echo,entity,False,wikidata,industry,Echo|Echo Dot
+Q73136791,Amazon Europe Core,entity,False,wikidata,company,Amazon Europe Core SARL
+Q16203668,Amazon Fire TV,entity,False,wikidata,unknown,Fire TV|Fire TV Cube|Fire TV Stick|Fire TV Stick 4K|Fire TV Stick 4K Max|fireTV
+Q4740834,Amazon Fresh,entity,False,wikidata,company,
+Q27676067,Amazon Go,entity,False,wikidata,company,AmazonGo
+Q42323573,Amazon HQ2,entity,False,wikidata,facility,HQ2
+Q4042525,Amazon Lab126,entity,False,wikidata,company,Lab126
+Q58196054,Amazon Logistic Prague,entity,False,wikidata,company,Amazon Logistic Prague s.r.o.
+Q67937344,Amazon Logistics,entity,False,wikidata,unknown,AMZL
+Q4740868,Amazon MGM Studios,entity,False,wikidata,company,Amazon Studios
+Q21086634,Amazon Prime,entity,False,wikidata,technology,
+Q15279566,Amazon Prime Air,entity,False,wikidata,company,Prime Air
+Q4740856,Amazon Prime Video,entity,False,wikidata,unknown,Amazon Instant Video|Amazon Unbox|Amazon Video|Amazon Video On Demand
+Q4740865,Amazon Publishing,entity,False,wikidata,company,Amazon Content Services|APub
+Q6418754,Amazon Robotics,entity,False,wikidata,company,Amazon Robotics LLC|Kiva Systems
+Q2593067,Amazon S3,entity,False,wikidata,unknown,S3|Amazon Simple Storage Service
+Q48596158,Amazon Spheres,entity,False,wikidata,facility,The Spheres|Seattle Spheres
+Q21175463,Amazon Technologies,entity,False,wikidata,company,"Amazon Technologies, Inc.|Amazon Technologies, Inc. (Seattle, WA)"
+Q21015905,Amazon Tower I,entity,False,wikidata,facility,Doppler|Rufus 2.0 Block 14
+Q101521965,Amazon University Esports,entity,False,wikidata,company,
+Q456157,Amazon Web Services,entity,False,wikidata,company,"AWS|Amazon Web Services, Inc."
+Q124609769,Amazon.com,entity,False,wikidata,technology,
+Q468574,"American Legation, Tangier",entity,False,wikidata,unknown,
+Q19938961,Amin H. Al-Nasser,entity,False,wikidata,person,Amin H. Nasser|Amin Hassan Nasser|Amin Nasser
+Q465952,Amoco,entity,False,wikidata,company,Standard Oil Company of Indiana|Amoco Corporation|BP Amoco
+Q5779930,Amuay refinery,entity,False,wikidata,facility,
+Q432929,Andrew Grove,entity,False,wikidata,person,Andras Istvan Grof|András István Gróf|Andrew Stephen Grove|Andy Grove
+Q94,Android,entity,False,wikidata,unknown,
+Q4759462,Android sculptures,entity,False,wikidata,unknown,Android dessert statues|Android lawn sculptures|Android statues
+Q41812531,Andy Jassy,entity,False,wikidata,person,Andrew Jassy
+Q21592167,Anglo Saxon Petroleum,entity,False,wikidata,company,Anglo-Saxon Petroleum|Anglo-Saxon Petroleum Co Ltd|Anglo-Saxon Petroleum Company
+Q2893391,Anobit,entity,False,wikidata,company,Anobit Technolgies
+Q28037596,Anschütz,entity,False,wikidata,company,Anschütz & Co.|Anschütz GmbH|Raytheon Anschütz
+Q111464892,Apple Czech,entity,False,wikidata,company,
+Q29000247,Apple Germany,entity,False,wikidata,company,
+Q29000259,Apple Israel,entity,False,wikidata,company,
+Q137672799,Apple Korea,entity,False,wikidata,company,
+Q18010990,Apple Pay,entity,False,wikidata,unknown,ApplePay|Pay
+Q105810600,Apple Sales International,entity,False,wikidata,company,ASI
+Q421253,Apple Store,entity,False,wikidata,facility,Apple Retail Store
+Q270285,Apple TV,entity,False,wikidata,unknown,iTV|AppleTV
+Q18010946,Apple Watch,entity,False,wikidata,unknown,AppleWatch|iWatch| Watch
+Q28974288,Applied Materials (Israel),entity,False,wikidata,company,
+Q28974289,Applied Materials (Singapore),entity,False,wikidata,company,
+Q116971629,Applied Materials India,entity,False,wikidata,company,
+Q4784012,Aramco Financial Services Company,entity,False,wikidata,company,
+Q4784015,Aramco Training Services,entity,False,wikidata,company,Company
+Q26203805,Arlanxeo,entity,False,wikidata,company,
+Q4793700,Armor Holdings,entity,False,wikidata,company,
+Q9630766,Arrow Energy,entity,False,wikidata,company,Arrow Energy International
+Q4856031,Arvest Tower,entity,False,wikidata,unknown,Bank of America Center
+Q4807249,Askville,entity,False,wikidata,technology,
+Q390562,Athlon,entity,False,wikidata,unknown,AMD Athlon
+Q176856,Atlas Elektronik,entity,False,wikidata,company,
+Q366651,Audible,entity,False,wikidata,technology,Audible Inc|Audible.com
+Q16559,Austin,entity,False,wikidata,facility,"Austin, TX|Austin, Texas"
+Q16835875,AuthenTec,entity,False,wikidata,company,
+Q2277744,Avanade,entity,False,wikidata,unknown,
+Q725967,Azure,entity,False,wikidata,unknown,Azul|Windows Azure|Microsoft Azure|Azure Services Plattform|Windows Azure Platform
+Q4834519,BAE Systems AB,entity,False,wikidata,company,Hägglunds|BAE Systems (Sweden)
+Q4834515,BAE Systems Australia,entity,False,wikidata,company,
+Q4834520,"BAE Systems Electronics, Intelligence & Support",entity,False,wikidata,company,BAE Systems Electronic Systems|BAE Systems Electronics|BAE Systems Electronics Limited|BAE Systems ES
+Q4834524,BAE Systems Inc.,entity,False,wikidata,company,
+Q4834527,BAE Systems Maritime – Naval Ships,entity,False,wikidata,company,
+Q3631692,BAE Systems Platforms & Services,entity,False,wikidata,company,BAE Systems Land & Armaments|BAE Systems Land & Armaments Inc.|BAE Systems Land Systems|BAE Systems North America
+Q795469,BATS Global Markets,entity,False,wikidata,company,"BATS|Bats Global Markets, Inc"
+Q20659273,BP Europa SE,entity,False,wikidata,company,
+Q28974620,BP Exploration (Alaska),entity,False,wikidata,company,
+Q30338208,BP Gas Europe,entity,False,wikidata,company,
+Q30338210,BP Norge,entity,False,wikidata,company,BP Norway
+Q643536,BahnTower,entity,False,wikidata,unknown,
+Q398,Bahrain,entity,False,wikidata,geography,BAH|bh|Bahrein Islands|Dawlat al-Bahrain|ISO 3166-1:BH|Kingdom of Bahrain|Mamlakat al-Baḥrayn
+Q8239905,Bahía de Bizkaia Power Station,entity,False,wikidata,facility,
+Q4848455,Baillie Gifford,entity,False,wikidata,company,Baillie Gifford & Co
+Q339546,Baku–Tbilisi–Ceyhan pipeline,entity,False,wikidata,facility,
+Q23035319,Banca d’America e d’Italia,entity,False,wikidata,company,Banca d’America e d’Italia
+Q2646652,Banco Nacional de México,entity,False,wikidata,company,R1|Banamex
+Q586913,Bank of America Financial Center,entity,False,wikidata,unknown,
+Q3719120,Bank of America Merrill Lynch,entity,False,wikidata,company,
+Q499486,Bank of America Plaza,entity,False,wikidata,unknown,NationsBank Building
+Q4856038,Bank of America Plaza,entity,False,wikidata,unknown,
+Q328505,Bank of America Tower,entity,False,wikidata,unknown,1 Bryant Park|Bank of America Tower at One Bryant Park|One Bryant Park
+Q806680,Bank of Communications,entity,False,wikidata,company,
+Q1776564,Banque du Liban,entity,False,wikidata,company,
+Q2883616,Baojun,entity,False,wikidata,unknown,
+Q29488227,Barclays Bank,entity,False,wikidata,company,
+Q113291684,Barclays Bank PLC  France,entity,False,wikidata,unknown,
+Q590271,Barclays Investment Bank,entity,False,wikidata,company,Barclays IB
+Q20267733,Bataafsche Import Maatschappij,entity,False,wikidata,company,
+Q2980329,Bataafse Petroleum Maatschappij,entity,False,wikidata,company,
+Q810783,Bath Iron Works,entity,False,wikidata,facility,BIW
+Q123131437,Battery Manufacturing,entity,False,wikidata,unknown,
+Q81063275,Beat Games,entity,False,wikidata,company,Beat Games s.r.o.
+Q1961036,Beats Electronics,entity,False,wikidata,company,Beats|Beats by Dr. Dre|Beats Electronics LLC
+Q22906681,BebaPay,entity,False,wikidata,technology,
+Q42751778,"Beijing Infrastructure Investment Co., Ltd.",entity,False,wikidata,company,BII
+Q3820,Beirut,entity,False,wikidata,geography,Beyrout
+Q184,Belarus,entity,False,wikidata,geography,by|White Russia|BLR|Belorussia|Bielaruś|Bielorussia|Byeloruss|Byelorussia|Republic of Belarus|Respublika Belarus'|Respublika Bielaruś|White Ruthenia
+Q217583,Berkshire Hathaway,entity,False,wikidata,company,Berkshire Hathaway Inc.|Berkshire Hathaway Incorperation|Valley Falls Company
+Q821423,Berliner Bank,entity,False,wikidata,company,
+Q70,Bern,entity,False,wikidata,geography,Berne|Berna|city of Bern
+Q584451,Bethesda,entity,False,wikidata,geography,"Bethesda, Maryland|Bethesda, MD"
+Q978096,BigPark,entity,False,wikidata,unknown,
+Q4904867,BigQuery,entity,False,wikidata,unknown,Google BigQuery
+Q863516,Binary Runtime Environment for Wireless,entity,False,wikidata,unknown,BREW|EZAppli
+Q4914134,Bing Health,entity,False,wikidata,technology,bing.com
+Q863756,Bing Maps,entity,False,wikidata,technology,Live Search Maps|Microsoft Bing Maps|MSN Virtual Earth|Windows Live Local|Windows Live Maps
+Q219635,BlackRock,entity,False,wikidata,company,"BLK|BlackRock, Inc."
+Q271068,Blagnac,entity,False,wikidata,company,Blanhac
+Q881182,Blair House,entity,False,wikidata,facility,President's Guest House
+Q171186,Blogger,entity,False,wikidata,technology,Blogger beta|Blogger.com|Blogspot|blogspot.com|Google Blogger
+Q55819738,Bob Swan,entity,False,wikidata,person,Robert Swan|Robert (Bob) Holmes Swan|Robert H Swan|Robert Holmes Swan
+Q30315155,Body Labs,entity,False,wikidata,company,
+Q6394,Boeing 707,entity,False,wikidata,unknown,707|B-707|B707
+Q6401,Boeing 717,entity,False,wikidata,unknown,Boeing 717-200|717|B717|MD95|B-717|McDonnell Douglas MD-95|MD-95
+Q833212,Boeing 720,entity,False,wikidata,unknown,720|B720|B-720|B707-020|Boeing 707-020
+Q6409,Boeing 727,entity,False,wikidata,unknown,727|B-727|B727
+Q6387,Boeing 737,entity,False,wikidata,unknown,737|B-737|B737
+Q179,Boeing 747,entity,False,wikidata,unknown,Jumbo Jet|Queen of the Skies
+Q6418,Boeing 757,entity,False,wikidata,unknown,757|B-757|B757
+Q6423,Boeing 767,entity,False,wikidata,unknown,B767|767|B-767
+Q6425,Boeing 777,entity,False,wikidata,unknown,Triple Seven|777|B-777|B777|Boeing Triple Seven
+Q6428,Boeing 787 Dreamliner,entity,False,wikidata,unknown,787|787 Dreamliner|B-787|B787|Boeing 787|Dreamliner
+Q4937115,Boeing Aircraft Holding Company,entity,False,wikidata,company,
+Q4937112,Boeing Australia,entity,False,wikidata,company,Boeing Australia Holdings Pty Ltd
+Q211369,Boeing C-17 Globemaster III,entity,False,wikidata,unknown,C-17|C17|C 17|Globemaster 3|Globemaster III|McDonnell Douglas C-17
+Q209613,Boeing CH-47 Chinook,entity,False,wikidata,unknown,Chinook|H-47|Boeing Vertol CH-47 Chinook|Chinook helicopter|ETM-1|HC-1|Vertol 114
+Q890180,Boeing Canada,entity,False,wikidata,unknown,
+Q4937128,Boeing Capital,entity,False,wikidata,company,Boeing Capital Corporation
+Q8793,Boeing Commercial Airplanes,entity,False,wikidata,company,"BCA|Boeing Commercial Airplanes, BCA"
+Q795324,"Boeing Defense, Space & Security",entity,False,wikidata,company,IDS|BDS|Boeing Integrated Defense Systems|Boeing Space Systems
+Q16843918,Boeing International Corporation India Private Limited,entity,False,wikidata,company,Boeing India
+Q961568,Boeing International Headquarters,entity,False,wikidata,unknown,Boeing Building|Morton International Building
+Q611401,Boeing P-8 Poseidon,entity,False,wikidata,unknown,Poseidon|MMA|Boeing P8|Multimission Maritime Aircraft|P-8I Neptune|P8 Poseidon|Poseidon Patrol Aircraft
+Q4937150,Boeing Plant 1,entity,False,wikidata,facility,
+Q374451,Boeing Rotorcraft Systems,entity,False,wikidata,company,Boeing Helicopters|Boeing Vertol
+Q28974597,Boeing Spain,entity,False,wikidata,company,Boeing Research & Technology Europe
+Q4937132,Boeing UK,entity,False,wikidata,company,
+Q35775,Boise,entity,False,wikidata,company,"City of Trees|Boise, ID|Boise, Idaho"
+Q4942500,Bonny Gas Transport,entity,False,wikidata,company,Bonny Gas Transport Bermuda Shell
+Q7719162,Book Depository,entity,False,wikidata,company,bookdepository.com|The Book Depository
+Q2298325,Boston Dynamics,entity,False,wikidata,company,BostonDynamics
+Q4947928,Boston Harbor Hotel,entity,False,wikidata,company,
+Q4954942,Bradley Horowitz,entity,False,wikidata,person,Bradley Joseph Horowitz
+Q8084438,Braeburn Capital,entity,False,wikidata,unknown,
+Q155,Brazil,entity,False,wikidata,geography,Brasil|Federative Republic of Brazil
+Q12572999,Brian Krzanich,entity,False,wikidata,person,Brian Matthew Krzanich
+Q912811,Brian Moynihan,entity,False,wikidata,person,Brian T. Moynihan|Brian Thomas Moynihan
+Q790060,Broadcom,entity,False,wikidata,company,Agilent Semiconductor Products Group|Avago Technologies|HP Associates
+Q50379826,Broadcom (Canada),entity,False,wikidata,company,
+Q50379825,Broadcom (Ireland),entity,False,wikidata,company,
+Q28975963,Broadcom (Israel),entity,False,wikidata,company,
+Q28975962,Broadcom (Singapore),entity,False,wikidata,company,
+Q50379828,Broadcom (United Kingdom),entity,False,wikidata,company,
+Q51693,Brownsville,entity,False,wikidata,facility,"Brownsville, TX|Brownsville, Texas"
+Q4978918,Brunei LNG,entity,False,wikidata,company,
+Q4985941,BufferBox,entity,False,wikidata,company,
+Q4997299,Bump,entity,False,wikidata,unknown,
+Q4999281,Burlington Resources,entity,False,wikidata,company,
+Q28405579,Business Growth Fund,entity,False,wikidata,company,
+Q115649193,C. C. Wei,entity,False,wikidata,person,
+Q109609662,C. S. Venkatakrishnan,entity,False,wikidata,person,"Venkat|Coimbatore Sundararajan Venkatakrishnan|C. S. ""Venkat"" Venkatakrishnan"
+Q1128353,CASA,entity,False,wikidata,company,Construcciones Aeronauticas SA|Construcciones Aeronáuticas SA|EADS CASA|EADS-CASA
+Q1023871,CMC Markets,entity,False,wikidata,company,
+Q72371228,Cadillac Europe,entity,False,wikidata,company,General Motors Suisse
+Q5016792,Caedmon Audio,entity,False,wikidata,company,Caedmon|Caedmon Records
+Q14932155,Calico,entity,False,wikidata,company,Calico Life Sciences LLC|California Life Company
+Q2300682,Cambria,entity,False,wikidata,unknown,
+Q49111,Cambridge,entity,False,wikidata,geography,"Cambridge, Massachusetts|Cambridge, MA|Cambridge, Mass."
+Q505275,Capital Group Companies,entity,False,wikidata,company,Capital Group
+Q85750542,Capital Research Global Investors,entity,False,wikidata,company,
+Q104626435,Capital Ventures International,entity,False,wikidata,company,CVI
+Q1533,Caracas,entity,False,wikidata,geography,Carracas|CCS|Santiago de León de Caracas
+Q106859693,Cassin Networks ApS,entity,False,wikidata,company,
+Q1049970,Castrol,entity,False,wikidata,company,Castrol Limited|CASTROL LIMITED
+Q5050816,Castrol India,entity,False,wikidata,company,Castrol India Limited
+Q289362,Cerberus Capital Management,entity,False,wikidata,company,"Cerberus|Cerberus Capital|Cerberus Capital Management, L.P.|Cerberus CCM|Cerberus Management"
+Q5072376,Channel 9,entity,False,wikidata,technology,
+Q32159211,Charles Woodburn,entity,False,wikidata,person,
+Q16565,Charlotte,entity,False,wikidata,facility,"Charlotte, NC|Charlotte, North Carolina"
+Q524629,Chase Bank,entity,False,wikidata,company,Chase Manhattan Bank|JP Morgan Chase Bank NA
+Q5087180,Chase Paymentech,entity,False,wikidata,company,
+Q5089641,Cheil Worldwide,entity,False,wikidata,company,
+Q5090112,Chelsea Market,entity,False,wikidata,facility,
+Q30338413,Chevron (Australia),entity,False,wikidata,company,
+Q30338412,Chevron (Canada),entity,False,wikidata,company,
+Q30274058,Chevron (Netherlands),entity,False,wikidata,company,
+Q5094438,Chevron Phillips Chemical,entity,False,wikidata,company,
+Q1297,Chicago,entity,False,wikidata,geography,"Chi-Raq|Chicago, Illinois|The Windy City|Chi-Town|Chicago, IL|Chitown|City by the Lake|City of Broad Shoulders|City of Chicago|The Queen of the West|The Second City"
+Q298,Chile,entity,False,wikidata,geography,CHI|Republic of Chile|República de Chile
+Q51641672,Christian Sewing,entity,False,wikidata,person,
+Q1211075,Chrome Web Store,entity,False,wikidata,unknown,Chrome Extension Gallery
+Q79531,ChromeOS,entity,False,wikidata,unknown,Google Chrome OS
+Q2974438,Citi Bike,entity,False,wikidata,unknown,
+Q857063,Citibank,entity,False,wikidata,company,"Citi|National City Bank of New York|Citibank, N. A.|Citibank, N.A."
+Q2151111,Citibank India,entity,False,wikidata,company,
+Q391243,Citigroup Center,entity,False,wikidata,unknown,601 Lexington Avenue|Citicorp Center
+Q5122510,Citigroup Global Markets Japan,entity,False,wikidata,company,
+Q11307286,Citigroup Japan Holdings,entity,False,wikidata,company,
+Q1095605,Claris,entity,False,wikidata,company,Claris Inc.|Claris International|Claris International Inc.
+Q118876059,Claude,entity,False,wikidata,unknown,Anthropic’s Claude|Claude - Anthropic|Claude (language model)|Claude 2|Claude 2.1|Claude AI|Claude Instant|claude.ai
+Q111431417,Clipchamp Pty Ltd,entity,False,wikidata,company,
+Q5137000,Clyde Refinery,entity,False,wikidata,facility,
+Q28669136,Coalinga Solar Power Plant,entity,False,wikidata,facility,
+Q240638,CodePlex,entity,False,wikidata,technology,codeplex.com
+Q48817502,Columbia Data Center,entity,False,wikidata,unknown,
+Q5151724,ComiXology,entity,False,wikidata,company,
+Q30338325,ConocoPhillips (Canada),entity,False,wikidata,company,
+Q30338326,ConocoPhillips (Qatar),entity,False,wikidata,company,
+Q5162109,ConocoPhillips Alaska,entity,False,wikidata,company,
+Q17762703,ConocoPhillips Skandinavia,entity,False,wikidata,company,ConocoPhillips Scandinavia
+Q836947,Convair,entity,False,wikidata,company,Consolidated Vultee Aircraft Corporation
+Q246157,Corbel,entity,False,wikidata,unknown,
+Q5788993,Corpoven,entity,False,wikidata,company,
+Q1104787,Coty,entity,False,wikidata,company,"Coty, Inc."
+Q2564082,Craig R. Barrett,entity,False,wikidata,person,Craig Barrett
+Q477016,Creative Technology,entity,False,wikidata,company,"Creative Technology Limited|Creative Technology, Ltd."
+Q110471964,Cristiano Amon,entity,False,wikidata,person,Cristiano R. Amon
+Q96631842,Crucial,entity,False,wikidata,unknown,Micron Crucial
+Q42377899,Cruise,entity,False,wikidata,company,Cruise Automation|Cruise LLC|GM Cruise Holdings LLC
+Q189471,Cupertino,entity,False,wikidata,company,"City of Cupertino|Cupertino, CA|Cupertino, California"
+Q104711449,Custody Bank of Japan,entity,False,wikidata,company,
+Q229,Cyprus,entity,False,wikidata,geography,Republic of Cyprus|Greek Administration of Southern Cyprus|Greek Cypriot State
+Q213,Czech Republic,entity,False,wikidata,geography,Czechia
+Q5203364,D.C. Armory,entity,False,wikidata,facility,DC Armory|DC National Guard Armory|District of Columbia National Guard Armory
+Q105078662,DALL-E,entity,False,wikidata,technology,DALL·E
+Q5204335,DATAllegro,entity,False,wikidata,unknown,
+Q5207720,Dacor,entity,False,wikidata,company,
+Q5215986,"Danger, Inc.",entity,False,wikidata,company,Danger|Danger Incorporated
+Q28835744,Dansk Shell,entity,False,wikidata,company,A/S Dansk Shell
+Q28018191,Darren Woods,entity,False,wikidata,person,Darren W. Woods
+Q29641838,David M. Solomon,entity,False,wikidata,person,David Solomon|D-Sol|DJ D-Sol
+Q21015906,Day 1,entity,False,wikidata,unknown,Day One|The Gallery|Amazon Tower II|Rufus 2.0 Block 19
+Q15888178,Deichmanns Aue 31–37,entity,False,wikidata,unknown,
+Q27903081,Delaware Management Business Trust,entity,False,wikidata,company,
+Q4157218,Delovaya Stolitsa,entity,False,wikidata,unknown,
+Q12439,Detroit,entity,False,wikidata,facility,
+Q30338593,Deutsche Bank,entity,False,wikidata,company,
+Q440082,Deutsche Bank Building,entity,False,wikidata,unknown,130 Liberty Street|Bankers Trust Plaza
+Q1202179,Deutsche Bank IBCF,entity,False,wikidata,unknown,
+Q9206601,Deutsche Bank Polska,entity,False,wikidata,company,Deutsche Bank Polska S.A.
+Q110016607,Deutsche Bank Trust Company Americas,entity,False,wikidata,company,
+Q107102864,Deutsche Beamten-Zentralbank,entity,False,wikidata,company,
+Q708835,Deutsche Postbank,entity,False,wikidata,facility,Postbank|Deutsche Postbank AG
+Q268915,Dhahran,entity,False,wikidata,geography,
+Q5271745,Diapers.com,entity,False,wikidata,company,
+Q30253607,Displaytech Incorporated,entity,False,wikidata,company,
+Q165765,Dornier,entity,False,wikidata,company,Dornier Aircraft Works|Dornier Flugzeugwerke|Dornier GmbH
+Q2665841,Double Helix Games,entity,False,wikidata,company,Double Helix Games LLC
+Q236448,Dragon,entity,False,wikidata,unknown,Cargo Dragon|CRS Dragon|Dragon (spacecraft)|Dragon 1|SpaceX Dragon
+Q98785815,Dreamworks Interactive,entity,False,wikidata,company,
+Q612,Dubai,entity,False,wikidata,geography,"Dubai, United Arab Emirates|Dubai (city)|Dubai city|Dubai, Emirate of Dubai|Dubai, UAE"
+Q54869935,Dussur,entity,False,wikidata,company,
+Q370217,Dustin Moskovitz,entity,False,wikidata,person,Dustin Aaron Moskovitz
+Q2607502,E-Trade,entity,False,wikidata,company,E-Trade Financial Corporation|E*TRADE
+Q1640290,ENEOS,entity,False,wikidata,company,Nippon Oil|JX Nippon Oil & Energy|JX Nippon Oil & Energy Corporation|JXTG Nippon Oil & Energy|JXTG Nippon Oil & Energy Corporation
+Q11226745,ENEOS Group,entity,False,wikidata,company,JX Group|JXTG Group|Nippon Oil Group
+Q5324991,EagleBank,entity,False,wikidata,company,
+Q312663,Eduardo Saverin,entity,False,wikidata,person,Eduardo Luiz Saverin
+Q5357420,Electric Launch Company,entity,False,wikidata,company,
+Q5358289,Electronic Payment Services,entity,False,wikidata,company,
+Q1505649,Elf Aquitaine,entity,False,wikidata,company,Elf brand
+Q632240,Eli Lilly and Company,entity,False,wikidata,company,Lilly|Eli Lilly|Eli Lily
+Q46845259,Elon Musk's Tesla Roadster,entity,False,wikidata,unknown,2018 CN41|2018-017A|5YJRE1A34A1000686|Elon's Tesla|Musk's Tesla Roadster|Tesla Roadster (spacecraft)|Tesla Roadster in space|Tesla Roadster of Elon Musk|Tesla Roaster and Starman|TSLA 10
+Q1192687,Elpida Memory,entity,False,wikidata,company,
+Q5375988,Endeavour Foundation,entity,False,wikidata,unknown,
+Q3054039,Endoxon,entity,False,wikidata,company,
+Q11226761,Eneos Xplora,entity,False,wikidata,company,JX Nippon Oil & Gas Exploration
+Q308913,Ensemble Studios,entity,False,wikidata,company,
+Q92747,Eric Schmidt,entity,False,wikidata,person,Eric E. Schmidt|Eric Emerson Schmidt
+Q867662,Esso,entity,False,wikidata,company,
+Q64224605,ExtraMile,entity,False,wikidata,company,Extra Mile|Chevron ExtraMile
+Q5422528,Exxon Neftegas,entity,False,wikidata,company,Exxon Neftegas Limited
+Q29000343,ExxonMobil (Canada),entity,False,wikidata,company,azer
+Q30273533,ExxonMobil (United Kingdom),entity,False,wikidata,company,
+Q5399929,ExxonMobil Australia,entity,False,wikidata,company,Esso Australia
+Q120173824,ExxonMobil Central Europe Holding,entity,False,wikidata,company,
+Q21175545,ExxonMobil Chemical,entity,False,wikidata,company,ExxonMobil Chemical Co|ExxonMobil Chemical Limited
+Q109675359,ExxonMobil Fuels & Lubricants Company,entity,False,wikidata,company,ExxonMobil Fuels & Lubricants|ExxonMobil Fuels and Lubricants Company
+Q109675296,"ExxonMobil Fuels, Lubricants & Specialties Marketing Company",entity,False,wikidata,company,"ExxonMobil Fuels, Lubricants and Specialties Marketing Company"
+Q109675228,ExxonMobil Refining and Supply Company,entity,False,wikidata,company,ExxonMobil Refining & Supply Company
+Q21175559,ExxonMobil Research and Engineering,entity,False,wikidata,company,ExxonMobil Research and Engineering Company
+Q355,Facebook,entity,False,wikidata,technology,
+Q29123981,Facebook (Israel),entity,False,wikidata,company,
+Q28943651,Facebook AI Research,entity,False,wikidata,facility,FAIR|ai.facebook.com|Facebook AI|Facebook Artificial Intelligence Research
+Q61058409,Facebook Custom Audience,entity,False,wikidata,unknown,
+Q106859740,Facebook International Operations Limited,entity,False,wikidata,company,
+Q61058375,Facebook Ireland Limited,entity,False,wikidata,company,J Juan Dávila camarillo|DACJ871001KTA
+Q19865830,Facebook Israel,entity,False,wikidata,company,Facebook (Israel)|Onavo
+Q110541711,"Facebook Overseas, Inc",entity,False,wikidata,company,
+Q3770701,Falcon,entity,False,wikidata,unknown,
+Q408744,Falls Church,entity,False,wikidata,company,"City of Falls Church|Falls Church, VA|Falls Church, Virginia"
+Q547071,Farnborough,entity,False,wikidata,geography,
+Q572502,Fast Search & Transfer,entity,False,wikidata,company,Fast Search
+Q688584,Federal Department of Home Affairs,entity,False,wikidata,unknown,FDHA
+Q661413,Federal Office of Culture,entity,False,wikidata,unknown,Federal Office of Culture Switzerland
+Q1411292,Fidelity Investments,entity,False,wikidata,company,Fidelity|Fidelity Investment|Fidelity Management and Research|FMR LLC
+Q5447564,Fifth Third Center,entity,False,wikidata,unknown,
+Q1982831,"FileMaker, Inc.",entity,False,wikidata,company,FileMaker
+Q749474,Financial Group Banamex,entity,False,wikidata,company,Banamex
+Q4038751,FingerWorks,entity,False,wikidata,company,
+Q5455414,Fitbit,entity,False,wikidata,company,
+Q5467279,Forbes Travel Guide,entity,False,wikidata,company,Mobil|5-star travel ratings system|Five-star travel ratings system|Forbes Guide|Mobil Guide|Mobil Star|Mobil Star Guide|Mobil Travel Guide
+Q5471573,"Fort Madison, Nuku Hiva",entity,False,wikidata,facility,
+Q5472627,Forties pipeline system,entity,False,wikidata,facility,
+Q1794,Frankfurt,entity,False,wikidata,geography,"Frankfort-on-the-Main|Frankfurt (Main)|Frankfurt, Germany|Frankfurt/Main|Kreisfreie Stadt Frankfurt am Main|Frankfurt am Main|Francfort|Frankfurt am Main, Germany"
+Q744683,Franklin Templeton Investments,entity,False,wikidata,company,Franklin Resources Inc
+Q34236,FreeBSD,entity,False,wikidata,unknown,
+Q198605,G. D. Searle & Company,entity,False,wikidata,company,G. D. Searle &amp; Company
+Q5513860,GM Certified Service,entity,False,wikidata,company,
+Q5513845,GM Defense,entity,False,wikidata,company,
+Q5513853,GM Financial,entity,False,wikidata,company,
+Q21160726,GM Global Technology Operations,entity,False,wikidata,company,"GM Global Operations|GM GLOBAL TECHNOLOGY OPERATIONS LLC     (Detroit, MI)"
+Q497193,GM Korea,entity,False,wikidata,company,General Motors Korea|GM Daewoo|한국GM
+Q131744903,GM Performance Power Units,entity,False,wikidata,company,GM Performance Power Units LLC|GM PPU
+Q373335,GM Uzbekistan,entity,False,wikidata,company,
+Q95726734,GPT-3,entity,False,wikidata,technology,Generative Pre-trained Transformer 3|Generative Pretrained Transformer 3|GPT3
+Q116709136,GPT-4,entity,False,wikidata,technology,Generative Pre-trained Transformer 4|GPT 4|GPT4
+Q135297698,GPT-5,entity,False,wikidata,unknown,GPT 5|Generative Pre-Trained Transformer 5|Generative Pre-Trained Transformer-5
+Q2591662,GV,entity,False,wikidata,company,Google Ventures
+Q1062711,Games for Windows,entity,False,wikidata,unknown,
+Q655286,Gates Foundation,entity,False,wikidata,unknown,B&MGF|Bill & Melinda Gates Foundation|Bill and Melinda Gates Foundation|BMGF|gatesfoundation.org
+Q28133964,GeForce Now,entity,False,wikidata,unknown,GFN|NGFN|Nvidia GeForce Now
+Q116698014,Gemini,entity,False,wikidata,technology,gemini.google.com|Bard|Gemini AI|Google Bard|Google Gemini
+Q1501547,General Atomics,entity,False,wikidata,company,
+Q116951874,General Aviation Corp.,entity,False,wikidata,company,
+Q1325893,General Dynamics Electric Boat,entity,False,wikidata,company,GDEB|Electric Boat Co.
+Q99371808,General Dynamics European Land Systems,entity,False,wikidata,company,GDELS
+Q5531850,General Dynamics Land Systems,entity,False,wikidata,company,GDLS
+Q5531847,General Dynamics Mission Systems,entity,False,wikidata,company,GD Mission Systems|General Dynamics Advanced Information Systems|General Dynamics C4 Systems
+Q30338742,General Motors,entity,False,wikidata,company,General Motors (Poland)
+Q112874411,General Motors (China) Investment,entity,False,wikidata,company,"General Motors (China) Investment Co., Ltd."
+Q112874402,General Motors China,entity,False,wikidata,company,General Motors China LLC
+Q5513844,General Motors Colmotores,entity,False,wikidata,company,General Motors Colombia|GM Colmotores
+Q2509797,General Motors Europe,entity,False,wikidata,company,GM Europe
+Q5532048,General Motors India Private Limited,entity,False,wikidata,company,General Motors India Pty
+Q968076,General Motors Japan,entity,False,wikidata,company,GM Japan
+Q16571023,General Motors OBB,entity,False,wikidata,company,General Motors Ecuador
+Q112728701,General Motors Specialty Vehicles,entity,False,wikidata,company,GM Specialty Vehicles
+Q16571026,General Motors de Chile,entity,False,wikidata,company,
+Q5876989,General Motors de México,entity,False,wikidata,company,General Motors Mexico
+Q10752027,General Motors do Brasil,entity,False,wikidata,company,
+Q5876985,General Motors of Argentina,entity,False,wikidata,company,General Motors Argentina|GM Argentina
+Q1475085,General Motors of Canada,entity,False,wikidata,company,General Motors Canada|GM Canada
+Q1502806,Geo,entity,False,wikidata,unknown,
+Q105773164,Geode Capital Management,entity,False,wikidata,company,
+Q2274634,Getlink,entity,False,wikidata,company,Groupe Eurotunnel|Groupe Eurotunnel SE
+Q741935,Ghawar Field,entity,False,wikidata,unknown,
+Q17182894,Giga Nevada,entity,False,wikidata,facility,Gigafactory 1|Gigafactory Nevada|Tesla Giga Nevada|Tesla Gigafactory 1
+Q28221306,Giga New York,entity,False,wikidata,facility,Gigafactory 2|Tesla Giga New York|Tesla Gigafactory 2
+Q55642234,Giga Shanghai,entity,False,wikidata,facility,Gigafactory 3|Tesla Giga Shanghai|Tesla Gigafactory 3
+Q75327597,Gigafactory Berlin-Brandenburg,entity,False,wikidata,facility,Giga Berlin|Gigafactory 4|Tesla Giga Berlin|Tesla Gigafactory 4
+Q116972580,Gigafactory Mexico,entity,False,wikidata,facility,
+Q96379480,Gigafactory Texas,entity,False,wikidata,facility,"Giga Texas|Giga Texas, Giga Austin|Gigafactory 5"
+Q927455,Glenwood Springs,entity,False,wikidata,facility,"Glenwood Springs, CO|Glenwood Springs, Colorado"
+Q5570493,Global Memory Net,entity,False,wikidata,technology,GMNet|memorynet.org
+Q5582926,Good Science Studio,entity,False,wikidata,company,
+Q2359213,Goodreads,entity,False,wikidata,technology,Good reads|goodreads.com|www.goodreads.com
+Q30338080,Google (Ireland),entity,False,wikidata,company,
+Q29000317,Google (Switzerland),entity,False,wikidata,company,
+Q913902,Google Account,entity,False,wikidata,unknown,
+Q183480,Google AdSense,entity,False,wikidata,technology,AdSense
+Q271982,Google Ads,entity,False,wikidata,unknown,Google AdWords
+Q369089,Google Arts & Culture,entity,False,wikidata,technology,Google Art Project|Google Arts and Culture
+Q206033,Google Books,entity,False,wikidata,facility,books.google.com|Google Book Search|Google Print|GoogleBooks
+Q110544181,Google Bus,entity,False,wikidata,unknown,GBus|go/gbus
+Q30338099,Google Canada,entity,False,wikidata,company,Google|Google Kitchener-Waterloo|Google Waterloo
+Q1011981,Google China,entity,False,wikidata,company,G.cn|Google China Company|Google.cn|Google中国
+Q16972647,Google Chrome app,entity,False,wikidata,technology,
+Q5583816,Google Chrome extension,entity,False,wikidata,unknown,Chrome addon|Chrome extension|Chromium extension|Google Chrome addon
+Q17054505,Google Cloud Platform,entity,False,wikidata,unknown,GCP|Google Cloud
+Q540202,Google Cloud Print,entity,False,wikidata,unknown,Cloud Print
+Q4605228,Google Cloud Storage,entity,False,wikidata,unknown,Cloud Storage|Google Storage
+Q664672,Google Code Search,entity,False,wikidata,technology,
+Q1537673,Google Contacts,entity,False,wikidata,unknown,
+Q56512593,Google Dataset Search,entity,False,wikidata,unknown,dataset search|Dataset Search|Google dataset search
+Q15733006,Google DeepMind,entity,False,wikidata,company,DeepMind Technologies|DeepMind Technologies Limited|DeepMind Technologies Limited (London)|deepmind.com|Google Deep Mind
+Q5583830,Google Dictionary,entity,False,wikidata,technology,
+Q18275458,Google Directory,entity,False,wikidata,technology,
+Q17385422,Google Domains,entity,False,wikidata,unknown,Domains|domains.google|domains.google.com
+Q42274,Google Earth,entity,False,wikidata,unknown,GE|GoogleEarth
+Q16927802,Google Express,entity,False,wikidata,unknown,Google Shopping Express
+Q21614062,Google Fi,entity,False,wikidata,company,Google Project Fi
+Q166561,Google Fiber,entity,False,wikidata,unknown,
+Q16638513,Google Garage,entity,False,wikidata,facility,
+Q840820,Google Groups,entity,False,wikidata,technology,groups.google.com
+Q2605933,Google Hacking Database,entity,False,wikidata,unknown,GHDB
+Q1296464,Google Health,entity,False,wikidata,unknown,
+Q3630287,Google Image Labeler,entity,False,wikidata,technology,
+Q5583847,Google Image Swirl,entity,False,wikidata,technology,
+Q521550,Google Images,entity,False,wikidata,technology,Google Image Search|images.google.com
+Q26912024,Google Ireland Holdings Unlimited Company,entity,False,wikidata,company,Google Ireland|Google Ireland Holdings|Google Ireland Limited|GOOGLE IRELAND LIMITED
+Q41750199,Google Italy,entity,False,wikidata,company,
+Q124060721,Google Japan G.K.,entity,False,wikidata,company,Google (Japan)
+Q648625,Google Knowledge Graph,entity,False,wikidata,unknown,kgmid|KG|Knowledge Graph|Knowledge Vault
+Q1011979,Google Latitude,entity,False,wikidata,technology,
+Q20671898,Google Link Graph,entity,False,wikidata,unknown,
+Q1138257,Google Map Maker,entity,False,wikidata,unknown,
+Q25422520,Google Nearline,entity,False,wikidata,unknown,
+Q2119882,Google Nest,entity,False,wikidata,company,Nest|Nest Labs Inc.
+Q79564,Google Now,entity,False,wikidata,unknown,
+Q111351974,Google Open Source,entity,False,wikidata,unknown,Google Open Source Program|Google Open Source Programs Office|Google OSPO|Open Source Programs Office
+Q3235742,Google Patents,entity,False,wikidata,facility,Google Patent Search
+Q2334242,Google Pay Send Vivek Kumar,entity,False,wikidata,unknown,Google Wallet
+Q20007086,Google Photos,entity,False,wikidata,unknown,
+Q9274518,Google Poland,entity,False,wikidata,company,Google Poland sp. z o.o.|Google Polska
+Q2233943,Google Programmable Search Engine,entity,False,wikidata,unknown,CSE|Google Co-op|Google Custom Search|Google Custom Search Engine
+Q1012004,Google Public DNS,entity,False,wikidata,unknown,2001:4860:4860::8844|2001:4860:4860::8888|8.8.4.4|8.8.8.8|dns.google|Google DNS|GoogleDNS|GooglePublicDNS
+Q3773423,Google Public Data Explorer,entity,False,wikidata,facility,GPDE
+Q371060,Google Reader,entity,False,wikidata,technology,Feed reader
+Q9366,Google Search,entity,False,wikidata,unknown,Google|google.com|BackRub|goo.gle|Google homepage|Google search engine|Google Web Search|www.google.com
+Q328216,Google Search Console,entity,False,wikidata,technology,Google Webmaster Tools
+Q19758689,Google Store,entity,False,wikidata,company,
+Q213602,Google Street View,entity,False,wikidata,technology,Street View|Streetview|Google Street-View|Google Streetview|Street-View|Stanford CityBlock Project
+Q11775280,Google Tag Manager,entity,False,wikidata,technology,GTM|Tag Manager
+Q135622,Google Translate,entity,False,wikidata,technology,translate.google.com
+Q10847349,Google URL Shortener,entity,False,wikidata,unknown,goo.gl
+Q219885,Google Videos,entity,False,wikidata,technology,Google Video
+Q51712,Google Voice,entity,False,wikidata,company,GrandCentral
+Q2736257,Google Voice Search,entity,False,wikidata,unknown,
+Q509284,Google Workspace,entity,False,wikidata,company,G Suite|Google Apps|Google Apps for Business|Google Apps for Work|Google Apps for Your Domain
+Q1377855,Google.org,entity,False,wikidata,unknown,DotOrg
+Q3297298,GoogleLLC,entity,False,wikidata,company,Google Environment|Google Sustainability
+Q694178,Googleplex,entity,False,wikidata,facility,
+Q243969,Gordon Moore,entity,False,wikidata,person,Gordon E. Moore|Gordon Earle Moore
+Q5589332,Government of Venezuela,entity,False,wikidata,unknown,Venezuela government
+Q5602200,GreenButton,entity,False,wikidata,company,
+Q33158035,Guillaume Faury,entity,False,wikidata,person,
+Q1554299,Gulfstream Aerospace,entity,False,wikidata,company,Gulfstream|Gulfstream Aerospace Corporation
+Q5962649,HD Hyundai Oilbank,entity,False,wikidata,company,Hyundai Oil Refinery|Hyundai Oilbank
+Q5635855,HSBC Armenia,entity,False,wikidata,company,
+Q5413890,HSBC Bank,entity,False,wikidata,company,HSBC Bank plc
+Q5635861,HSBC Bank,entity,False,wikidata,company,HBTW|HSBC Bank (Taiwan) Limited|HSBC Taiwan
+Q985997,HSBC Bank (China),entity,False,wikidata,company,HBCN|HSBC Bank (China) Company Limited|HSBC China
+Q5414064,HSBC Bank Argentina,entity,False,wikidata,company,HSBC Bank Argentina S.A.
+Q943097,HSBC Bank Australia,entity,False,wikidata,company,Hongkong Bank Australia|HSBC Bank Australia Limited
+Q5635859,HSBC Bank Bermuda,entity,False,wikidata,company,HSBC Bank Bermuda Limited
+Q370248,HSBC Bank Canada,entity,False,wikidata,company,HSBC Canada
+Q5635854,HSBC Bank Chile,entity,False,wikidata,company,
+Q5635862,HSBC Bank Egypt,entity,False,wikidata,company,HSBC Bank Egypt SAE
+Q5635866,HSBC Bank Malaysia,entity,False,wikidata,company,HSBC Bank Malaysia Berhad
+Q5635863,HSBC Bank Malta,entity,False,wikidata,company,
+Q5635867,HSBC Bank Middle East,entity,False,wikidata,company,HSBC Bank Middle East Limited
+Q5635869,HSBC Bank USA,entity,False,wikidata,company,HSBC Bank USA NA
+Q3125186,HSBC Continental Europe,entity,False,wikidata,unknown,HBCE|HBFR|HSBC France
+Q5635865,"HSBC Continental Europe, Poland",entity,False,wikidata,company,HBPL|HSBC Bank Polska|HSBC Bank Polska S.A.|HSBC Continental Europe (Spółka Akcyjna) Oddział w Polsce|HSBC Continental Europe Branch in Poland
+Q5635877,HSBC Finance,entity,False,wikidata,company,HSBC Finance Corporation
+Q5635880,HSBC Life,entity,False,wikidata,company,HSBC Insurance (Asia-Pacific) Holdings Limited
+Q5635881,HSBC Mexico,entity,False,wikidata,company,
+Q10903852,HSBC North America Holdings,entity,False,wikidata,company,HSBC North America Holdings Inc.
+Q1565913,HSBC Private Bank,entity,False,wikidata,company,
+Q884003,HSBC Trinkaus & Burkhardt,entity,False,wikidata,company,"HSBC Trinkaus & Burkhardt AG,|HSBC Trinkaus AG"
+Q1565906,HSBC Turkey,entity,False,wikidata,company,HSBC Bank A.Ş.
+Q124952041,HSBC_Bank Uruguay,entity,False,wikidata,company,HSBC Bank Uruguay
+Q3782549,Halfaya Field,entity,False,wikidata,unknown,
+Q1575470,Hang Seng Bank,entity,False,wikidata,company,
+Q707813,Hanseatic city,entity,False,wikidata,unknown,
+Q1585599,Harman International Industries,entity,False,wikidata,company,Harman|Harman International
+Q2660350,Havok,entity,False,wikidata,company,Havok (company)|Telekinesys Research Ltd.
+Q29281,Holden,entity,False,wikidata,company,General Motors-Holden's Ltd|GM Holden Ltd (Holden)|Holden Ltd
+Q30137500,HomePod,entity,False,wikidata,industry,"Apple Home Pod|Apple HomePod|AudioAccessory1,1|Home Pod"
+Q1470525,Hospira,entity,False,wikidata,company,"Hospira, Inc."
+Q658148,Hotmail Calendar,entity,False,wikidata,technology,
+Q16555,Houston,entity,False,wikidata,facility,"Houston TX|Houston, TX|Space City|City of Houston|H-Town|Houston, Texas|USHOU|Petro metro"
+Q717461,Hsinchu Science Park,entity,False,wikidata,facility,
+Q171468,Hughes AH-64 Apache,entity,False,wikidata,unknown,Apache|Apache helicopter|Boeing Apache|McDonnell Douglas AH-64 Apache
+Q196253,Hughes Aircraft Company,entity,False,wikidata,company,Hughes|HAC|Hughes Aircraft
+Q322644,Hutchinson SA,entity,False,wikidata,unknown,
+Q37312,IMDb,entity,False,wikidata,company,IMDB|IMDb.com|Internet Movie Database|The Internet Movie Database
+Q46973305,"IMDb.com, Inc.",entity,False,wikidata,company,
+Q30338613,INEOS Americas,entity,False,wikidata,company,INEOS Americas LLC
+Q30338616,INEOS Bamble,entity,False,wikidata,company,
+Q95422882,INEOS Belgium,entity,False,wikidata,company,
+Q30338617,INEOS Europe,entity,False,wikidata,company,INEOS Europe AG
+Q1416984,INEOS Manufacturing Deutschland,entity,False,wikidata,facility,Innovene Manufacturing Deutschland GmbH
+Q30338618,INEOS Phenol,entity,False,wikidata,company,INEOS Phenol GmbH
+Q1662176,INEOS Styrolution Köln,entity,False,wikidata,company,INEOS ABS (Deutschland) GmbH|INEOS Styrolution Köln GmbH|Styrolution Köln GmbH
+Q68576014,INLT,entity,False,wikidata,company,
+Q9479,IPod,entity,False,wikidata,unknown,
+Q5974704,ITA Software,entity,False,wikidata,company,ITA Software Inc.
+Q5985959,Icera,entity,False,wikidata,company,
+Q2216770,Idemitsu Kosan,entity,False,wikidata,company,"Idemitsu|Idemitsu Kosan Co., Ltd. (Chiyoda-ku)"
+Q6002082,ImageAmerica,entity,False,wikidata,company,
+Q1119662,Imagination Technologies,entity,False,wikidata,company,Imagination Technologies (United Kingdom)
+Q40650,Imperial Oil,entity,False,wikidata,company,Imperial Oil Limited
+Q18357313,Inbox by Gmail,entity,False,wikidata,unknown,Google Inbox|Inbox
+Q6014129,Incapital,entity,False,wikidata,unknown,
+Q116736440,Indiawin Sports,entity,False,wikidata,company,
+Q209330,Instagram,entity,False,wikidata,technology,Insta|Instagram Inc.|Instagram.com|the Gram
+Q29000319,Intel (Germany),entity,False,wikidata,company,
+Q29000320,Intel (India),entity,False,wikidata,company,
+Q4041454,Intel Architecture Labs,entity,False,wikidata,company,IAL
+Q18351734,Intel Capital,entity,False,wikidata,company,
+Q16997084,Intel Ireland,entity,False,wikidata,company,
+Q115663597,Intel Israel,entity,False,wikidata,company,
+Q75,Internet,entity,False,wikidata,unknown,global Internet|the Net|the Internet|Net
+Q168210,Internet forum,entity,False,wikidata,unknown,bulletin board|discussion group|online forum|web forum|discussion board|discussion forum|discussion site|discussion space|electronic discussion groups|Internet bulletin board|message board|forum|online bulletin board
+Q56611700,Internet industry,entity,False,wikidata,unknown,
+Q6059912,Inventory Locator Service,entity,False,wikidata,company,
+Q49219,Irvine,entity,False,wikidata,geography,"City of Irvine|Irvine, CA|Irvine, California"
+Q672729,Islamic Republic,entity,False,wikidata,unknown,
+Q38,Italy,entity,False,wikidata,geography,Italia|Italian Republic|Republic of Italy
+Q113466019,J P Morgan Securities PLC,entity,False,wikidata,company,
+Q2633403,J.P. Morgan & Co.,entity,False,wikidata,company,J.P. Morgan|JP Morgan|J P Morgan
+Q113466790,J.P. Morgan Securities LLC,entity,False,wikidata,company,
+Q18337002,JX Building,entity,False,wikidata,unknown,Nippon Steel Building|Nippon Steel Head Office Building
+Q17210819,JX Nippon Mining & Metals,entity,False,wikidata,company,
+Q110610881,James D. Taiclet,entity,False,wikidata,person,James D. Taiclet Jr|James Taiclet
+Q922169,Jamie Dimon,entity,False,wikidata,person,"James ""Jamie"" Dimon|James Dimon"
+Q3417395,Jamnagar Refinery,entity,False,wikidata,industry,
+Q21997525,Jane Fraser,entity,False,wikidata,person,Jane N. Fraser|Jane Nind Fraser
+Q312556,Jeff Bezos,entity,False,wikidata,person,Jeffrey Jorgensen|Jeff Jorgensen|Jeffrey Bezos|Jeffrey Preston Bezos|Jeffrey Preston Jorgensen
+Q6176911,Jellyfish.com,entity,False,wikidata,unknown,
+Q305177,Jensen Huang,entity,False,wikidata,person,"Huáng Rénxūn|Jen-Hsun ""Jensen"" Huang|Jen-Hsun Huang"
+Q570930,Jeppesen,entity,False,wikidata,company,"Jeppesen Sanderson|Jeppesen Sanderson, Inc."
+Q6185687,Jes Staley,entity,False,wikidata,person,"James Edward ""Jes"" Staley|James Edward Staley|James Staley|Jez Staley"
+Q941940,Jet Aviation,entity,False,wikidata,company,
+Q1440023,Jim Ratcliffe,entity,False,wikidata,person,James Ratcliffe|Sir James Arthur Ratcliffe
+Q96418672,Jio Platforms,entity,False,wikidata,company,Jio Platforms Limited|Jio
+Q34647,Johannesburg,entity,False,wikidata,geography,"Jozi|Johannesburg, South Africa|eGoli|Jo'burg|joburg|Johannesburg, Gauteng|Johannesburg, Gauteng, South Africa|ZAJNB"
+Q6242206,John Joseph Moakley United States Courthouse,entity,False,wikidata,unknown,
+Q20709326,John Paul Hammerschmidt Federal Building,entity,False,wikidata,unknown,
+Q7427119,Johns Hopkins Aramco Healthcare,entity,False,wikidata,facility,JHAH|Saudi Aramco Medical Services Organization
+Q20708056,Johns Hopkins Aramco Healthcare,entity,False,wikidata,facility,
+Q810,Jordan,entity,False,wikidata,geography,Giordania|Hashemite Kingdom of Jordan|ISO 3166-1:JO|Kingdom of Jordan|State of Jordan|HKJ|Yarden
+Q31202127,Joseph Gorder,entity,False,wikidata,person,Joseph W.  Gorder
+Q6297698,Joyent,entity,False,wikidata,company,Joyent Inc
+Q60445729,Kathy J. Warden,entity,False,wikidata,person,Kathy Warden
+Q232,Kazakhstan,entity,False,wikidata,geography,kz|Qazaqstan|Republic of Kazakhstan|Republic of Qazaqstan
+Q109767256,Kelly Ortberg,entity,False,wikidata,person,Kelly Ortberg|Robert K Ortberg|Robert K. Ortberg|Robert Kelly Ortberg|Robert Ortberg
+Q1165099,Kestrel,entity,False,wikidata,unknown,
+Q21014404,Khurais Airport,entity,False,wikidata,facility,OEKN
+Q6411211,King Abdullah Sports City,entity,False,wikidata,facility,The Shining Jewel
+Q106751761,Koninklijke Nederlandsche Maatschappij tot Exploitatie van Petroleumbronnen in Nederlandsch-Indië,entity,False,wikidata,company,
+Q817,Kuwait,entity,False,wikidata,geography,kw|State of Kuwait
+Q215871,Kyiv Metro,entity,False,wikidata,company,Metro in Kyiv
+Q956945,LUKOIL-AVIA,entity,False,wikidata,company,
+Q16616337,La Guajira wind farm,entity,False,wikidata,facility,
+Q6466810,Labatt Park,entity,False,wikidata,facility,Tecumseh Park|Labatt Memorial Park
+Q5968967,Lagoven,entity,False,wikidata,company,
+Q2059978,Lampiris,entity,False,wikidata,company,
+Q137210428,Lane Riggs,entity,False,wikidata,person,
+Q92759,Larry Ellison,entity,False,wikidata,person,"Larry J Ellison|Lawrence Ellison|Lawrence J. Ellison|Lawrence Joseph ""Larry"" Ellison|Lawrence Joseph Ellison"
+Q4934,Larry Page,entity,False,wikidata,person,"Lawrence Page|L E Page|L Page|L. E. Page|L. Page|Larry E Page|Larry E. Page|Lawrence E. Page|Lawrence Edward ""Larry"" Page|Lawrence Edward Larry Page|Lawrence Edward Page|LE Page"
+Q8043371,Launchworks,entity,False,wikidata,company,Xbox Live Productions
+Q624109,Lee Jae-yong,entity,False,wikidata,person,Jay Y. Lee
+Q494412,Lee Kun-hee,entity,False,wikidata,person,
+Q1133203,Leonid Fedun,entity,False,wikidata,person,Leonid Arnoldovich Fedun
+Q15023900,Lifescape,entity,False,wikidata,company,"Picasa, Inc"
+Q28000367,Lift Labs,entity,False,wikidata,company,
+Q87437363,Limejump,entity,False,wikidata,company,
+Q127278673,LinkedIn Corporation,entity,False,wikidata,company,
+Q80056039,LinkedIn Ireland,entity,False,wikidata,company,LinkedIn Ireland Unlimited Company
+Q388,Linux,entity,False,wikidata,unknown,Linux Operating System
+Q765389,Lionhead Studios,entity,False,wikidata,company,Lionhead Studios Limited
+Q18207172,Lisa Su,entity,False,wikidata,person,Dr. Lisa Su|Lisa T. Su|Lisa Tzwu-Fang Su
+Q2058311,Litton Industries,entity,False,wikidata,company,
+Q3835206,Live Search Academic,entity,False,wikidata,unknown,
+Q3835210,Live Search Books,entity,False,wikidata,unknown,
+Q28974595,Lockheed Martin (Australia),entity,False,wikidata,unknown,
+Q30290331,Lockheed Martin (United Kingdom),entity,False,wikidata,company,
+Q1627738,Lockheed Martin Aeronautics,entity,False,wikidata,unknown,Lockheed Martin Aeronautics Company
+Q1670373,Lockheed Martin Canada,entity,False,wikidata,company,
+Q6665610,Lockheed Martin Missiles and Fire Control,entity,False,wikidata,company,
+Q6665603,Lockheed Martin Mission Systems and Sensors,entity,False,wikidata,company,
+Q2913694,Lockheed Martin Space,entity,False,wikidata,unknown,LMSS|LMS|Lockheed Martin Space Systems|Lockheed Martin Space Systems Company
+Q84,London,entity,False,wikidata,geography,"Augusta|Lunden|LDN|Londinium|Trinovantum|Big Smoke|London, England|Lond.|Londinio|London, United Kingdom|Kaerlud|Karelundein|Llan Dian|Llyn Dain|Loñ|Lon.|Loñ.|Londini|Londiniensium|Londinion|London U.K.|London UK|London, UK|Loniniensi|Lundenburgh|Lundenburh|Lundenwic|the Big Smoke"
+Q21198442,Longview Asset Management,entity,False,wikidata,company,
+Q13463146,Loon,entity,False,wikidata,unknown,Loon LCC|Project Loon
+Q747509,Los Gatos,entity,False,wikidata,company,"Los Gatos, CA|Los Gatos, California"
+Q481464,LoveFilm,entity,False,wikidata,company,LOVEFiLM
+Q104666057,Lukoil Bielorussija,entity,False,wikidata,company,
+Q2117653,Lukoil Serbia,entity,False,wikidata,company,
+Q12285111,Lukoil-Bulgaria,entity,False,wikidata,company,
+Q1842,Luxembourg,entity,False,wikidata,geography,Luxemburg|City of Luxembourg|Luxembourg City
+Q1475070,MBDA,entity,False,wikidata,unknown,Euromissile
+Q6715642,MFS Investment Management,entity,False,wikidata,company,Massachusetts Financial Services|Massachusetts Financial Services Company
+Q4043414,MGM Holdings,entity,False,wikidata,company,MGM Holdings Inc.
+Q6715783,MGS Mobile Gaming,entity,False,wikidata,company,
+Q339025,MIM-104 Patriot,entity,False,wikidata,material,PAC-1|PAC-2|PAC-3|Patriot missile|Phased Array Tracking Radar to Intercept On Target
+Q24282966,MONETA Bank,entity,False,wikidata,company,"GE Capital Bank|GE Money Bank|MONETA Money Bank, a.s."
+Q192845,MSN,entity,False,wikidata,technology,msn|msn.com|The Microsoft Network|www.msn.com
+Q6717838,MSN Internet Access,entity,False,wikidata,unknown,MSN Explorer
+Q6717849,MSN Music,entity,False,wikidata,technology,
+Q75687,Mac,entity,False,wikidata,unknown,Macintosh|Apple Mac|Apple Macintosh|Mac Computers|MacInTosh|Macintosh Computer
+Q17985544,Mapillary,entity,False,wikidata,company,
+Q3287361,Marafiq,entity,False,wikidata,company,
+Q5995301,Maraven,entity,False,wikidata,company,
+Q36215,Mark Zuckerberg,entity,False,wikidata,person,Zuckerberg|Zuck|Mark Elliot Zuckerberg|The Zucc|The Zuck
+Q939291,Marquette,entity,False,wikidata,company,Marquette automobiles|Marquette Motor Car Company
+Q6779013,Mary Barra,entity,False,wikidata,person,Mary Makela|Mary T Barra|Mary T Makela|Mary T. Barra|Mary Teresa Barra
+Q6784797,Massive Incorporated,entity,False,wikidata,company,
+Q267313,"McAfee, LLC",entity,False,wikidata,company,"McAfee|Intel Security|Intel Security Group|McAfee Associates|McAfee Associates, Inc.|Network Associates"
+Q201815,McDonnell Douglas,entity,False,wikidata,company,MDC|MDD|McDonnell Douglas Corporation
+Q29251,McDonnell Douglas F-15 Eagle,entity,False,wikidata,unknown,Boeing F-15|F-15 Eagle|McDonnell Douglas Eagle|Eagle
+Q46397,McDonnell Douglas F/A-18 Hornet,entity,False,wikidata,unknown,Boeing F/A-18|F/A-18|F/A-18 Hornet|McDonnell Douglas F/A-18|McDonnell Douglas F/A-18 Hornet|F-18|Hornet
+Q51576574,Mediterranean country,entity,False,wikidata,unknown,
+Q15109907,Medivation,entity,False,wikidata,company,"Medivation, Inc."
+Q130611962,Meg O'Neill,entity,False,wikidata,person,Marguerite Eileen O'Neill
+Q6813052,Mellanox Technologies,entity,False,wikidata,company,"Mellanox|Mellanox Technologies Ltd.|Mellanox Technologies, Ltd."
+Q74195,Menlo Park,entity,False,wikidata,company,"Menlo Park, California|Menlo Park, CA"
+Q6817432,Mental Images,entity,False,wikidata,company,Mental images GmbH
+Q76148,Merlin,entity,False,wikidata,unknown,Merlin engine|Merlin rocket engine
+Q334122,Merrill,entity,False,wikidata,company,Merrill Lynch
+Q116947,Messenger,entity,False,wikidata,technology,Facebook Chat|Facebook Messenger
+Q836325,Messerschmitt-Bölkow-Blohm,entity,False,wikidata,company,MBB
+Q107361304,Meta Spark Studio,entity,False,wikidata,unknown,Spark AR|Spark AR Studio
+Q61058404,Meta pixel,entity,False,wikidata,unknown,Facebook pixel
+Q6822931,Metalmark Capital,entity,False,wikidata,company,
+Q1575434,Metaweb,entity,False,wikidata,company,"Metaweb Technologies, Inc."
+Q17081006,Metron Aviation,entity,False,wikidata,company,
+Q131981722,Michelle Johnston Holthaus,entity,False,wikidata,person,
+Q29000348,Micron (Japan),entity,False,wikidata,company,
+Q30338131,Micron (Singapore),entity,False,wikidata,company,
+Q124993733,Microsoft,entity,False,wikidata,unknown,Microsoft (brand)|Microsoft brand
+Q30273752,Microsoft (France),entity,False,wikidata,unknown,
+Q28973185,Microsoft (Netherlands),entity,False,wikidata,company,
+Q20081886,Microsoft (Ukraine),entity,False,wikidata,company,
+Q28973183,Microsoft (United Kingdom),entity,False,wikidata,company,
+Q1065154,Microsoft Academic Search,entity,False,wikidata,technology,MAS
+Q6840080,Microsoft Algeria,entity,False,wikidata,company,
+Q182496,Microsoft Bing,entity,False,wikidata,technology,Bing|Live Search|Windows Live Search|Bing Search|bing.com|MSN Search
+Q103528991,Microsoft Canada,entity,False,wikidata,company,Microsoft (Canada)
+Q56348898,Microsoft Casual Games,entity,False,wikidata,company,
+Q856705,Microsoft Dynamics,entity,False,wikidata,unknown,
+Q12238437,Microsoft Egypt,entity,False,wikidata,unknown,
+Q139374916,Microsoft Experiences + Devices,entity,False,wikidata,unknown,Experiences & Devices|Experiences + Devices|Experiences and Devices|Microsoft Experiences & Devices|Microsoft Experiences and Devices
+Q112660923,Microsoft Germany,entity,False,wikidata,company,Microsoft Deutschland
+Q80054807,Microsoft Global Finance,entity,False,wikidata,company,
+Q6840142,Microsoft India R & D,entity,False,wikidata,company,
+Q80055035,Microsoft Ireland Operations,entity,False,wikidata,company,Microsoft Ireland Operations Limited
+Q80054718,Microsoft Ireland Research,entity,False,wikidata,company,
+Q28973181,Microsoft Israel,entity,False,wikidata,company,
+Q6840157,Microsoft Japan,entity,False,wikidata,company,
+Q3857016,Microsoft Kids,entity,False,wikidata,unknown,
+Q16538568,Microsoft Mobile,entity,False,wikidata,company,
+Q114561988,Microsoft Morocco,entity,False,wikidata,company,
+Q864889,Microsoft OneDrive,entity,False,wikidata,unknown,Windows Live Folders
+Q80055169,Microsoft Online,entity,False,wikidata,company,"Microsoft Online, Inc."
+Q80055510,Microsoft Operations,entity,False,wikidata,company,Microsoft (Singapore)|Microsoft Operations Pte Ltd
+Q3857021,Microsoft Pinpoint,entity,False,wikidata,technology,Pinpoint
+Q4044236,Microsoft Popfly,entity,False,wikidata,technology,popfly.com
+Q3400976,Microsoft PowerToys,entity,False,wikidata,unknown,PowerToys
+Q6840192,Microsoft Production Studios,entity,False,wikidata,company,
+Q80055723,Microsoft Regional Sales,entity,False,wikidata,company,Microsoft Regional Sales Pte Ltd
+Q6840202,Microsoft Research Asia,entity,False,wikidata,facility,MSRA
+Q66741799,Microsoft Saudi,entity,False,wikidata,company,
+Q1071340,Microsoft Servers,entity,False,wikidata,unknown,Microsoft Server+|Windows Server System
+Q1688786,Microsoft Store,entity,False,wikidata,company,
+Q471806,Microsoft Surface,entity,False,wikidata,unknown,Surface|MS Surface|MSFT Surface
+Q103528505,Microsoft Switzerland,entity,False,wikidata,company,
+Q958338,Microsoft TechNet,entity,False,wikidata,company,TechNet
+Q21490961,Microsoft Translator,entity,False,wikidata,unknown,translator.microsoft.com
+Q6840240,Microsoft Update Catalog,entity,False,wikidata,technology,1
+Q9303048,Microsoft Vine,entity,False,wikidata,technology,vine.net
+Q1406,Microsoft Windows,entity,False,wikidata,unknown,Win|MSFT Win
+Q641542,Microsoft account,entity,False,wikidata,unknown,Windows Live ID|جواز مايكروسوفت|حساب مايكروسوفت
+Q31327320,Microsoft s.r.o.,entity,False,wikidata,company,Microsoft|MICROSOFT s.r.o.
+Q48562446,Mike Wirth,entity,False,wikidata,person,Michael K. Wirth|Michael Wirth
+Q190088,Minato,entity,False,wikidata,company,Minato Ward|Minato City
+Q17276738,Misfit Wearables,entity,False,wikidata,company,
+Q1542175,Mitsubishi UFJ Financial Group,entity,False,wikidata,company,"Mitsubishi UFJ Financial Group, Inc.|MUFG"
+Q8842916,Mobil Park,entity,False,wikidata,facility,
+Q2901365,Mobileye,entity,False,wikidata,company,Mobileye Global Inc.|Mobileye Vision Technologies Ltd
+Q1129295,Mojang Studios,entity,False,wikidata,company,Mojang|Mojang AB|Mojang Specifications
+Q217,Moldova,entity,False,wikidata,geography,Moldavia|Republic of Moldova|Republica Moldova
+Q2225315,Monument commémoratif de Monsec,entity,False,wikidata,unknown,
+Q1608810,Morgan Stanley Building,entity,False,wikidata,unknown,1585 Broadway
+Q93356795,Morgan Stanley Europe S.E.,entity,False,wikidata,unknown,MORGAN STANLEY EUROPE SE|MSEU
+Q448532,Morgan Stanley Wealth Management,entity,False,wikidata,company,Morgan Stanley Smith Barney
+Q649,Moscow,entity,False,wikidata,geography,"Moskva|Moscow, Russia|Москва|City of Moscow|Moscow, Russian Federation|Moscow, Russian SFSR|Moscow, Soviet Union|Moscow, USSR|Moskovĭ|Moskva Federal City, Russia|Moskva, Rossiya|Moskva, Russia|Moskve|Moskvë|Moskvi|Mosky"
+Q11201012,Motiva Enterprises,entity,False,wikidata,company,"Motiva Enterprises, LLC"
+Q486860,Mountain View,entity,False,wikidata,company,"Mountain View, CA|Mountain View, California"
+Q25210951,Movidius,entity,False,wikidata,company,
+Q688141,Mowag,entity,False,wikidata,company,
+Q2894122,Ms. Dewey,entity,False,wikidata,technology,msdewey.com
+Q298547,Mukesh Ambani,entity,False,wikidata,person,Mukesh D. Ambani|Mukesh Dhirubhai Ambani
+Q1156,Mumbai,entity,False,wikidata,geography,Bombay
+Q96677754,NNGPM,entity,False,wikidata,company,
+Q6954878,NOGAT Pipeline System,entity,False,wikidata,facility,
+Q12435508,Narayana Hrudayalaya,entity,False,wikidata,facility,Narayana Hrudyalaya
+Q92955,Nat Friedman,entity,False,wikidata,person,Nathaniel Dourif Friedman
+Q6974864,National Pension Service,entity,False,wikidata,company,National Pension Service of Korea
+Q12188930,National Shipping Company of Saudi Arabia,entity,False,wikidata,company,Bahri
+Q14706073,National Solar Thermal Test Facility,entity,False,wikidata,facility,NSTTF
+Q6978703,National Steel and Shipbuilding Company,entity,False,wikidata,company,NASSCO|General Dynamics NASSCO
+Q6994244,Neotonic Software,entity,False,wikidata,company,
+Q26962790,Netflix recommender system,entity,False,wikidata,unknown,
+Q55,Netherlands,entity,False,wikidata,geography,Holland|the Netherlands|Nederland
+Q17078993,Network 18,entity,False,wikidata,company,Network18 Media & Investments Limited
+Q60,New York City,entity,False,wikidata,geography,"New York, New York|Big Apple|City of New York|Empire City|Center of the Universe|New York, NY|NY City|New York (city)|New York, N.Y.|New York City, New York|Capital of the World|Caput Mundi|city of New York|N. Y., N. Y.|New York (NY)|New York City (NYC)|New York City, New York, United States|New York City, NY|New York City, United States|New York City, United States of America|New York City, USA|New York, New York, USA|NY, NY|The City So Nice They Named It Twice|the five boroughs"
+Q65084181,Newport Trust,entity,False,wikidata,company,
+Q138645521,Newport Trust Company,entity,False,wikidata,company,"Newport Trust Company, LLC"
+Q28601953,Nimaanabdala,entity,False,wikidata,unknown,e-mail system
+Q7038838,Ninian pipeline,entity,False,wikidata,facility,
+Q11992019,Norges Bank Investment Management,entity,False,wikidata,unknown,
+Q7051387,Norkom,entity,False,wikidata,company,
+Q4578405,Norpipe,entity,False,wikidata,facility,
+Q23681,Northern Cyprus,entity,False,wikidata,geography,TRNC|NCY|North Cyprus|North Cyprus Turkish Republic|Republic of Northern Cyprus|The Turkish Republic of Northern Cyprus|Turkish Cypriot constituent state|Turkish Cypriot state|Turkish Cyprus|Turkish Federative State of North Cyprus|Turkish occupied Cyprus|Turkish Republic of Cyprus|Turkish Republic of North Cyprus
+Q133852377,Northrop Grumman (Poland),entity,False,wikidata,company,
+Q64143170,Northrop Grumman (United Kingdom),entity,False,wikidata,company,
+Q38816650,Northrop Grumman Aeronautics Systems,entity,False,wikidata,company,NGAS|Northrop Grumman Aerospace Systems
+Q123741513,Northrop Grumman Defense Systems,entity,False,wikidata,company,NGDS
+Q123741542,Northrop Grumman Mission Systems,entity,False,wikidata,unknown,NGMS
+Q86894155,Northrop Grumman Space Systems,entity,False,wikidata,company,NGSS
+Q14949405,Noubar Afeyan,entity,False,wikidata,person,
+Q251546,Novatek,entity,False,wikidata,company,"JSC NOVATEK|Novatek PJSC|OAO ""Novatėk""|OAO ""Новатэк""|OAO Novatek|PAO Novatek"
+Q64732680,Novi Financial,entity,False,wikidata,company,
+Q1137289,Nuance Communications,entity,False,wikidata,company,Nuance|Nuance Communications (United States)|ScanSoft|ScanSoft Inc.
+Q1783821,Number One Observatory Circle,entity,False,wikidata,facility,
+Q673595,Numonyx,entity,False,wikidata,company,
+Q29000344,Nvidia Ltd.,entity,False,wikidata,company,
+Q2005839,Nvidia Riva,entity,False,wikidata,unknown,
+Q7072645,OLCO Petroleum Group,entity,False,wikidata,company,OLCO
+Q108807603,Octagrabber,entity,False,wikidata,unknown,Falcon 9 Securing Robot
+Q2499854,Office Online,entity,False,wikidata,technology,Microsoft Office Online|Microsoft Office Web Apps|MS Office Online|MS Office Web Apps|Office Web Apps
+Q842,Oman,entity,False,wikidata,geography,Uman|om|omn|Sultanate of Oman
+Q3503110,Oman LNG,entity,False,wikidata,company,Qalhat LNG
+Q1816282,On2 Technologies,entity,False,wikidata,company,The Duck Corporation
+Q3569419,OnStar,entity,False,wikidata,company,
+Q138768,One Churchill Place,entity,False,wikidata,facility,1 Churchill Place|Canary Wharf BP1
+Q781961,One Court Square,entity,False,wikidata,unknown,Citigroup Building
+Q29054158,One Market Plaza,entity,False,wikidata,facility,
+Q85727717,One Medical,entity,False,wikidata,company,"1Life Healthcare|1Life Healthcare, Inc."
+Q123485668,OpenAI Global,entity,False,wikidata,company,"OpenAI Global, LLC"
+Q136716113,OpenAI Group PBC,entity,False,wikidata,company,
+Q116374474,OpenAI OpCo,entity,False,wikidata,company,"OpenAI Limited Partnership|OpenAI LP|OpenAI OpCo, LLC"
+Q34215,OpenBSD,entity,False,wikidata,unknown,
+Q7106460,Oseberg Transport System,entity,False,wikidata,facility,
+Q85760291,Oversight Board,entity,False,wikidata,unknown,Oversight Board (Facebook)
+Q7114879,Owlchemy Labs,entity,False,wikidata,company,
+Q47037195,Pacific Architects and Engineers,entity,False,wikidata,company,PAE|PA&E
+Q884798,Palais Blücher,entity,False,wikidata,facility,
+Q219060,Palestine,entity,False,wikidata,geography,State of Palestine|PSE|Palestinian Authority|Palestinian National Authority
+Q695411,Palm Beach,entity,False,wikidata,company,"Palm Beach, FL|Palm Beach, Florida"
+Q4046487,Parke-Davis,entity,False,wikidata,company,"Parke, Davis & Company"
+Q7143480,Pat Gelsinger,entity,False,wikidata,person,Patrick P. Gelsinger|Patrick Paul Gelsinger
+Q18342983,Patrick Pouyanné,entity,False,wikidata,person,
+Q1148995,Paul Otellini,entity,False,wikidata,person,Paul S. Otellinii|Paul Stevens Otellini
+Q7157796,PeakStream,entity,False,wikidata,unknown,
+Q214314,Pentium,entity,False,wikidata,unknown,80586
+Q83382,Pentium III,entity,False,wikidata,unknown,Intel Pentium 3|Intel Pentium III|Pentium 3
+Q148,People's Republic of China,entity,False,wikidata,geography,China PR|P.R.C.|PR China|The PRC|China|RPC|cn|Red China|Communist China|the People's Republic of China
+Q3899649,Perceptive Pixel,entity,False,wikidata,company,
+Q1658505,Petrofina,entity,False,wikidata,company,Fina
+Q104481392,Petroineos Trading,entity,False,wikidata,company,INEOS REFINING LIMITED|Petroineos Trading Limited
+Q7179121,Petrotel Lukoil Refinery,entity,False,wikidata,facility,
+Q15094405,Petschek Villa,entity,False,wikidata,facility,
+Q30264132,Pfizer (Australia),entity,False,wikidata,company,
+Q29123126,Pfizer (Canada),entity,False,wikidata,company,
+Q29123120,Pfizer (Japan),entity,False,wikidata,company,
+Q107519880,Pfizer AG,entity,False,wikidata,company,Pfizer SA
+Q29123123,Pfizer Aktiebolag,entity,False,wikidata,company,Pfizer AB
+Q43896299,Pfizer Corporation Austria Gesellschaft mbH,entity,False,wikidata,company,Pfizer Corporation Austria Ges.mbH|Pfizer Corporation Austria GmbH
+Q30292633,Pfizer S.R.L.,entity,False,wikidata,company,Pfizer SRL
+Q30338308,Pfizer SAS,entity,False,wikidata,company,
+Q30254492,Pfizer SL,entity,False,wikidata,company,Pfizer S.A.|Pfizer S.L.
+Q7179813,Pfizer UK,entity,False,wikidata,company,Pfizer Limited
+Q56373171,Pfizer en Suisse,entity,False,wikidata,company,"PFIZER PFE SWITZERLAND GMBH, Pfizer in Switerzland"
+Q58197334,"Pfizer, spol. s r.o.",entity,False,wikidata,company,"Pfizer (Czech Republic)|Pfizer spol sro|Pfizer, spol. s.r.o"
+Q97154240,Pfizer–BioNTech COVID-19 vaccine,entity,False,wikidata,unknown,BioNTech COVID-19 vaccine|BioNTech vaccine|BNT 162|BNT162 Vaccine|BNT162b2|Comirnaty|Fosun COVID-19 vaccine|Fosun/BioNTech COVID-19 vaccine|Fosun/BioNTech vaccine|Pfizer COVID-19 vaccine|Pfizer/BioNTech COVID-19 vaccine|Pfizer/BioNTech vaccine
+Q4970379,Phebe Novakovic,entity,False,wikidata,person,"Phebe N Novakovic,|Phebe N. Novakovic,"
+Q1476277,Phillips Petroleum Company,entity,False,wikidata,company,Phillips Petroleum
+Q1342,Pittsburgh,entity,False,wikidata,facility,"Steel City|Iron City|Pittsburgh, Pennsylvania|Pittsburg|Pittsburgh, PA|City of Pittsburgh|City of Bridges|Dayaogeh|Pgh|Pittsburg, Pennsylvania|Smoky City"
+Q123570040,Planetary Ventures,entity,False,wikidata,company,Planetary Ventures LLC
+Q92586587,PlayGiga,entity,False,wikidata,company,
+Q36,Poland,entity,False,wikidata,geography,Republic of Poland
+Q224599,Powerset,entity,False,wikidata,company,
+Q1085,Prague,entity,False,wikidata,geography,Praha|City of Prague|Hlavní město Praha
+Q16967691,Press Play,entity,False,wikidata,company,Press Play ApS
+Q7245704,Prismo Graphics,entity,False,wikidata,company,
+Q7246643,ProClarity,entity,False,wikidata,company,
+Q18859887,Project Zero,entity,False,wikidata,unknown,Project Zero (Google)
+Q12220298,Public Investment Fund,entity,False,wikidata,unknown,PIF|Public Investment Fund of Saudi Arabia
+Q12694562,Pump Station 3 Airport,entity,False,wikidata,facility,OEPC
+Q1049511,Q1049511,entity,False,wikidata,unknown,WA Messenger|Wa.me|Whatsapp.com
+Q111897729,Q111897729,entity,False,wikidata,unknown,
+Q11255,Q11255,entity,False,wikidata,unknown,MSO
+Q12569694,Q12569694,entity,False,wikidata,unknown,
+Q132020,Q132020,entity,False,wikidata,unknown,
+Q1358859,Q1358859,entity,False,wikidata,unknown,Music|Groove|Microsoft Groove|Xbox Music
+Q136469,Q136469,entity,False,wikidata,unknown,Amazon Kindle product line|Kindle product line
+Q137718033,Q137718033,entity,False,wikidata,unknown,
+Q15281614,Q15281614,entity,False,wikidata,unknown,
+Q15897235,Q15897235,entity,False,wikidata,unknown,
+Q18168774,Q18168774,entity,False,wikidata,unknown,W-10|W10
+Q192527,Q192527,entity,False,wikidata,unknown,WMP|Microsoft Windows Media Player|WindowsMedia.com|Windows Media Player Legacy|wmplayer|wmplayer.exe
+Q19834616,Q19834616,entity,False,wikidata,unknown,GPay
+Q21515527,Q21515527,entity,False,wikidata,company,
+Q2608329,Q2608329,entity,False,wikidata,company,BYD|Build Your Dreams|BYD Company Limited
+Q2638043,Q2638043,entity,False,wikidata,unknown,
+Q2796,Q2796,entity,False,wikidata,unknown,
+Q28129037,Q28129037,entity,False,wikidata,unknown,
+Q28666951,Q28666951,entity,False,wikidata,facility,
+Q28771536,Q28771536,entity,False,wikidata,company,Logical Awesome LLC
+Q40984,Q40984,entity,False,wikidata,technology,
+Q4122947,Q4122947,entity,False,wikidata,facility,
+Q4123108,Q4123108,entity,False,wikidata,facility,
+Q4211338,Q4211338,entity,False,wikidata,facility,
+Q73801,Q73801,entity,False,wikidata,company,
+Q835847,Q835847,entity,False,wikidata,company,
+Q890212,Q890212,entity,False,wikidata,unknown,Phantom Works
+Q9340,Q9340,entity,False,wikidata,unknown,Drive
+Q934853,Q934853,entity,False,wikidata,company,
+Q846,Qatar,entity,False,wikidata,geography,qat|qa|State of Qatar
+Q30338539,Qualcomm (Canada),entity,False,wikidata,company,
+Q28974281,Qualcomm (United Kingdom),entity,False,wikidata,company,
+Q1083858,Qualcomm Atheros,entity,False,wikidata,company,Atheros|ATHR
+Q112112396,Qualcomm Communications SARL,entity,False,wikidata,unknown,
+Q21122254,Qualcomm MEMS Technologies,entity,False,wikidata,company,Iridigm Display Corporation|Qualcomm QMT
+Q1193262,Qualcomm Snapdragon,entity,False,wikidata,unknown,
+Q7269596,Quattor,entity,False,wikidata,company,
+Q4135025,Raptor,entity,False,wikidata,unknown,
+Q642707,Rare Ltd.,entity,False,wikidata,company,Rare|Ashby Computer & Graphics|Ashby Computers and Graphics Limited|Rareware|RAREWARE
+Q7298416,Raycer,entity,False,wikidata,company,
+Q30338223,Raytheon (Canada),entity,False,wikidata,company,
+Q29122917,Raytheon (Germany),entity,False,wikidata,company,BSG-Schalttechnik GmbH & Co. KG
+Q29122913,Raytheon (United Kingdom),entity,False,wikidata,company,
+Q7299393,Raytheon Integrated Defense Systems,entity,False,wikidata,company,
+Q3552628,Raytheon Missiles & Defense,entity,False,wikidata,company,Hughes Missile Systems Co.|Raytheon Missile Systems
+Q3421389,Razorfish,entity,False,wikidata,company,
+Q7299713,Raízen,entity,False,wikidata,company,Raizen
+Q161491,Reading,entity,False,wikidata,geography,"Reading, Berkshire|Reading, England"
+Q1683930,Real3D,entity,False,wikidata,company,"Real3D Inc|Real3D Inc.|Real3D, Inc|Real3D, Inc."
+Q16321326,Reality Labs,entity,False,wikidata,company,"Oculus|Facebook Reality Labs|Facebook Technologies|Facebook Technologies, LLC|Oculus from Facebook|Oculus VR|Oculus VR, LLC|OculusVR, LLC"
+Q4209223,Rechtsstaat,entity,False,wikidata,unknown,
+Q223718,Redmond,entity,False,wikidata,company,"Redmond, WA|Redmond, Washington"
+Q4048134,Reflexive Entertainment,entity,False,wikidata,company,
+Q29123941,Reliance Industries (United States),entity,False,wikidata,company,
+Q1375280,Reston,entity,False,wikidata,geography,"Reston, VA|Reston, Virginia"
+Q4048220,Revolution Analytics,entity,False,wikidata,company,
+Q7318882,Revolutionary War Door,entity,False,wikidata,unknown,
+Q2148024,Rhenania-Ossag,entity,False,wikidata,company,
+Q128375,Richardson,entity,False,wikidata,company,"Richardson, Texas|Richardson, TX"
+Q7333756,RightsFlow,entity,False,wikidata,company,
+Q5297222,Ring,entity,False,wikidata,company,Blink Indoor|Blink Outdoor|Doorbot|Ring Doorbell|Ring Inc.|Ring Video Doorbell
+Q8678,Rio de Janeiro,entity,False,wikidata,geography,Río de Janeiro City|Rio|City of Río de Janeiro|Rio de Janeiro city
+Q241735,Robert Noyce,entity,False,wikidata,person,Robert N. Noyce|Robert Norton Noyce
+Q669597,"Robert S. Langer, Jr.",entity,False,wikidata,person,"Robert Langer|Langer|Dr. Robert Langer|Langer R.|Langer R. S.|Langer RS|R. Langer|R. S. Langer|Robert S. Langer|Robert Samuel Langer|Robert Samuel Langer Jr|Robert Samuel Langer, Jr.|Langer R"
+Q7353181,Robitussin DAC,entity,False,wikidata,material,Robitussin
+Q2525979,Rolandstraße 67,entity,False,wikidata,facility,Villa von Borcke
+Q218,Romania,entity,False,wikidata,geography,Roumania|ro|Rumania|România
+Q1082801,Roseland,entity,False,wikidata,company,"Roseland, New Jersey|Roseland, NJ"
+Q1141123,Rosneft,entity,False,wikidata,company,Rosneft OAO
+Q107361256,Royal Dutch Shell Group of Companies,entity,False,wikidata,company,Dutch Shell Group of Companies|Rotterdamse Polyolefinen Maatschappij NV|Shell Group of Companies|Teutonia Tiefbohrgesellschaft mbH
+Q7384237,Ryan Lance,entity,False,wikidata,person,Ryan M. Lance
+Q28845729,Ryzen,entity,False,wikidata,unknown,AMD Ryzen|AMD RYZEN|RYZEN
+Q185564,S-Oil,entity,False,wikidata,company,Ssangyong Oil
+Q941283,S60,entity,False,wikidata,unknown,
+Q903219,SABIC,entity,False,wikidata,company,Saudi Basic Industries Corporation
+Q2441654,Safaniya Oil Field,entity,False,wikidata,unknown,
+Q2211570,Saft,entity,False,wikidata,unknown,Société des Accumulateurs Fixes et de Traction
+Q4409407,Sakhalin Energy,entity,False,wikidata,company,
+Q941127,Salesforce,entity,False,wikidata,company,"SFDC|salesforce.com|Salesforce.com, Inc."
+Q4406106,Salym Petroleum Development,entity,False,wikidata,company,
+Q7407093,Sam Altman,entity,False,wikidata,person,Samuel Altman|Sam Harris Altman|Samuel Harris Altman
+Q113084996,Samsung (China) Semiconductor,entity,False,wikidata,company,"Samsung (China) Semiconductor Co., Ltd."
+Q16767532,Samsung Biologics,entity,False,wikidata,company,Samsung BioLogics|Samsung Biologics Co Ltd
+Q499194,Samsung C&T Corporation,entity,False,wikidata,company,Samsung Corporation
+Q16166104,Samsung Display,entity,False,wikidata,company,
+Q627018,Samsung Electro-Mechanics,entity,False,wikidata,company,"SAMSUNG ELECTRO-MECHANICS CO., LTD. (Suwon-si)"
+Q21121088,Samsung Electronics America,entity,False,wikidata,company,Samsung Electronics (SEA)|Samsung Electronics America (SEA)|SAMSUNG ELECTRONICS INC.
+Q124952183,Samsung Electronics Benelux B.V.,entity,False,wikidata,company,SAMSUNG ELECTRONICS EUROPE LOGISTICS|SAMSUNG ELECTRONICS NEDERLAND B.V.|SAMSUNG NEDERLAND B.V.
+Q58172255,Samsung Electronics Czech and Slovak,entity,False,wikidata,company,"Samsung Electronics Czech and Slovak, s.r.o."
+Q21121072,Samsung Electronics Holding,entity,False,wikidata,company,Samsung Electronics (SEHG)|Samsung Electronics Holding (SEHG)
+Q21121070,Samsung Electronics Limited,entity,False,wikidata,company,Samsung (SEUK)|Samsung Electronics (UK)|SAMSUNG ELECTRONICS (UK) LIMITED|Samsung Electronics UK
+Q102544902,Samsung Electronics Slovakia,entity,False,wikidata,company,
+Q624080,Samsung Life Insurance,entity,False,wikidata,company,
+Q6715307,Samsung Medison,entity,False,wikidata,company,
+Q21175467,Samsung Mobile Display,entity,False,wikidata,company,"Samsung Mobile Display Co., Ltd."
+Q21120876,Samsung SDI,entity,False,wikidata,company,"Samsung Digital Imaging|Samsung Digital Imaging Co., Ltd.|SAMSUNG DISPLAY CO., LTD. (Gyeonggi-Do)|Samsung Display Devices|Samsung Display Devices Co.， Ltd.|Samsung Displays|Samsung SDD Co.|Samsung SDI Co.|Samsung SDI Co., Ltd."
+Q7410538,Samsung SDS,entity,False,wikidata,company,"SDS|SAMSUNG SDS CO., LTD.     (Seoul)"
+Q975,San Antonio,entity,False,wikidata,facility,"San Antón|San Antonio, TX|River City|San Antone|San Antonio, USA|San Antonio, Texas|Alamo City|City of San Antonio|Military City, USA"
+Q667738,San Bruno,entity,False,wikidata,company,"San Bruno, CA|San Bruno, California"
+Q16552,San Diego,entity,False,wikidata,facility,"America's Finest City|San Diego, Calif.|San Diego, California|the birthplace of California|Sandi|SD|San Diego, CA"
+Q62,San Francisco,entity,False,wikidata,company,"SF|Frisco|The Golden City|SFO|The City by the Bay|San Francisco County|San Francisco County, California|City and County of San Francisco|Baghdad by the Bay|Paris of the West|San Fran|San Francisco, CA|San Francisco, Calif.|San Francisco, California"
+Q605472,San Ramon,entity,False,wikidata,company,"San Ramon, CA|San Ramon, California"
+Q159288,Santa Barbara,entity,False,wikidata,facility,"Santa Barbara, CA|Santa Barbara, Calif.|Santa Barbara, California"
+Q159260,Santa Clara,entity,False,wikidata,company,"Santa Clara, CA|Santa Clara, California"
+Q491540,Sarasota,entity,False,wikidata,facility,"Sarasota, FL|Sarasota, Florida"
+Q2747818,Sarcos,entity,False,wikidata,company,Sarcos Technology and Robotics Corporation
+Q29123937,Sasol (Germany),entity,False,wikidata,company,
+Q116620703,Sasol Delight,entity,False,wikidata,company,
+Q569235,Saturn Corporation,entity,False,wikidata,company,
+Q7426870,Satya Nadella,entity,False,wikidata,person,Bukkapuram Nadella Satyanarayana|Satya Narayana Nadella
+Q851,Saudi Arabia,entity,False,wikidata,geography,Kingdom of Saudi Arabia|Saudi|KSA
+Q30338623,Saudi Aramco (United States),entity,False,wikidata,company,Arabian-American Oil Company|Aramco|Saudi Arabian Oil Company
+Q12184641,Saudi Investment Bank,entity,False,wikidata,company,
+Q7427146,Saudi Petroleum International,entity,False,wikidata,unknown,
+Q16908988,Saudi Refining,entity,False,wikidata,unknown,
+Q1411762,Scaled Composites,entity,False,wikidata,company,"Scaled Composites, LLC"
+Q7431115,SchemaSoft,entity,False,wikidata,company,
+Q17108081,SeaMicro,entity,False,wikidata,company,
+Q7440350,Seafirst Bank,entity,False,wikidata,company,FirstBank|First National Bank of Seattle|First Seattle Dexter Horton National Bank|Seattle-First National Bank
+Q5083,Seattle,entity,False,wikidata,facility,"Seattle, WA|Emerald City|Seattle, Washington|Duwamps|New York Alki"
+Q1287969,Second Severn Crossing,entity,False,wikidata,unknown,Ail Groesfan Hafren|M4 Second Severn Crossing|M4 Severn Bridge|Pont Tywysog Cymru|Prince of Wales Bridge
+Q8684,Seoul,entity,False,wikidata,geography,Wiryeseong|Hanseong|Keijou|Namgyeong|Seoul Special City|Sŏul T'ŭkpyŏlsi|Hanyang|Gyeongseong|Keijō
+Q403,Serbia,entity,False,wikidata,geography,Republic of Serbia
+Q92764,Sergey Brin,entity,False,wikidata,person,Sergey Mikhailovich Brin|Sergey Mikhaylovich Brin
+Q82865,Sesto Fiorentino,entity,False,wikidata,unknown,
+Q7493603,Shelfari,entity,False,wikidata,technology,
+Q110716465,Shell,entity,False,wikidata,company,
+Q7493634,Shell Aircraft,entity,False,wikidata,company,Shell Aircraft International
+Q1360622,Shell Canada,entity,False,wikidata,company,Shell
+Q50321532,Shell Czech Republic,entity,False,wikidata,company,SHELL CZECH REPUBLIC
+Q42294704,Shell Deutschland,entity,False,wikidata,company,DEA Mineraloel GmbH|Deutsche Shell|Deutsche Shell GmbH|Shell (Germany)|Shell & DEA Oil GmbH|Shell Deutschland Oil|Shell Deutschland Oil GmbH
+Q91320976,Shell International Petroleum Company,entity,False,wikidata,company,
+Q7493681,Shell Nigeria,entity,False,wikidata,company,Shell Petroleum Development Company of Nigeria Limited
+Q22987833,Shell Overseas Holdings Limited,entity,False,wikidata,company,Shell Overseas Holdings Ltd
+Q50321610,Shell Overseas Investments,entity,False,wikidata,company,SHELL Overseas Investments BV
+Q7493684,Shell Pakistan,entity,False,wikidata,company,
+Q105883058,Shell Recharge,entity,False,wikidata,company,NewMotion|Shell NewMotion|TheNewMotion
+Q106750793,Shell Transport and Trading Company,entity,False,wikidata,company,
+Q28974622,Shell U.K.,entity,False,wikidata,company,Royal Dutch Shell|Shell U.K. Limited
+Q3240764,Shell USA,entity,False,wikidata,company,"Shell Oil Company|Shell Oil Company, Inc.|Shell Union Oil Company"
+Q17070322,Shohada Stadium (Qods),entity,False,wikidata,facility,Ghods City Martyrs Stadium|Qods City Martyrs Stadium|Qods Martyrs Stadium|Qods Stadium|Shahr-e Qods Stadium|Shahre Qods Stadium|Shohada-ye Shahr-e Qods Stadium|Martyrs Stadium in Qods|Shohada Shahr-e-Qods Stadium
+Q52593600,Shopbop,entity,False,wikidata,company,
+Q549189,Sikorsky Aircraft Corporation,entity,False,wikidata,company,Sikorsky|Sikorsky Aircraft|Sikorsky Manufacturing Company
+Q21463549,Siri Inc.,entity,False,wikidata,company,
+Q246125,Skype Technologies,entity,False,wikidata,company,Microsoft Skype Division
+Q17130715,Slack,entity,False,wikidata,technology,chatly.io|chatlyio|Slack HQ
+Q15732990,SlickLogin,entity,False,wikidata,company,
+Q214,Slovakia,entity,False,wikidata,geography,SVK|SK|Slovak Republic
+Q18378737,SmartThings,entity,False,wikidata,company,
+Q94781916,Softomotive,entity,False,wikidata,company,Softomotive Ltd
+Q7555902,Solar Frontier,entity,False,wikidata,company,Solar Frontier|Solar Frontier K.K.|Solar Frontier K.K. (Japan)
+Q7555824,SolarCity,entity,False,wikidata,company,SolarCity Corporation
+Q258,South Africa,entity,False,wikidata,geography,SA|RSA|R.S.A.|Republic of South Africa|zaf
+Q7570276,Southern Pacific Building,entity,False,wikidata,unknown,
+Q55713837,Space and Information Systems Division,entity,False,wikidata,company,
+Q73931,SpaceX Draco,entity,False,wikidata,unknown,
+Q1192654,Spansion,entity,False,wikidata,company,Spansion LLC
+Q3498815,Spear Tower,entity,False,wikidata,unknown,
+Q981346,Spring,entity,False,wikidata,geography,"Spring, Texas|Spring, TX"
+Q7581878,Sqrrl,entity,False,wikidata,company,
+Q53363707,Stack Exchange Inc.,entity,False,wikidata,company,
+Q16950811,Starbase,entity,False,wikidata,facility,SpaceX South Texas Launch Site|SpaceX private launch site|SpaceX Starbase
+Q65395237,Starhopper,entity,False,wikidata,unknown,Hopper|Hoppy|Starship Hopper
+Q62833385,Starship,entity,False,wikidata,unknown,SpaceX Starship|Starship-Super Heavy
+Q20093484,Start Stadium,entity,False,wikidata,facility,Zenit Stadium
+Q2037125,State Street Corporation,entity,False,wikidata,company,State Street|STT
+Q7603552,State Street Global Advisors,entity,False,wikidata,company,SSgA
+Q7610570,Stephen Sondheim Theatre,entity,False,wikidata,facility,Xenon|Kit Kat Klub|Avon-at-the-Hudson|Henry Miller's Theatre|Park-Miller Theatre
+Q1561837,Stewart Butterfield,entity,False,wikidata,person,Daniel Stewart Butterfield
+Q137690705,Storage controller,entity,False,wikidata,unknown,
+Q1666888,Stuart Gulliver,entity,False,wikidata,person,Stuart Thomson Gulliver
+Q90959587,Stéphane Bancel,entity,False,wikidata,person,
+Q645525,SunPower,entity,False,wikidata,company,SunPower Corporation
+Q3503829,Sundar Pichai,entity,False,wikidata,person,Pichai|Pichai Sundarajan|Pichai Sundararajan|Sundara Pichai
+Q208459,Sunnyvale,entity,False,wikidata,geography,"City of Sunnyvale|Sunnyvale, CA|Sunnyvale, California"
+Q17183363,SuperDraco,entity,False,wikidata,unknown,
+Q20714,Suwon,entity,False,wikidata,geography,Suwon-si
+Q39,Switzerland,entity,False,wikidata,geography,Swiss|Confoederatio Helvetica|Swiss Confederation
+Q858,Syria,entity,False,wikidata,geography,Surya|Syrian Arab Republic
+Q649655,Sysinternals,entity,False,wikidata,company,Winternals
+Q2377175,Systems on Silicon Manufacturing Company Pte. Ltd.,entity,False,wikidata,company,SSMC
+Q112604289,T Media Tech LLC,entity,False,wikidata,company,
+Q3511946,T. Rowe Price,entity,False,wikidata,company,"T. Rowe Price Associates, Inc.|T. Rowe Price Group, Inc."
+Q806669,TC Energy Center,entity,False,wikidata,unknown,Bank of America Center
+Q29000342,TOTAL Deutschland GmbH,entity,False,wikidata,company,
+Q7674674,Tadpole Computer,entity,False,wikidata,unknown,
+Q29123772,Taiwan Semiconductor Manufacturing Company (China),entity,False,wikidata,company,"Taiwan Semiconductor|Táiwān Jītǐ Diànlù Zhìzào Gōngsī|TAIWAN SEMICONDUCTOR MANUFACTURING COMPANY, LTD.     (Hsinchu)|TSMC"
+Q30338672,Taiwan Semiconductor Manufacturing Company (United States),entity,False,wikidata,company,Taiwan Semiconductor Manufacturing Company (United States)|TSMC North America
+Q3515746,Tarmac Aerosave,entity,False,wikidata,company,
+Q7692079,Teboil,entity,False,wikidata,company,
+Q123531962,Ted Pick,entity,False,wikidata,person,"Edward ""Ted"" Pick|Edward Pick"
+Q7697636,Tellme Networks,entity,False,wikidata,company,
+Q106414220,Termobahia,entity,False,wikidata,facility,São Francisco do Conde Power Plant
+Q17081187,Terra Bella,entity,False,wikidata,company,Skybox Imaging|Terra Bella Technologies Inc.
+Q487494,Tesco,entity,False,wikidata,company,Tesco PLC
+Q7705509,Tesla Fremont Factory,entity,False,wikidata,facility,
+Q22674561,Tesla Grohmann Automation,entity,False,wikidata,company,Grohmann Engineering
+Q775060,Texaco,entity,False,wikidata,company,Texas Oil Company|Texas Company
+Q5371801,ThalesRaytheonSystems,entity,False,wikidata,company,
+Q28874479,The Boring Company,entity,False,wikidata,company,TBC|Boring|Boring Company
+Q4922077,The Coalition,entity,False,wikidata,company,Black Tusk Studios|Microsoft Game Studios Vancouver|Zipline Studios
+Q600178,The Hongkong and Shanghai Banking Corporation Limited,entity,False,wikidata,company,Hong Kong and Shanghai Banking Corporation|HSBC|HBAP|The Hong Kong and Shanghai Banking Corporation|The Hongkong and Shanghai Banking Corporation
+Q731639,The Plum,entity,False,wikidata,unknown,Plum Brandy
+Q849363,The Vanguard Group,entity,False,wikidata,company,Vanguard|Vanguard Group
+Q7777677,Theddlethorpe Gas Terminal,entity,False,wikidata,facility,Theddlethorpe Terminal
+Q16802001,Thomas Kennedy,entity,False,wikidata,person,Tom Kennedy|Dr. Thomas A. Kennedy|Thomas A. Kennedy
+Q265852,Tim Cook,entity,False,wikidata,person,Tim Apple|Timothy Cook|Timothy D. Cook|Timothy Donald Cook
+Q11322426,Tomen Devices,entity,False,wikidata,company,TOMEN DEVICES CORPORATION
+Q30338219,Total (United States),entity,False,wikidata,company,
+Q3029396,Total Direct Énergie,entity,False,wikidata,unknown,Direct Energie
+Q41463,Total E&P,entity,False,wikidata,company,Maersk Oil
+Q37934148,Total Gabon,entity,False,wikidata,company,
+Q16734183,Total Petroleum Ghana,entity,False,wikidata,geography,
+Q30338217,TotalEnergies (in Canada),entity,False,wikidata,company,
+Q37935436,TotalEnergies Actionnariat France,entity,False,wikidata,company,FCPE Total Actionnariat France|TotalEnergies Actionnariat France|FCPE TotalEnergies Actionnariat France
+Q12007192,TotalEnergies EP Norge,entity,False,wikidata,company,Elf Petroleum Norge AS|Total E&P Norge AS|TotalEnergies EP Norge AS|TotalFinaElf Exploration Norge AS
+Q94820486,TotalEnergies España,entity,False,wikidata,company,
+Q125926156,TotalEnergies Italia,entity,False,wikidata,company,Total Italia
+Q41568124,TotalEnergies Marketing Česká republika,entity,False,wikidata,company,TOTAL ČESKÁ REPUBLIKA
+Q743683,Tour Total,entity,False,wikidata,unknown,
+Q7829920,Town Center at Corte Madera,entity,False,wikidata,facility,
+Q7834816,Transpetro,entity,False,wikidata,company,
+Q47011664,Treasure Truck,entity,False,wikidata,unknown,Amazon Treasure Truck
+Q2297063,Trimble,entity,False,wikidata,company,"Trimble, Inc."
+Q7846680,Trowbridge House,entity,False,wikidata,facility,
+Q43,Turkey,entity,False,wikidata,geography,Republic of Turkey|Republic of Türkiye
+Q130729,Turn 10 Studios,entity,False,wikidata,company,Turn 10
+Q98081129,Twitch Interactive,entity,False,wikidata,company,"Twitch|Justin.tv|Twitch.tv|Justin.tv Inc.|Justin.tv, Inc.|Twitch Interactive Inc.|Twitch Interactive, Inc."
+Q35657,U.S. state,entity,False,wikidata,unknown,American states (United States)|commonwealth (state) of the United States|federated state of the USA|state of America|state of United States|states of the United States|U.S. states|U.S.A. state|United States state|United States states|US state|USA state|state of the USA|state of the United States of America|state of the United States
+Q878,United Arab Emirates,entity,False,wikidata,geography,the Emirates|the U.A.E.|the UAE|U.A.E.|Emirates|ae|the United Arab Emirates
+Q145,United Kingdom,entity,False,wikidata,geography,Great Britain|the United Kingdom of Great Britain and Northern Ireland|the UK|the United Kingdom|G B|Great Britain and Northern Ireland|U K|United Kingdom of Great Britain and Northern Ireland
+Q1236833,United Launch Alliance,entity,False,wikidata,company,ULA
+Q1541150,United Space Alliance,entity,False,wikidata,company,
+Q7897911,UpGround,entity,False,wikidata,unknown,
+Q3552257,Urchin Software Corporation,entity,False,wikidata,company,
+Q2096434,UzAuto Motors,entity,False,wikidata,company,
+Q451455,Vagit Alekperov,entity,False,wikidata,person,Vagit Y. Alekperov|Vagit U. Alekperov|Vagit Yu Alekperov|Vagit Yu. Alekperov|Vagit Yusufovich Alekperov
+Q16531742,Valvoline,entity,False,wikidata,company,Valvoline Inc.
+Q59187,Vauxhall,entity,False,wikidata,company,Vauxhall Motors|General Motors UK Limited|GMUK
+Q2374522,Vela International Marine,entity,False,wikidata,company,Vela International Marine Limited
+Q717,Venezuela,entity,False,wikidata,geography,Republic of Venezuela|Bolivarian Republic of Venezuela|BR Venezuela
+Q473873,Vevo,entity,False,wikidata,technology,"VEVO, LLC|VEVO.com"
+Q13220673,Vickers,entity,False,wikidata,company,
+Q7935252,Virtutech,entity,False,wikidata,company,
+Q164203,VirusTotal,entity,False,wikidata,technology,
+Q7936108,Visio Corporation,entity,False,wikidata,company,
+Q134067,Visual Studio,entity,False,wikidata,unknown,Microsoft Visual Studio .NET|Visual Studio .NET|Microsoft Visual Studio
+Q131910,Viva Engage,entity,False,wikidata,technology,Yammer
+Q7943726,Vuzix,entity,False,wikidata,company,
+Q7948665,WDYL,entity,False,wikidata,technology,What Do You Love|wdyl.com
+Q7950747,WIMM One,entity,False,wikidata,unknown,
+Q113988833,Wael Sawan,entity,False,wikidata,person,
+Q49190,Waltham,entity,False,wikidata,company,"Waltham, MA|Waltham, Massachusetts"
+Q7969801,Warner–Lambert,entity,False,wikidata,company,Warner-Lambert Inc|Warner-Lambert-House|Lambert Pharmacal|Lambert Pharmacal Co.|Lambert Pharmacal Company
+Q15330,Waymo,entity,False,wikidata,company,Google driverless car|Google Self-Driving Car
+Q100292504,Waymo Holding,entity,False,wikidata,company,Waymo Holding Inc.
+Q942327,Waze,entity,False,wikidata,unknown,Waze Mobile Ltd.|FreeMap Israel
+Q15961745,Wear OS,entity,False,wikidata,unknown,Android Wear
+Q2557807,Wellington Management Company,entity,False,wikidata,company,
+Q2564611,WestendDou,entity,False,wikidata,unknown,Tower 24|Westend Dou
+Q52410688,WhatsApp LLC,entity,False,wikidata,company,
+Q35525,White House,entity,False,wikidata,facility,President's House|Executive Mansion|Presidential Mansion|the White House|1600 Pennsylvania Avenue|President's Palace
+Q1809448,Whole Foods Market,entity,False,wikidata,company,"Whole Foods|Whole Foods Market, Inc."
+Q7997980,WiPower,entity,False,wikidata,company,A4WP|AFWP|AirFuel Alliance|The Alliance For Wireless Power
+Q2580311,William R. Klesse,entity,False,wikidata,person,"Bill Klesse|William ""Bill"" R. Klesse|William Klesse"
+Q1746945,Wind River Systems,entity,False,wikidata,company,Barry Mainz|jim douglas|Ken Klein|Wind River Systems Inc.
+Q488244,Windows Embedded Compact,entity,False,wikidata,unknown,Microsoft Windows CE|WinCE|Windows CE|Windows Embedded CE|Windows Embedded Compact efficient
+Q841814,Windows Live,entity,False,wikidata,technology,live.com
+Q522563,Windows Live Admin Center,entity,False,wikidata,unknown,
+Q2547997,Windows Live Call,entity,False,wikidata,unknown,
+Q1156115,Windows Live Home,entity,False,wikidata,technology,live.com|Windows Live
+Q876646,Windows Live Spaces,entity,False,wikidata,technology,
+Q2611367,Windows Live Web Messenger,entity,False,wikidata,unknown,
+Q55513046,Wing,entity,False,wikidata,company,Project Wing|Wing Aviation
+Q1663991,Woot,entity,False,wikidata,company,
+Q8035812,World Heritage Memory Net,entity,False,wikidata,technology,whmnet.org
+Q901932,Wyeth,entity,False,wikidata,company,
+Q918,X,entity,False,wikidata,technology,Twitter
+Q133928,X Development,entity,False,wikidata,facility,Google X|Google X Lab|Google[x]
+Q112626243,"X Holdings I, Inc.",entity,False,wikidata,company,
+Q112626244,"X Holdings II, Inc.",entity,False,wikidata,company,
+Q112626245,"X Holdings III, LLC",entity,False,wikidata,company,
+Q30686532,X.com,entity,False,wikidata,company,
+Q762354,XTO Energy,entity,False,wikidata,company,
+Q100292691,XXVI Holdings,entity,False,wikidata,company,XXVI Holdings Inc.
+Q3073996,Xamarin,entity,False,wikidata,company,
+Q1046482,Xilinx,entity,False,wikidata,company,"Xilinx (United States)|Xilinx, Inc."
+Q1239559,Yellow Coach Manufacturing Company,entity,False,wikidata,company,Yellow Truck & Coach Manufacturing
+Q805,Yemen,entity,False,wikidata,geography,ye|YEM|YE|Rep. Yemen|Republic of Yemen
+Q30637282,YouTube Kids,entity,False,wikidata,technology,YT Kids
+Q112247183,YouTube LLC,entity,False,wikidata,company,"Google LLC|YouTube, LLC"
+Q28404534,YouTube Music,entity,False,wikidata,unknown,YT Music
+Q18643737,YouTube Premium,entity,False,wikidata,technology,YTP|YouTube Red|YT Premium|YT Red
+Q99438379,YouTube Shorts,entity,False,wikidata,technology,Shorts|YT Shorts
+Q53720737,YouTube TV,entity,False,wikidata,technology,utube tv|Youtube TV|YouTube TV subscription|YT TV|YTTV
+Q147505,Zappos,entity,False,wikidata,technology,"Zappos Family|Zappos Family of Companies|Zappos.com|Zappos.com LLC|Zappos.com, Inc."
+Q189557,ZeniMax Media,entity,False,wikidata,company,ZeniMax Media Inc.
+Q8073337,Zoetis,entity,False,wikidata,company,Zoetis Inc.
+Q296372,aQuantive,entity,False,wikidata,company,
+Q11862829,academic discipline,entity,False,wikidata,unknown,field of research|sub-discipline|academic specialty|academic branch|academic specialism|branch (academic)|discipline|research field|field of study|academic field
+Q4671286,academic major,entity,False,wikidata,unknown,major|field of study|main discipline|main field of study|main speciality of study|major concentration|major discipline|speciality of study|university discipline|university major
+Q112166038,activities of head offices,entity,False,wikidata,unknown,
+Q3798668,aerospace engineering,entity,False,wikidata,industry,
+Q3477363,aerospace industry,entity,False,wikidata,unknown,space and aviation industry
+Q936518,aerospace manufacturer,entity,False,wikidata,unknown,aerospace manufacturing company
+Q11436,aircraft,entity,False,wikidata,unknown,aerial vehicle|individual aircraft
+Q112165459,aircraft and space construction,entity,False,wikidata,unknown,NAF 30.30Z|30.30Z - Construction aéronautique et spatiale
+Q1434048,aircraft construction,entity,False,wikidata,unknown,airplane construction
+Q1875606,aircraft industry,entity,False,wikidata,unknown,aviation industry|aeronautic industry
+Q46970,airline,entity,False,wikidata,unknown,air carrier|air company
+Q197,airplane,entity,False,wikidata,unknown,"aeroplane|aeroplanes|plane|planes|powered fixed-wing aircraft|airplanes|airplane, aeroplane, plane|fixed-wing aeroplane|fixed-wing airplane|fixed-wing powered aircraft"
+Q165194,application programming interface,entity,False,wikidata,technology,
+Q166142,application software,entity,False,wikidata,unknown,software|app|application program|software application|computer application
+Q217302,application-specific integrated circuit,entity,False,wikidata,unknown,ASIC|custom chip
+Q166118,archives,entity,False,wikidata,unknown,archive|archivability|archival agency|archive (collections)|archive (institutions)
+Q873442,asset management,entity,False,wikidata,unknown,
+Q668093,atorvastatin,entity,False,wikidata,unknown,"(3R,5R)-7-[2-(4-fluorophenyl)-3-phenyl-4-(phenylcarbamoyl)-5-(propan-2-yl)-1H-pyrrol-1-yl]-3,5-dihydroxyheptanoic acid|LCF872"
+Q786820,automobile manufacturer,entity,False,wikidata,unknown,car manufacturer|automaker|automobile company|automotive company|car maker|auto manufacturer|car builder
+Q18603647,autonomous spaceport drone ship,entity,False,wikidata,unknown,ASDS
+Q1814021,bank credit,entity,False,wikidata,unknown,bank loan
+Q4077390,bank operations,entity,False,wikidata,unknown,
+Q806750,banking services,entity,False,wikidata,unknown,
+Q267298,battery,entity,False,wikidata,unknown,electric battery|electrical battery
+Q4887441,benefit corporation,entity,False,wikidata,unknown,PBC|public-benefit corporation|B corporation|public interest corporation
+Q1789476,bibliographic database,entity,False,wikidata,unknown,
+Q1549591,big city,entity,False,wikidata,unknown,city 100000+
+Q128991,biofuel,entity,False,wikidata,unknown,biofuels
+Q679692,biopharmaceutical,entity,False,wikidata,unknown,biologic medical product|biological medical product
+Q167510,bitumen,entity,False,wikidata,unknown,asphalt|asphaltum
+Q39057719,bp pulse,entity,False,wikidata,company,BP Chargemaster|Chargemaster Limited|Chargemaster Ltd
+Q123370638,branch of computer science,entity,False,wikidata,unknown,branch of computer science|subfield of computer science|Computer Science sub-discipline
+Q2465832,branch of science,entity,False,wikidata,unknown,type of science|branches of science|discipline of science|subdivision of science|field of science|research area|scientific field
+Q97466003,business software industry,entity,False,wikidata,unknown,
+Q1420,car,entity,False,wikidata,unknown,automobile|automobiles|auto|motor car|motor cars|motorcar|cars|motor vehicle|autocar
+Q5300,central processing unit,entity,False,wikidata,unknown,processor|CPU
+Q182656,chipset,entity,False,wikidata,unknown,
+Q42138,citizenship,entity,False,wikidata,unknown,nationality
+Q12131624,city in Ukraine,entity,False,wikidata,unknown,town in Ukraine
+Q7930989,city or town,entity,False,wikidata,unknown,town or city
+Q56256173,class of chemical entities with similar applications or functions,entity,False,wikidata,unknown,class of chemical compounds by application|class of chemical compounds by function|class of chemical compounds with similar applications or functions
+Q98966309,classification of human settlements,entity,False,wikidata,unknown,type of human settlement
+Q483639,cloud computing,entity,False,wikidata,unknown,cloud|cloud platform|utility computing|network cloud
+Q16920237,code reviewing software,entity,False,wikidata,unknown,
+Q848507,commercial bank,entity,False,wikidata,unknown,
+Q21980538,commercial organization,entity,False,wikidata,unknown,commercial business|commercial enterprise|for-profit organization
+Q317088,commodity,entity,False,wikidata,unknown,basic product|commodity good|fungible good
+Q484170,commune of France,entity,False,wikidata,unknown,commune|commune (France)
+Q783794,company,entity,False,wikidata,unknown,co.|firm
+Q3966,computer hardware,entity,False,wikidata,unknown,hardware|device|hw|computer accessory|computer component|computer part|PC accessory|PC component|PC hardware|PC part|computers & accessories
+Q5830907,computer memory,entity,False,wikidata,unknown,main memory|primary storage
+Q241317,computing platform,entity,False,wikidata,unknown,platform|digital platform|computing environment|execution environment|app layer
+Q747074,comune of Italy,entity,False,wikidata,unknown,Italian comune|Italian municipality|Gemeinde (South Tirol)
+Q206361,concern,entity,False,wikidata,unknown,
+Q3336843,constituent country of the United Kingdom,entity,False,wikidata,unknown,constituent part of the United Kingdom|country of the United Kingdom|Home Nation|part of the United Kingdom
+Q1520223,constitutional republic,entity,False,wikidata,unknown,
+Q581105,consumer electronics,entity,False,wikidata,unknown,Entertainment system|home electronics|household electronics
+Q5107,continent,entity,False,wikidata,unknown,
+Q16947796,continuous integration software,entity,False,wikidata,unknown,
+Q6256,country,entity,False,wikidata,unknown,countries
+Q182076,credit,entity,False,wikidata,unknown,credit (finance)
+Q730038,credit institution,entity,False,wikidata,unknown,
+Q114955954,crowdsourced project,entity,False,wikidata,unknown,crowdsourcing project
+Q3502482,cultural region,entity,False,wikidata,unknown,cultural area|cultural sphere
+Q5205667,dMarc Broadcasting,entity,False,wikidata,unknown,
+Q5227240,data library,entity,False,wikidata,unknown,research data repository|data repository|data archive|research data archive
+Q5227334,data processing unit,entity,False,wikidata,unknown,IPU|DPU|DPUs|infrastructure processing unit|smart NIC|SmartNIC
+Q1172284,data set,entity,False,wikidata,unknown,database|dataset|datasets|db|data corpus|data pool|data stock
+Q1934969,defense contractor,entity,False,wikidata,unknown,security contractor
+Q16955053,defense industry,entity,False,wikidata,unknown,defence industry
+Q5255892,democratic republic,entity,False,wikidata,unknown,
+Q282301,demonstrative,entity,False,wikidata,unknown,DEM
+Q11320567,desktop application,entity,False,wikidata,unknown,desktop app|desktop client|desktop software|graphical application|GUI application
+Q269415,digital distribution,entity,False,wikidata,unknown,online distribution|ESD|content delivery|digital delivery|electronic software distribution
+Q19307174,digital distribution platform,entity,False,wikidata,unknown,
+Q4505959,digital map,entity,False,wikidata,unknown,map
+Q106370,digital signal processor,entity,False,wikidata,unknown,DSP
+Q1208802,direct-administered municipality,entity,False,wikidata,unknown,municipality|direct-administrated municipality|direct-controlled municipality|province-level municipality
+Q5287259,docs.com,entity,False,wikidata,technology,
+Q484847,e-commerce,entity,False,wikidata,unknown,eCommerce|e-business|E-Commerce|electronic commerce|Internet commerce|online commerce
+Q115767496,e-newspaperarchives.ch,entity,False,wikidata,technology,e-npa.ch|Swiss Press Online
+Q8187769,economic activity,entity,False,wikidata,unknown,business activity|commercial activity
+Q3958441,economic sector,entity,False,wikidata,unknown,sector
+Q100711695,eero,entity,False,wikidata,company,Amazon Eero|eero inc.|eero Inc.|eero LLC
+Q43035,electrical engineering,entity,False,wikidata,technology,EE
+Q5358497,electronics industry,entity,False,wikidata,unknown,electronics (branch of industry)|electronics (industry)|electronics branch of industry|electronics manufacturing|industry of electronics
+Q5376156,endless.com,entity,False,wikidata,technology,
+Q2151621,energy industry,entity,False,wikidata,unknown,
+Q131524,entrepreneur,entity,False,wikidata,unknown,undertaking
+Q12089268,extraction of crude petroleum and natural gas,entity,False,wikidata,unknown,ISIC 06|NACE 06
+Q1349660,extraction of petroleum,entity,False,wikidata,industry,extraction of crude petroleum|oil production|petroleum extraction|oil extraction
+Q512187,federal republic,entity,False,wikidata,unknown,
+Q43702,federation,entity,False,wikidata,unknown,federal state|federal union|federated states|federative state
+Q1047113,field of study,entity,False,wikidata,unknown,domain|specialty|specialism|special field|specialized field of study|sub-discipline|subdiscipline|subject area
+Q2267705,field of study,entity,False,wikidata,unknown,field of education|area of study
+Q11424,film,entity,False,wikidata,unknown,cinematic work|moving picture|cinema|movie|films|motion picture|motion pictures|flick
+Q1414426,film database,entity,False,wikidata,unknown,movie database
+Q3282637,film producer,entity,False,wikidata,unknown,producer|motion picture producer|movie producer
+Q29584334,"financial service activities, except insurance and pension funding",entity,False,wikidata,unknown,
+Q837171,financial services,entity,False,wikidata,unknown,financial service|finance industry|financial activities|FinServ|FS industry
+Q34769853,fioulmarket,entity,False,wikidata,unknown,fioul market|fuelmarket
+Q411478,fluconazole,entity,False,wikidata,unknown,"2-(2,4-difluorophenyl)-1,3-di(1H-1,2,4-triazol-1-yl)propan-2-ol|2,4-difluoro-alpha,alpha-bis(1H-1,2,4-triazol-1-ylmethyl)benzyl alcohol"
+Q3077240,forge,entity,False,wikidata,unknown,software forge
+Q15893266,former entity,entity,False,wikidata,unknown,discontinued|defunct entity|no longer existent entity|no longer existent subject
+Q129268952,former national capital,entity,False,wikidata,unknown,former federal capital
+Q15043636,fragrance,entity,False,wikidata,unknown,Odor
+Q1440676,frame grabber,entity,False,wikidata,unknown,
+Q1417348,free web hosting service,entity,False,wikidata,unknown,
+Q42501,fuel,entity,False,wikidata,unknown,combustibles|combustible material|combustible matter
+Q193564,game engine,entity,False,wikidata,unknown,video game engine
+Q11432,gas,entity,False,wikidata,unknown,gases|gaseous matter
+Q21328659,gas industry,entity,False,wikidata,industry,
+Q64027599,gas station chain,entity,False,wikidata,unknown,gas retailer|petrol station chain|automotive fuel retailer|filling station chain|fuel retailer|fuel station chain
+Q39558,gasoline,entity,False,wikidata,material,gas|petrol|motor fuel|motor spirit|motor spirits
+Q133284163,generative artificial intelligence chatbot,entity,False,wikidata,unknown,
+Q116777014,generative pre-trained transformer,entity,False,wikidata,unknown,generative pretrained transformer|GPT
+Q208511,global city,entity,False,wikidata,unknown,alpha city|world center|world city
+Q183484,graphics processing unit,entity,False,wikidata,unknown,GPU|VPU|graphics chip|graphic unit|graphical processing unit|graphics accelerator|video processing unit|video unit|visual processing unit
+Q1195211,hard disk drive platter,entity,False,wikidata,unknown,platter|disk|disc|hard disk platter|hard drive platter|HDD platter
+Q1432354,hardware security module,entity,False,wikidata,unknown,HSM
+Q219577,holding company,entity,False,wikidata,unknown,holding|holdings|holding companies|holding group
+Q5,human,entity,False,wikidata,unknown,modern human|individual Homo sapiens|non-fictional human|nonfictional human|person|people|human being
+Q33829,human population,entity,False,wikidata,unknown,population|inhabitants|residents
+Q14091,iMac,entity,False,wikidata,unknown,
+Q48493,iOS,entity,False,wikidata,unknown,iPhone OS
+Q2766,iPhone,entity,False,wikidata,unknown,IPhone|iPhone family|iPhone line|iPhone series
+Q14094,iPod touch,entity,False,wikidata,unknown,Apple iPod touch
+Q285161,iRobot,entity,False,wikidata,company,IRobot|Irobot|IROBOT|iRobot Corp.|iRobot Corporation
+Q5988403,identity provider,entity,False,wikidata,unknown,authentication provider|IdP
+Q268592,industry,entity,False,wikidata,unknown,economic branch|industrial branch|business branches|economic industry
+Q2976602,industry classification scheme,entity,False,wikidata,unknown,industries|SIC code|industry classification|industry taxonomy|industrial classification
+Q189900,information security,entity,False,wikidata,technology,infosec
+Q110702998,information technology industry,entity,False,wikidata,unknown,IT industry
+Q174165,innovation,entity,False,wikidata,technology,innovative
+Q43183,insurance,entity,False,wikidata,industry,
+Q80831,integrated circuit,entity,False,wikidata,unknown,chip|microchip|IC|ic|computer chip|monolithic integrated circuit
+Q124587498,internet map service,entity,False,wikidata,unknown,IMS|online map service|web map service
+Q189507,internet marketing,entity,False,wikidata,unknown,e-marketing|on-line marketing|online marketing|web marketing
+Q319845,investment bank,entity,False,wikidata,company,
+Q112099,island country,entity,False,wikidata,unknown,borderless country|borderless nation|borderless state|island nation|island state
+Q1480561,issue tracking system,entity,False,wikidata,unknown,issue tracker|ITS
+Q1076547,knowledge market,entity,False,wikidata,unknown,
+Q123480,landlocked country,entity,False,wikidata,unknown,landlocked province|landlocked state
+Q34770,language,entity,False,wikidata,unknown,languages|idiom|idioms|human language|lang|particular language
+Q115305900,large language model,entity,False,wikidata,unknown,large language models|LLM|LLMs|word salad machine|word salad model|word soup machine|word soup model
+Q51929311,largest city,entity,False,wikidata,unknown,first large city
+Q11753232,launch service provider,entity,False,wikidata,unknown,LSP
+Q10541491,legal form,entity,False,wikidata,unknown,
+Q2135465,legal term or legal concept,entity,False,wikidata,unknown,legal concept|legal term|legalese|law term|legal terms|legal concepts|legal notion|legal notions|liole
+Q358333,liquefied natural gas,entity,False,wikidata,unknown,LNG|liquefied methane|liquid natural gas
+Q2131789,lithium grease,entity,False,wikidata,unknown,
+Q102336293,live streaming service,entity,False,wikidata,unknown,streaming service|livestreaming service
+Q323840,lubricant,entity,False,wikidata,unknown,lubricants|lubricating agents|lubrication agents
+Q14116,macOS,entity,False,wikidata,unknown,OSX|Mac OS 10|Mac OS|Macintosh Operating System X
+Q1273203,mailbox provider,entity,False,wikidata,unknown,email provider|email service provider|mail service provider
+Q1047213,measurement tool,entity,False,wikidata,unknown,measuring instrument|measure of measure
+Q101333,mechanical engineering,entity,False,wikidata,unknown,machine construction|mechanical construction|mechanic engineering
+Q56611639,media industry,entity,False,wikidata,unknown,mass media industry|media industries
+Q131782490,medical biotechnology industry,entity,False,wikidata,industry,biopharmaceutical industry|red biotechnology industry
+Q12140,medication,entity,False,wikidata,unknown,curative substance|pharmaceutical drug product|proactive substance|suprative substance|drug|medicine|pharmaceutical drug|pharmaceutical
+Q58508,meebo,entity,False,wikidata,unknown,
+Q174844,megacity,entity,False,wikidata,unknown,
+Q1175867,memory controller,entity,False,wikidata,unknown,MCC|MCU|memory chip controller|memory controller unit|RAM controller
+Q200250,metropolis,entity,False,wikidata,unknown,metro city
+Q5297,microprocessor,entity,False,wikidata,unknown,
+Q169336,mixture,entity,False,wikidata,unknown,mixtures|chemical mixture|chemical mixtures
+Q620615,mobile app,entity,False,wikidata,unknown,app|apps|mobile application|smartphone app|smartphone application|mobile applications|Mobile applications|mobile apps|phone app|smartphone applications|smartphone apps
+Q56598901,mobile phone industry,entity,False,wikidata,industry,
+Q1288568,modern language,entity,False,wikidata,unknown,living language|modern languages
+Q337540,motor fuel,entity,False,wikidata,unknown,dino juice|dinosaur juice
+Q193784,motor oil,entity,False,wikidata,unknown,car oil|engine oil|vehicle motor oil|vehicle oil
+Q752870,motor vehicle,entity,False,wikidata,unknown,automotive vehicle|motor vehicles|motorized vehicle
+Q34493,motorcycle,entity,False,wikidata,unknown,motorbike|motor bike|motor-bike|motor-cycle|bike|motor cycle
+Q161726,multinational corporation,entity,False,wikidata,unknown,MNC|TNC|MNE|international corporation|multinational enterprise|transnational corporation
+Q15590336,music streaming service,entity,False,wikidata,unknown,audio streaming service|online music streaming service|music streaming platform|music streaming website|streaming music service|streaming platforms|audio streaming platform
+Q55850593,music track with vocals,entity,False,wikidata,unknown,vocal track
+Q108178728,national capital,entity,False,wikidata,unknown,country capital|national capital city|official national capital|official national capital city|state capital (country)
+Q1066538,national central city,entity,False,wikidata,unknown,
+Q22806,national library,entity,False,wikidata,unknown,
+Q2990262,national oil company,entity,False,wikidata,unknown,NPC|NOC|national oil corporation|national petroleum company|national petroleum corporation
+Q231002,nationality,entity,False,wikidata,unknown,
+Q40858,natural gas,entity,False,wikidata,unknown,gas|NG|fossil gas|methane gas
+Q33742,natural language,entity,False,wikidata,unknown,ordinary language|natlang
+Q4503,network switch,entity,False,wikidata,unknown,switch|bridging hub|computer network switch|Ethernet switch|MAC bridge|networking switch|switching hub
+Q1546066,networking hardware,entity,False,wikidata,unknown,computer networking device|network device|network equipment|network hardware|networking equipment
+Q28933155,news aggregation website,entity,False,wikidata,unknown,
+Q7049495,nonmineral,entity,False,wikidata,unknown,
+Q5155929,note-taking software,entity,False,wikidata,unknown,notetaking software|note-taking app|note-taking application|notetaking app|notetaking application
+Q14941854,oil company,entity,False,wikidata,unknown,petroleum company|fossil fuel company|fossil fuel corporation|oil corporation|petrol company|petrol corporation|petroleum corporation
+Q214261,oil refining,entity,False,wikidata,unknown,refining|oil refining industry|petroleum refining|petroleum refining industry|refining industry
+Q6576792,online community,entity,False,wikidata,unknown,
+Q7094076,online database,entity,False,wikidata,unknown,Internet database|online databases
+Q43060,online music store,entity,False,wikidata,unknown,digital music distributor|digital music store
+Q19967801,online service,entity,False,wikidata,unknown,Internet service|Internet delivered service|Internet-delivered service
+Q1641122,online service provider,entity,False,wikidata,unknown,
+Q559856,online video platform,entity,False,wikidata,unknown,video hosting service|video streaming site|formation video sharing|video hosting site|video platform|video sharing platform|video site|video streaming host
+Q43229,organization,entity,False,wikidata,unknown,organisations|organization in sociology|institution|organizations|organisation
+Q29585689,other monetary intermediation,entity,False,wikidata,unknown,
+Q829548,over-the-top media service,entity,False,wikidata,unknown,OTT|OTT platform|over-the-top|over-the-top content|over-the-top platform|OTT media service|OTT service|OTT streaming service|Streaming platform|OTTservice|over-the-top service|OTT streaming media service|over-the-top streaming media service|over-the-top streaming service
+Q2418896,part of the world,entity,False,wikidata,unknown,continent|Continent
+Q178648,peripheral,entity,False,wikidata,unknown,peripherals|computer peripheral|computer peripherals|electronic peripheral|peripheral device
+Q16338,personal computer,entity,False,wikidata,unknown,
+Q162768,personal digital assistant,entity,False,wikidata,unknown,palmtop|PDA|pda
+Q862571,petroleum industry,entity,False,wikidata,unknown,oil industry|oil business|oil and gas company|petroleum company|oil and gas industry|crude petroleum and natural gas production|petroleum sector|drilling industry|extractive oil industry|hydrocarbon industry|oil and gas companies|oil marketing companies|oil marketing company|oil patch|oilpatch|petroleum in the world|petroleum industry sectors|petroleum production
+Q1059843,petroleum product,entity,False,wikidata,unknown,petroleum products|petroleum-based product|petroleum-derived product
+Q28885102,pharmaceutical product,entity,False,wikidata,unknown,pharmaceutical|pharmaceuticals|drug formulation
+Q2115026,presentation program,entity,False,wikidata,unknown,presentation software
+Q2424752,product,entity,False,wikidata,unknown,goods|merchandise
+Q2995256,rail vehicle manufacturer,entity,False,wikidata,unknown,rail vehicle company|rail vehicle manufacturing company|rail manufacturer|railway manufacturer|railway vehicle manufacturing company
+Q82794,region,entity,False,wikidata,unknown,geographic region|geographical region|geographical area|geographical zone|geographic area|bounded area|bounded region|delimited region|geographic zone
+Q115203600,repository hosting service,entity,False,wikidata,unknown,Git hosting service|git repo hosting service|repo hosting service|code hosting service
+Q115217949,repository web interface,entity,False,wikidata,unknown,git web interface|repo web interface
+Q7270,republic,entity,False,wikidata,unknown,republican government|republican state
+Q126793,retail,entity,False,wikidata,unknown,retail sales|retailing|retail trade
+Q4022,river,entity,False,wikidata,unknown,rivers
+Q109678085,scholarly profiling,entity,False,wikidata,unknown,academic profile|academic profiling|research profiling|scholarly profile
+Q4182287,search engine,entity,False,wikidata,unknown,
+Q19541,search engine,entity,False,wikidata,unknown,
+Q859563,secular state,entity,False,wikidata,unknown,
+Q175805,semiconductor device,entity,False,wikidata,unknown,semiconductor component
+Q1570432,semiconductor device fabrication,entity,False,wikidata,unknown,semiconductor engineering|semiconductor fabrication
+Q6593035,separated municipality in Ontario,entity,False,wikidata,unknown,List of Ontario separated municipalities
+Q1668024,service on Internet,entity,False,wikidata,unknown,online service|Internet service|service on the Internet
+Q381136,shareholder,entity,False,wikidata,unknown,stockholder|stock holder
+Q474200,shipbuilding,entity,False,wikidata,industry,shipbuilding industry|ship construction|ship building|ship-building
+Q191521,sildenafil,entity,False,wikidata,unknown,"1-{[3-(4,7-dihydro-1-methyl-7-oxo-3-propyl-1H-pyrazolo[4,3-d]pyrimidin-5-yl)-4-ethoxyphenyl]sulfonyl}-4-methylpiperazine|5-[2-ethoxy-5-(4-methyl-piperazine-1-sulfonyl)-phenyl]-1-methyl-3-propyl-1,6-dihydro-pyrazolo[4,3-d]pyrimidin-7-one|5-[2-ethoxy-5-(4-methylpiperazin-1-ylsulfonyl)phenyl]-1-methyl-3-propyl-1H-pyrazolo[4,3-d]pyrimidin-7(6H)-one|C₂₂H₃₀N₆O₄S"
+Q134556,single,entity,False,wikidata,unknown,music single
+Q14762300,single-tier municipality,entity,False,wikidata,unknown,
+Q3220391,social networking service,entity,False,wikidata,unknown,social media|social networking website|social media website|SNS|social media platform|social network service|social networking platform|social networking site|social network platform|social media site|social network site|social network website
+Q619610,social state,entity,False,wikidata,unknown,
+Q7397,software,entity,False,wikidata,unknown,computational tool|computer software|dghed
+Q3624078,sovereign state,entity,False,wikidata,unknown,nation|country|sovereign country|sovereign nation|Westphalian state
+Q2729047,space industry,entity,False,wikidata,unknown,
+Q211485,space technology,entity,False,wikidata,unknown,
+Q10711424,state with limited recognition,entity,False,wikidata,unknown,partially-recognized state
+Q270791,state-owned enterprise,entity,False,wikidata,unknown,government-owned corporation|state enterprise|SOE|crown corporation|state-owned corporation|state-owned company|commercial government agency|government business enterprise|government owned corporation|parastatal|public sector undertaking|publicly owned corporation|state owned enterprise|state-owned entity|State-run enterprise
+Q1370818,stationary bicycle,entity,False,wikidata,unknown,exercise bicycle|exercise bike|exercycle|spin bike|spinning bike|stationary bike|stationary exercise cycle
+Q11691,stock exchange,entity,False,wikidata,unknown,
+Q37901,strait,entity,False,wikidata,unknown,tickle
+Q220499,streaming media,entity,False,wikidata,unknown,
+Q79007,street,entity,False,wikidata,unknown,road|way|st.|St
+Q1128340,subject heading,entity,False,wikidata,unknown,descriptor|index term (descriptor)|keyword (thesaurus)|subject term (thesaurus)
+Q7631958,subregion,entity,False,wikidata,unknown,
+Q127693126,successor state,entity,False,wikidata,unknown,successor states
+Q4118,sulfuric acid,entity,False,wikidata,unknown,H₂SO₄|hydrogen sulfate|oil of vitriol|vitriolic acid|sulphuric acid|H2SO4|[S(OH)2O2]|[SO2(OH)2]|battery acid
+Q1489259,superpower,entity,False,wikidata,unknown,
+Q119143679,system lifecycle phase,entity,False,wikidata,unknown,lifecycle phase|phase of lifecycle|phase of system lifecycle
+Q155972,tablet computer,entity,False,wikidata,unknown,tablet|tablet PC
+Q11016,technology,entity,False,wikidata,industry,tech|technicology|technologies|technological science|technological sciences|technology sector
+Q2399626,technology center,entity,False,wikidata,unknown,technopole
+Q578109,television producer,entity,False,wikidata,unknown,producer|TV producer|producer (television)|series producer|television executive producer
+Q4835091,territory,entity,False,wikidata,unknown,area|territorial entity|geographic area|territorial region
+Q1200957,tourist destination,entity,False,wikidata,unknown,recreation area|tourism destination|tourism region
+Q3957,town,entity,False,wikidata,unknown,small city|small town
+Q1323642,transcontinental country,entity,False,wikidata,unknown,bicontinental country|intercontinental state|transcontinental state|intercontinental country
+Q137186904,transcontinental region,entity,False,wikidata,unknown,transcontinental territory|intercontinental region|intercontinental territory
+Q1516464,treasury stock,entity,False,wikidata,unknown,reacquired stock|reacquired stocks|stock bailout|stock bailouts|stock buy-back|stock buy-backs|stock repurchasing|stocks--repurchasing|treasury share|treasury shares|treasury stocks
+Q43193,truck,entity,False,wikidata,unknown,lorry
+Q11541386,type of business or company,entity,False,wikidata,unknown,type of company|business type|company type|type of business company
+Q136653105,type of industry,entity,False,wikidata,unknown,industry type
+Q125161275,type of intelligence,entity,False,wikidata,unknown,intelligence type
+Q17197366,type of organization,entity,False,wikidata,unknown,type of organisation|class of organization|type of an organization|org type
+Q112057532,type of technology,entity,False,wikidata,unknown,technology type
+Q119520394,type of writing system,entity,False,wikidata,unknown,
+Q179164,unitary state,entity,False,wikidata,unknown,
+Q568041,universal bank,entity,False,wikidata,unknown,full-service financial firm
+Q42744322,urban municipality in Germany,entity,False,wikidata,unknown,city municipality of Germany|city of Germany
+Q122759350,user-generated content platform,entity,False,wikidata,unknown,UGC platform
+Q118140435,very large online platform,entity,False,wikidata,unknown,Very large online search engine|VLOP|VLOSE
+Q723685,video on demand,entity,False,wikidata,unknown,premium video-on-demand|PVOD|VOD
+Q59152282,video streaming service,entity,False,wikidata,unknown,live streaming service website
+Q210980,virtual community,entity,False,wikidata,unknown,community
+Q178794,watch,entity,False,wikidata,unknown,chronometer|Watches
+Q392933,weapons industry,entity,False,wikidata,unknown,arms industry|arms manufacturing|defense industrial base|defense industrial base sector|military industrial base|defense material industry|military weapons industry
+Q1334829,wearable computer,entity,False,wikidata,unknown,wearable|wearables|body-borne computer
+Q115035207,web analytics software,entity,False,wikidata,unknown,
+Q189210,web application,entity,False,wikidata,unknown,web tool|online tool|web app|web interface|web-based application|web-based interface|webapp
+Q5892272,web hosting service,entity,False,wikidata,unknown,
+Q6765455,web map,entity,False,wikidata,technology,online map|webmap|digital web map
+Q186165,web portal,entity,False,wikidata,unknown,internet portal|portal site|portal
+Q193424,web service,entity,False,wikidata,unknown,webservices|XML Web Services
+Q327618,webmail,entity,False,wikidata,unknown,web-based email
+Q35127,website,entity,False,wikidata,unknown,site|web site|websites|Internet site|World Wide Web site|WWW site
+Q6686945,wiki software,entity,False,wikidata,unknown,wiki engine|wiki application|wiki applications|wiki engines
+Q204563,zinc–bromine battery,entity,False,wikidata,unknown,ZBB|ZBFB|Zinc bromine flow battery
+Q1241260,Ørsted,entity,False,wikidata,company,DONG|Dansk Naturgas|DONG Energy
+Q333718,Johnson & Johnson,entity,False,industry_peer_reverse,company,
+Q760102,contract research organization,entity,False,industry_peer_reverse,unknown,
+Q818846,Novo Nordisk,entity,False,industry_peer_reverse,company,
+Q212322,GSK,entity,False,industry_peer_reverse,company,
+Q731938,AstraZeneca,entity,False,industry_peer_reverse,company,
+Q156959,Merck KGaA,entity,False,industry_peer_reverse,company,
+Q158205,Sanofi,entity,False,industry_peer_reverse,company,
+Q247489,Merck & Co.,entity,False,industry_peer_reverse,company,
+Q507154,Novartis,entity,False,industry_peer_reverse,company,
+Q676238,Alliance Boots,entity,False,industry_peer_reverse,company,
+Q720489,Asahi Kasei,entity,False,industry_peer_reverse,company,
+Q898750,Teva Pharmaceutical Industries Ltd.,entity,False,industry_peer_reverse,company,
+Q1008986,Pharma Deutschland,entity,False,industry_peer_reverse,unknown,
+Q1318169,good agricultural practice,entity,False,industry_peer_reverse,unknown,
+Q1335294,AstraZeneca (United States),entity,False,industry_peer_reverse,company,
+Q1476687,Merz Pharma,entity,False,industry_peer_reverse,company,
+Q1660662,West Pharmaceutical Services Deutschland,entity,False,industry_peer_reverse,company,
+Q1741688,King Pharmaceuticals,entity,False,industry_peer_reverse,company,
+Q2779401,Merck Serono,entity,False,industry_peer_reverse,company,
+Q2842903,American Cyanamid,entity,False,industry_peer_reverse,company,
+Q3093459,GW Pharmaceuticals,entity,False,industry_peer_reverse,company,
+Q3124710,H3 Pharma,entity,False,industry_peer_reverse,unknown,
+Q3291801,Sun Pharmaceutical,entity,False,industry_peer_reverse,company,
+Q3304077,Sanofi Medley,entity,False,industry_peer_reverse,company,
+Q3331496,Myriad Genetics,entity,False,industry_peer_reverse,company,
+Q4384042,Founder Group,entity,False,industry_peer_reverse,company,
+Q4650874,ACT Biotech Inc,entity,False,industry_peer_reverse,company,
+Q1023936,CN vehicles,entity,False,industry_peer_reverse,company,
+Q1088572,Stellantis Australia,entity,False,industry_peer_reverse,company,
+Q1088625,Stellantis Canada,entity,False,industry_peer_reverse,company,
+Q117318,Max Motors,entity,False,industry_peer_reverse,company,
+Q1200668,Design by Ulf,entity,False,industry_peer_reverse,company,
+Q1333043,Kia Motors Slovakia,entity,False,industry_peer_reverse,company,
+Q1617276,HS vehicles,entity,False,industry_peer_reverse,company,
+Q1626769,Honda de México,entity,False,industry_peer_reverse,company,
+Q1626772,Honda of America Manufacturing,entity,False,industry_peer_reverse,company,
+Q563007,CT&T United,entity,False,industry_peer_reverse,company,
+Q4742848,American,entity,False,industry_peer_reverse,company,
+Q1641692,Hyundai Motor Manufacturing Alabama,entity,False,industry_peer_reverse,company,
+Q1662114,Industries Mécaniques Maghrébines,entity,False,industry_peer_reverse,company,
+Q1673481,Röck vehicles,entity,False,industry_peer_reverse,company,
+Q1740742,List of Kia design and manufacturing facilities#Kia Motors Manufacturing Georgia,entity,False,industry_peer_reverse,company,
+Q2056828,Wall vehicles,entity,False,industry_peer_reverse,company,
+Q2412929,Motor Company of Botswana,entity,False,industry_peer_reverse,company,
+Q2446840,Start vehicles,entity,False,industry_peer_reverse,company,
+Q2453210,Trigger vehicles,entity,False,industry_peer_reverse,company,
+Q1130757,Northern Rock,entity,False,industry_peer_reverse,company,
+Q2937381,Capital Bank,entity,False,industry_peer_reverse,company,
+Q1073327,China Merchants Bank,entity,False,industry_peer_reverse,company,
+Q3072956,First National Bank,entity,False,industry_peer_reverse,company,
+Q1101040,Bank BSU,entity,False,industry_peer_reverse,company,
+Q483855,Industrial Bank of Korea,entity,False,industry_peer_reverse,company,
+Q1242797,Standard Bank Namibia,entity,False,industry_peer_reverse,company,
+Q1576610,Standard Bank,entity,False,industry_peer_reverse,company,
+Q1718471,Bank für Kirche und Diakonie,entity,False,industry_peer_reverse,company,
+Q1890153,Trust Merchant Bank,entity,False,industry_peer_reverse,company,
+Q2045484,Pacific & Western Bank of Canada,entity,False,industry_peer_reverse,company,
+Q2065260,Pax-Bank,entity,False,industry_peer_reverse,company,
+Q2311918,Union Banking Corporation,entity,False,industry_peer_reverse,company,
+Q2777497,First International Bank Of Israel Ltd.,entity,False,industry_peer_reverse,company,
+Q2882621,Bank One Corporation,entity,False,industry_peer_reverse,company,
+Q2883425,National Bank of Pakistan,entity,False,industry_peer_reverse,company,
+Q2900674,Bank Otsar Ha-Hayal,entity,False,industry_peer_reverse,company,
+Q2903265,Union Bank Of Israel Ltd.,entity,False,industry_peer_reverse,company,
+Q3072937,First Hawaiian Bank,entity,False,industry_peer_reverse,company,
+Q3072973,First Union,entity,False,industry_peer_reverse,company,
+Q438447,Alternative Bank Schweiz,entity,False,industry_peer_reverse,company,
+Q488981,European Bank for Reconstruction and Development,entity,False,industry_peer_reverse,company,
+Q674093,Bank BPH,entity,False,industry_peer_reverse,company,
+Q782537,Bank of Ayudhya,entity,False,industry_peer_reverse,company,
+Q806205,Bank of Sardinia,entity,False,industry_peer_reverse,company,
+Q806662,Bank im Bistum Essen,entity,False,industry_peer_reverse,company,
+Q806802,Banking Industry Architecture Network,entity,False,industry_peer_reverse,unknown,
+Q996550,Standard Chartered Hong Kong,entity,False,industry_peer_reverse,company,
+Q2519260,VP Bank Ltd,entity,False,industry_peer_reverse,company,
+Q38960,China CITIC Bank,entity,False,industry_peer_reverse,company,
+Q5035480,Capital Bank,entity,False,industry_peer_reverse,company,
+Q5154636,Community Bank,entity,False,industry_peer_reverse,company,
+Q5600187,Great Western Bank,entity,False,industry_peer_reverse,company,
+Q5330003,Eastern Bank,entity,False,industry_peer_reverse,company,
+Q5152463,Commercial Bank of Africa,entity,False,industry_peer_reverse,company,
+Q5152464,Commercial Bank of Africa,entity,False,industry_peer_reverse,company,
+Q4856228,Bank y Llong,entity,False,industry_peer_reverse,company,
+Q4859964,Barclays Bank Zambia Plc,entity,False,industry_peer_reverse,company,
+Q4859971,Barclays Bank Tanzania,entity,False,industry_peer_reverse,company,
+Q4868926,Bath Building Society,entity,False,industry_peer_reverse,unknown,
+Q4969454,British Arab Commercial Bank,entity,False,industry_peer_reverse,company,
+Q5014668,Credit Union Australia,entity,False,industry_peer_reverse,company,
+Q5020260,California Bank and Trust,entity,False,industry_peer_reverse,company,
+Q5122673,Citizens Bank of Northern California,entity,False,industry_peer_reverse,company,
+Q5123649,City of Derry Building Society,entity,False,industry_peer_reverse,company,
+Q5152461,Commercial Bank Group,entity,False,industry_peer_reverse,company,
+Q5152466,Commercial Bank of Africa Group,entity,False,industry_peer_reverse,company,
+Q5154660,Beyond Bank,entity,False,industry_peer_reverse,company,
+Q5171023,Corn Exchange Bank,entity,False,industry_peer_reverse,company,
+Q5289210,Dollar Dry Dock Savings Bank,entity,False,industry_peer_reverse,company,
+Q5380287,Enterprise Bank,entity,False,industry_peer_reverse,company,
+Q5384666,Equity Bank South Sudan,entity,False,industry_peer_reverse,company,
+Q5384664,Equity Bank Kenya,entity,False,industry_peer_reverse,company,
+Q5452248,First Active,entity,False,industry_peer_reverse,company,
+Q5452277,First Alliance Bank Zambia Limited,entity,False,industry_peer_reverse,company,
+Q5452322,First Australian Building Society,entity,False,industry_peer_reverse,company,
+Q5452333,First BanCorp,entity,False,industry_peer_reverse,company,
+Q5452773,First Commonwealth Bank,entity,False,industry_peer_reverse,company,
+Q5452995,First Federal Bank of the Midwest,entity,False,industry_peer_reverse,company,
+Q5453065,First Guaranty Bank,entity,False,industry_peer_reverse,company,
+Q5453450,First Niagara Bank,entity,False,industry_peer_reverse,company,
+Q5453454,First Northern Bank,entity,False,industry_peer_reverse,company,
+Q5453474,First Pacific Bank,entity,False,industry_peer_reverse,company,
+Q5453529,First Premier Bank,entity,False,industry_peer_reverse,company,
+Q5453753,First Republic Bank Corporation,entity,False,industry_peer_reverse,company,
+Q5453786,First Security Corporation,entity,False,industry_peer_reverse,company,
+Q5453964,First United Bank,entity,False,industry_peer_reverse,company,
+Q5547353,Georgia Bank & Trust,entity,False,industry_peer_reverse,company,
+Q5579779,Golden Security Bank,entity,False,industry_peer_reverse,company,
+Q5614046,Guardian Bank,entity,False,industry_peer_reverse,company,
+Q5617377,Gulf African Bank,entity,False,industry_peer_reverse,company,
+Q5617385,Gulf Bank of Kuwait,entity,False,industry_peer_reverse,company,
+Q5635879,HSBC Saudi Arabia,entity,False,industry_peer_reverse,company,
+Q565594,Eni,entity,False,industry_peer_reverse,company,
+Q568940,Jet,entity,False,industry_peer_reverse,company,
+Q174824,Petrol Group,entity,False,industry_peer_reverse,company,
+Q375791,Standard Oil,entity,False,industry_peer_reverse,company,
+Q458363,Marathon Petroleum,entity,False,industry_peer_reverse,company,
+Q466043,American Petroleum Institute,entity,False,industry_peer_reverse,unknown,
+Q489004,Korea National Oil Corporation,entity,False,industry_peer_reverse,company,
+Q497244,Japan Energy,entity,False,industry_peer_reverse,company,
+Q569217,State Organization for Marketing of Oil,entity,False,industry_peer_reverse,company,
+Q572699,South Caucasus Pipeline,entity,False,industry_peer_reverse,facility,
+Q588786,China National Petroleum Corporation,entity,False,industry_peer_reverse,company,
+Q593733,National Iranian Oil Company,entity,False,industry_peer_reverse,company,
+Q604509,Saudi Aramco Beach,entity,False,industry_peer_reverse,geography,
+Q634417,Standard Oil of Ohio,entity,False,industry_peer_reverse,company,
+Q636231,Oil Refineries Ltd.,entity,False,industry_peer_reverse,company,
+Q732663,Pakistan Petroleum,entity,False,industry_peer_reverse,company,
+Q751883,The Hong Kong and China Gas Company Limited,entity,False,industry_peer_reverse,company,
+Q783858,Blue Ensign Technologies,entity,False,industry_peer_reverse,company,
+Q795354,China National Offshore Oil Corporation,entity,False,industry_peer_reverse,company,
+Q1165860,Seven Sisters,entity,False,industry_peer_reverse,company,
+Q1201722,German-American Petroleum Company,entity,False,industry_peer_reverse,company,
+Q1277946,East Mediterranean Gas Company,entity,False,industry_peer_reverse,unknown,
+Q1278087,Petrol Ofisi,entity,False,industry_peer_reverse,company,
+Q1289348,Indian Oil Corporation,entity,False,industry_peer_reverse,company,
+Q1296860,Gulf Oil,entity,False,industry_peer_reverse,company,
+Q1430541,Oil and Natural Gas Corporation,entity,False,industry_peer_reverse,company,
+Q1475657,Petroleum Geo-Services,entity,False,industry_peer_reverse,company,
+Q1496677,Securing Energy for Europe,entity,False,industry_peer_reverse,company,
+Q1516108,TC Energy,entity,False,industry_peer_reverse,company,
+Q1535587,Petroleum Development Oman,entity,False,industry_peer_reverse,company,
+Q1544431,Greater Nile Petroleum Operating Company,entity,False,industry_peer_reverse,company,
+Q1562426,H&R Group,entity,False,industry_peer_reverse,company,
+Q1577587,Marathon Oil,entity,False,industry_peer_reverse,company,
+Q1622293,State Oil Company of Azerbaijan Republic,entity,False,industry_peer_reverse,company,
+Q1666805,International Petroleum Investment Company,entity,False,industry_peer_reverse,company,
+Q908553,Union Carbide,entity,False,industry_peer_reverse,company,
+Q968529,Total Petrochemicals USA,entity,False,industry_peer_reverse,company,
+Q463090,Smith & Wesson,entity,False,industry_peer_reverse,company,
+Q188508,Russian Aircraft Corporation MiG,entity,False,industry_peer_reverse,company,
+Q463261,Grumman,entity,False,industry_peer_reverse,company,
+Q475539,German Arms and Ammunition Factory,entity,False,industry_peer_reverse,company,
+Q488396,United Defense,entity,False,industry_peer_reverse,company,
+Q488470,Korea Aerospace Industries,entity,False,industry_peer_reverse,company,
+Q493997,Hyundai WIA,entity,False,industry_peer_reverse,company,
+Q519560,North American Aviation,entity,False,industry_peer_reverse,company,
+Q626800,Martin Marietta,entity,False,industry_peer_reverse,company,
+Q607947,Auto-Ordnance Company,entity,False,industry_peer_reverse,company,
+Q679201,Friedrich Krupp AG,entity,False,industry_peer_reverse,company,
+Q54173,General Electric,entity,False,industry_peer_reverse,company,
+Q35953,MAN SE,entity,False,industry_peer_reverse,company,
+Q49252,Indonesian Aerospace,entity,False,industry_peer_reverse,company,
+Q7233,Lockheed Corporation,entity,False,industry_peer_reverse,company,
+Q1032384,Canadian Vickers,entity,False,industry_peer_reverse,company,
+Q918733,British Aerospace,entity,False,industry_peer_reverse,company,
+Q1400017,Federal Cartridge,entity,False,industry_peer_reverse,company,
+Q1501550,General Dynamics Mission Systems - Canada,entity,False,industry_peer_reverse,company,
+Q1538336,China North Industries Group Corporation Limited,entity,False,industry_peer_reverse,company,
+Q912979,Northrop,entity,False,industry_peer_reverse,company,
+Q704574,Kyiv Arsenal,entity,False,industry_peer_reverse,facility,
+Q815723,Bell Textron,entity,False,industry_peer_reverse,company,
+Q876017,Israel Aerospace Industries Ltd,entity,False,industry_peer_reverse,company,

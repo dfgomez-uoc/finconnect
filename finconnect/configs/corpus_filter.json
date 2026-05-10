@@ -1,0 +1,7 @@
+{
+  "version": "corpus-filter-v1",
+  "notes": [
+    "Generic post-normalization filter. Replaces gdelt_filter.json after GDELT removal. Keeps only English-language records; relevance is enforced by Guardian query and section filters and by RSS feed selection."
+  ],
+  "allow_languages": ["en"]
+}
